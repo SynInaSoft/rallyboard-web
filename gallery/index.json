@@ -12,6 +12,51 @@
  ],
  "items": [
   {
+   "id": "c-Smx20smxfzj",
+   "subId": "Smx20smxfzj",
+   "src": "coach",
+   "title": {
+    "ko": "R1",
+    "en": "R1",
+    "ja": "R1",
+    "pt": "R1",
+    "es": "R1",
+    "zh": "R1",
+    "it": "R1",
+    "pl": "R1",
+    "fr": "R1",
+    "de": "R1",
+    "sr": "R1",
+    "tr": "R1",
+    "ru": "R1"
+   },
+   "desc": {
+    "ko": "서브 리시브 → 세터 → 세 갈래 공격(한 장 대형)",
+    "en": "Serve reception → setter → three attack options (single formation)",
+    "ja": "サーブレシーブ → セッター → 3方向の攻撃(1枚の陣形)",
+    "pt": "Recepção do saque → levantador → três opções de ataque (formação única)",
+    "es": "Recepción del saque → colocador → tres opciones de ataque (formación única)",
+    "zh": "接发球 → 二传 → 三个进攻选择(单幅阵型)",
+    "it": "Ricezione della battuta → palleggiatore → tre opzioni d’attacco (formazione singola)",
+    "pl": "Przyjęcie zagrywki → rozgrywający → trzy opcje ataku (jedno ustawienie)",
+    "fr": "Réception du service → passeur → trois options d’attaque (formation unique)",
+    "de": "Aufschlagannahme → Zuspieler → drei Angriffsoptionen (eine Aufstellung)",
+    "sr": "Prijem servisa → tehničar → tri opcije napada (jedna postava)",
+    "tr": "Servis karşılama → pasör → üç hücum seçeneği (tek diziliş)",
+    "ru": "Приём подачи → связующий → три варианта атаки (одна расстановка)"
+   },
+   "tags": {
+    "skill": "attack",
+    "level": "-",
+    "system": "-"
+   },
+   "author": "",
+   "team": "",
+   "addedAt": "2026-11-30",
+   "frames": 0,
+   "code": "RB1.eNqtWNtyWzcM_JfTVw-HIAhe_JakyQe0j51MR01kW4l8mSM5jpvxv3ePCF5Sq-MmozdphwJAYLEA9W36Mp3T2bSfzqffaDqb_prOv01fNuuH3_er_Rroxf12C_xiu7m7W3-czi9W290aP7j9vL7ZTed_fJs2QKfP-c_rr85epwvnSPCDz5ubBb_brh7XM77v16trfH-Fj7ur1d1i-sNm_rBdA_hwu72dAfxCkd-F10C2q7_WWyBLSF-nc5ejSXw2PU7nkoIJ_ums-iXbHPt4Mr-u-GXPxrmD3yBkYhz8UvNL9mR-ufjNuGO5rs_Z0ODVNa-B-WRufXFL1hmig9-Ij0kGx9zTnE53X9H6Ehupec7Gjnn2zXEO7mSOgzp2zvhciIUby3hjaY4T-_92_Hpw_Gk979aPo-P4yr9yRxgdssnx4JdDMjkPfkMnFtPJ_CqjUzLsD34dCO3GRMfu15_OrzKaI5lcKswRxR4dp-Y4-nQyx8ppZvCp9BIlQ27w2yUr8-n8KqUpOhOl-OVkUvfrumKFcLpEK6MZrZRCSTTIbfPTe6j6al60Gp8-zquHzc3lqNy-EH3-cC_J5cX_48Hnap5vH_D17nZzsy8_WOy7YFxhEHuTDsQ9wAxZLpLlDYcGO-NSaWxrUmww1bZDIzhfYUKtiv6kbHwzQpDDwh2yAQrVcDFWU0zexI6TSUlTL8ZLxW02etxHY5t5i_IUGC0RuMGxiiFJML5Zt2JECRXIULfOJqv5IKYlBrLCpdMJPeC7efiqOFLaYKtcxR2qS7cMAQ0R40-44ejmkkbKFhltuNRQHBLWYW-8Nj8K4KThuEYJxXnpIToUQUN0Ek1ocDK2RONCHKJMUssExTQ-NpwNl4RBwg27hrtKmSXX7hiOSoZ0DBdU-AgOFsajeDJCR3Bm1cB_47iiG-KXyngZ48QlWTXcG9fSnNAApFKXOumX_JRiMeoT3QCnctyTHcPvOMKkOJjPtdNAYxnOa_N4Sb1LRhxh5nAEhyIHGezrzuMRPuXn1_X4mHlIm4jicbxuS6fPPLJqwLNJz82L9UbyEKa2oSA91M9DFHRyQzZCHthJirMd2ZOrLgojbb2HcEhxj55zQ1NwxWHSN5yNLeGLIG004Mkpnr8_H_U80t_jGfBojeOhSVVeJEJgedHvpvpvEr2ltxDlh83H_RWOQNFXu6u2mPcp48saMV-mGO3Lqg5R041TRFpRGOoRNQeuU3NpSxUScb53ItNyQa2J7zrFzirzPQRA3DAzKqHSILwu18p6ZIDb0OBgkhIHwhub8HpUUHnvOy-X3b2aga6nNmRQTV0IFryfF9vx0Nt_xDHD4PYnC1L2q_nTJYdeju3mZllUd_t5tbm8wjNsP9-vn1VnkZ1Sh8BuGHQgYK6ZOmyvY2j0DjvCr_8rtKSh7cC-9IPBLbVo-cmGKxme4z8XnJR1aZ73lEVeJHJPlY_R8MAdSS1TNg77Seicyq3o2KI4NDJ4GSauLi4ePIqjmLLaB--aGGGyezUDcWnMd_V1BzC2zkc1q-DLeNj31-CS02b80JKKR-Pb-WV4-XZXPJbfH3sJvZz48sKddzP2Ivty4rEhSBsn3NuN6vQ_ZLh3OaLUQqGB-zbmpEX__fKGZ5KmksbxBp32mjWb-jiBctRptWxgrYDQ5jq0MX2-T5ooPi4pTHVKLlNbmqxjRll9z0CxU7VPy7jSay0bXg2ToP1Spzz1qb2snLqq-WX7rfaJY5vC0ENX00OErVTPg-o1m2Rj4w6Wz7asku08TlafPwec6jTE0P5ZgpQ_I-b7m7_h9EWCQDy5ttqw8IL1dX3AS9h3tc8mVm2THjm72MxgBcj97VC3eMGd29Zy2BR1LGP9p0Y_cm3sI6VtCVxGm9JS8NIZRputq7aAEj6Nb4rc1oroj-DoU_Dsh3KMwxfz6nqtr7bVzeb6zXZzp1_36xkPRHp6-gfpTBbO"
+  },
+  {
    "id": "c-Smwy7rzcay6",
    "subId": "Smwy7rzcay6",
    "src": "coach",
