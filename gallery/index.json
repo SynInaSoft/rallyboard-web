@@ -912,6 +912,48 @@
    "saves": 2
   },
   {
+   "id": "rcv-42-s3",
+   "title": {
+    "ko": "4-2 W 리시브 (세터 3번 자리 → 라이트)",
+    "en": "4-2 W receive (setter in zone 3 → right side)",
+    "ja": "4-2 Wレシーブ (セッター3番 → ライト)",
+    "pt": "4-2 recepção em W (levantador na posição 3 → saída)",
+    "es": "4-2 recepción en W (colocador en zona 3 → derecha)",
+    "zh": "4-2 W 接发球（二传在3号位 → 右侧）",
+    "it": "4-2 ricezione a W (palleggiatore in zona 3 → opposto)",
+    "pl": "4-2 przyjęcie W (rozgrywający w strefie 3 → prawe skrzydło)",
+    "fr": "4-2 réception en W (passeur en zone 3 → aile droite)",
+    "de": "4-2 W-Annahme (Zuspieler auf Position 3 → rechte Seite)",
+    "sr": "4-2 W prijem (dizač u zoni 3 → desna strana)",
+    "tr": "4-2 W karşılama (pasör 3 numarada → sağ kanat)",
+    "ru": "4-2 приём буквой W (связующий в зоне 3 → правый край)"
+   },
+   "desc": {
+    "ko": "세터가 전위 가운데(3번)일 때 나머지 5명이 W로 받는다. 세터는 리시브하지 않고 네트 앞에서 오른쪽으로 한 발 옮겨 받고, 양쪽 공격수가 모두 도움닫기해 상대 블록을 흔든 뒤 라이트로 올린다(레프트도 선택지). 1장면은 겹침 없는 배치",
+    "en": "Setter front-row in the middle (zone 3): the other five receive in a W. The setter does not pass, takes one step right at the net, and both hitters approach to keep the block guessing before the set goes right (left is the other option). Frame 1 is overlap-legal",
+    "ja": "セッターが前衛中央(3番)の時、残り5人がWで受ける。セッターはレシーブせずネット前で右へ一歩、両サイドのアタッカーが助走して相手ブロックを迷わせてからライトへ(レフトも選択肢)。コマ1はポジション反則なし",
+    "pt": "Levantador na frente, ao centro (posição 3): os outros cinco recebem em W. O levantador não recebe, dá um passo à direita junto à rede e os dois atacantes fazem a corrida para confundir o bloqueio antes da bola ir para a saída (a entrada é a outra opção). Quadro 1 sem falta de posição",
+    "es": "Colocador delantero al centro (zona 3): los otros cinco reciben en W. El colocador no recibe, da un paso a la derecha junto a la red y los dos atacantes hacen la carrera para confundir al bloqueo antes de colocar a la derecha (la punta es la otra opción). Cuadro 1 sin falta de posición",
+    "zh": "二传在前排中间（3号位）时，其余5人按W形接发球。二传不接球，在网前向右移一步接应，两侧攻手都助跑牵制对方拦网，然后传向右侧（左侧也是选择）。第1帧站位无越位",
+    "it": "Palleggiatore in prima linea al centro (zona 3): gli altri cinque ricevono a W. Il palleggiatore non riceve, fa un passo a destra sotto rete ed entrambi gli attaccanti rincorrono per confondere il muro prima dell'alzata a destra (la sinistra è l'altra opzione). Fotogramma 1 senza fallo di posizione",
+    "pl": "Rozgrywający w pierwszej linii na środku (strefa 3): pozostała piątka przyjmuje w ustawieniu W. Rozgrywający nie przyjmuje, robi krok w prawo przy siatce, a obaj atakujący wykonują rozbieg, żeby zmylić blok, zanim piłka pójdzie na prawe skrzydło (lewe to druga opcja). Klatka 1 bez błędu ustawienia",
+    "fr": "Passeur en avant au centre (zone 3) : les cinq autres réceptionnent en W. Le passeur ne réceptionne pas, fait un pas à droite au filet et les deux attaquants prennent leur élan pour tromper le contre avant la passe à droite (la gauche reste une option). Image 1 sans faute de position",
+    "de": "Zuspieler vorne in der Mitte (Position 3): die anderen fünf nehmen in W-Form an. Der Zuspieler nimmt nicht an, macht am Netz einen Schritt nach rechts, und beide Angreifer laufen an, um den Block zu täuschen, bevor nach rechts gespielt wird (links ist die andere Option). Bild 1 ohne Aufstellungsfehler",
+    "sr": "Dizač u prvoj liniji u sredini (zona 3): ostalih pet prima u obliku W. Dizač ne prima, pravi korak udesno kod mreže, a oba napadača zaleću se da zbune blok pre dizanja na desnu stranu (leva je druga mogućnost). Kadar 1 bez greške u postavci",
+    "tr": "Pasör ön sırada ortada (3 numara): diğer beşi W düzeninde karşılar. Pasör karşılamaz, filede sağa bir adım atar; iki hücumcu da bloğu şaşırtmak için koşu yapar, sonra pas sağ kanada gider (sol kanat da seçenek). Kare 1'de pozisyon hatası yok",
+    "ru": "Связующий в первой линии по центру (зона 3): остальные пятеро принимают буквой W. Связующий не принимает, делает шаг вправо у сетки, оба нападающих разбегаются, чтобы запутать блок, и пас уходит на правый край (левый — второй вариант). Кадр 1 без ошибки расстановки"
+   },
+   "tags": {
+    "skill": "receive",
+    "level": "middle",
+    "system": "4-2"
+   },
+   "author": "RallyBoard",
+   "addedAt": "2026-11-30",
+   "frames": 4,
+   "code": "RB1.eNrNl79v1DAUx_-VyCwgHVJix3aSrT84sSCGDgyIIddzelHTyylJe5TTbRVCwICYKSMTA0IMHfhrWO_6P_ASOz-c3g9oM3Q7vxf7897X9nu-GTpDntVDGfKQ_RgbL4zFt-_LD18WVx-Nh8uLq-uLHwZZ_HxnLL9-Ao_x5-1nY3H5e3n56_r91SPUQwPkzdBZKKYHmZ8JWCU4jSKwB1E4mYgh8gI_SgUA4mMxTpH3coZCsKIJZjZ8dhyOi1Hkn4sExpnwT2C8Az_TkT_JFzwMk8NIgOEwjuIEDA8C6gpzAJbIH4gILA78TuIo__r503xq-EYUab1GHiFmD50jjzFz3qvhVmdwy6rpz3bbdEYLOiVNOnW7o9fwgxYbU8m2sdPM3OyMzTfIzlflzXB3eeMNqlvWyj0nndHxBtWxZFNOm2y6nr27kU0GDg7Y6h1voV1JtjSw0xkYrwVbpiQToqHdztBkLbqUW0dzszO0vRZN7JVZ887QdCvaotoBZ52h2VbBm-gB5o16OvCLDlBNGoo0PBqDI53md6g-qLDCK-ggfpL3Bfg1TPxpOD5qdIkh5vmpy86LuP0kiacwnMThOJNf5YvJSsOLcHJtsDQwu1i-ypGZO7Sf3_NpOMxGQAegn47yHpUlp9Ci0izxw6NRJsdVchAD2RZDzaQqCuxiWXzB0oyiv7dP7P2VUahOuT4Me1sYWAlrW04pBnWkxcSdhUG3qsFl7pRVe8JKNfQ96bO-9YTfLgy2LQzV_lQhBoND_zeIlQcD5gaJfyIa5zTAnBf8NMzCOH_nzOQLx5vdeIPI14dyNJ8H8mEgHVrvll1bOrg-ATqqtGstTzY7tVKzH8lOJB2NbiH7hFqoWctlFdcXKh28DEmrg7IC6o6iVMj6pC8lHUX10GIC87zaatDW2aRtefUobWnbPIWatuXVJFjXtnlg7qZtKWKV-b1Qt65SWNfXvZW-zFGb9a_6clObUOtbXg_c1lelWG7hPde3Kr9Y19cxN-nLVPLWjdqgZMR2S9-yjpWBlalYKjDbaQmMzRajFJiYnQlMTBkVcdoCU91xlwOstCKuAwJDHfbH4cke_NNUD4hMJPDWsebzvwsZDrI"
+  },
+  {
    "id": "drill-pepper",
    "title": {
     "ko": "2인 페퍼 (때리기-디그-토스)",
