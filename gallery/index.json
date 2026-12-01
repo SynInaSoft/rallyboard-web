@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-11-30",
+ "updatedAt": "2026-12-01",
  "community": {
   "enabled": false,
   "counts": false,
@@ -146,6 +146,51 @@
    "addedAt": "2026-12-01",
    "frames": 6,
    "code": "RB1.eNrtl8uO2jAUhl-lcrfIiu92dkOlqptqRpplVVUBwkxEuDSEYWZQ3qy7vlhPbIcEQkYZQasu2DnmxP44_v2fnB16QiEZoByF6DbLow-Pv3-NN_MNGqARCnfoKYm393mUx_D7dJOmMD9Nk9UqnqBwGqXrGF5dzuLFGoXfdiiBWTRj4sf8mS3YZDbWHF6YJYtyfhTZ159RSJnAfIBeUMi0xEYN0Dp5jS3HJF4nDwuIXm_nqBhUS2ppl3x41lSJoF5zlUYvcQbPeRzN4fkGhmk0ilMYExhny7Qkv4fh-jFaleNxko1hcoDGy3SZwcRHdcNv6BA1KEpGzbGgFlJog41owKgaJhD9YGgNc_vlTRqi2Gd5TMOIxtKljCuBVQNG72EEIf1gWA3zdfh-GMo4lsbBUIoFa9CYOjXG9KPhjdTc3b3_pAjndW4o5rLGMcEeh_c9KXFecojUmGuvG4l1k4bsaaTsSSPP0w2lGitpaaRmmDZgaA1jdDfM8GI3ikA6lMsMEwLTJgyrz0mLfjD9b9RJGmOw9h7EgKsJw2sNS94Ppv-NOm02nGHhYHhpOw0YsYchbxnf8IIXilGJqfE4YH28gVP7sNE9cyPOzA2clFCWhiqFdTM5tREL2TM58jzZEC2wcWWBygD0XHyHShllZf2D0SSLtsniwT9Ns2geNyujcWb9mI9eJS9JVst1kifLsnzujgsnzFhpaBwQuyEpnV8Xg1Y5dJGMKyz8XacEMxd5WKt8JFw_QryBEyyFjTwsJH53qDt-TU451m7NQ5N3kUbCOj4QhrwMPLJfF0gChRn3mAEO7OZH1lhvrpiLJMYae8u3_OYGS58jwbEhNvDQU6rNJWYOk4IdcWMjDy-835yKak0GBy3tPz-6jVXeTfWHqKGYKRt5eFGqSFbtTuCwiOM8FHG9u5cZKb3BFEVD9i7_Cdlm0hbZq4ouoqLybmvmjxwURTtlBKU0YN6SOCayW0UcakulN0gs71YRfDcourc5Zv62ikjg8pqILCb2y7GHjAJTLcikgiJxldFVRu6V9GdEqP2Q7CGjo_7vqqJ_oyLo2zjdFyr6X6nIHVX6utVCiMuq6EQr36WiVpvdJaJ2C9whohPdaZeK2p1jl4paXd1VRFZE7gDm0UYQ251cRXQREbX69g4RtXvqznp23O92aajdinZo6ESb2KGhdgtXlE1ctEjmn9Jk5Xu3PM6gdSRF8QemYKrM"
+  },
+  {
+   "id": "c-Smx42jeclqe",
+   "subId": "Smx42jeclqe",
+   "src": "coach",
+   "title": {
+    "ko": "China",
+    "en": "China",
+    "ja": "China",
+    "pt": "China",
+    "es": "China",
+    "zh": "China",
+    "it": "China",
+    "pl": "China",
+    "fr": "China",
+    "de": "China",
+    "sr": "China",
+    "tr": "China",
+    "ru": "China"
+   },
+   "desc": {
+    "ko": "양 팀 6명 대형과 네트 앞 공격·이동 선을 그린 작전판(장면 없음)",
+    "en": "Both teams in formation (6 each) with attack and movement lines at the net (single board, no steps)",
+    "ja": "両チーム6人の配置と、ネット前の攻撃・移動ラインを描いた作戦ボード(場面なし)",
+    "pt": "As duas equipes em formação (6 cada) com linhas de ataque e deslocamento na rede (quadro único, sem passos)",
+    "es": "Los dos equipos en formación (6 cada uno) con líneas de ataque y movimiento en la red (tablero único, sin pasos)",
+    "zh": "双方各6人站位，并画出网前进攻与移动路线(单张战术板，无步骤)",
+    "it": "Le due squadre schierate (6 per parte) con linee di attacco e spostamento a rete (lavagna singola, senza passi)",
+    "pl": "Obie drużyny w ustawieniu (po 6) z liniami ataku i przemieszczeń przy siatce (jedna plansza, bez kroków)",
+    "fr": "Les deux équipes en place (6 chacune) avec lignes d’attaque et de déplacement au filet (tableau unique, sans étapes)",
+    "de": "Beide Teams in Aufstellung (je 6) mit Angriffs- und Laufwegen am Netz (ein Bild, ohne Schritte)",
+    "sr": "Obe ekipe u rasporedu (po 6) sa linijama napada i kretanja kod mreže (jedna tabla, bez koraka)",
+    "tr": "İki takım dizilişte (6’şar oyuncu), filede hücum ve hareket çizgileri (tek tahta, adım yok)",
+    "ru": "Обе команды в расстановке (по 6) с линиями атаки и перемещений у сетки (одна схема, без шагов)"
+   },
+   "tags": {
+    "skill": "-",
+    "level": "-",
+    "system": "-"
+   },
+   "author": "",
+   "team": "",
+   "addedAt": "2026-12-01",
+   "frames": 0,
+   "code": "RB1.eNqtlslu2zAQht-FvRoDDYerb1mQF-ixKArVliMm8lJZie0GfveOTEpWi7aADN2o0fL9nOWnPsS7mONMNGIuHsqwycVMfBfzD_EeisPnJm8KvrF6qyqOr6qw2xVLMV_l1b7gd7avxWYv5l8-ROCoeEX6tj4q-bz8sdPW8xuvYdPe2FX5qaj5uinyNV_f8XJf5rv224tQL6qCA4ttta058AktPZl7jlT596LiCPL6KOZkEcjMxEnMNSJk-jzrwaoHo5wOLBM4ywBVBBsP3g7AugdbLScDUwQbBUanDWteDrjmyiWajKsiF5HARa41gG7AtT1XoZmMqyNXZgYkRrD2IIdg14PddAU2iYsZUEy0Ig3DPPvrfin7N_d-wH0p6n1xGnLtnbqTf-lo7YDkBSud_62-MrtO0v_6aiQ3NTSShCwWWBrQasDFnkt-Mix1A-xBxfJSxgr8gCt7rjTT7Tf1M7V2YeN-udR60Ffyalnk7GTgrqF5bDGBlQRFA_DVsryfLtVdR5MHipkmAx7PX9nW87o1a14t6_wQNs9D65bRyMp9fXCqLUBzuiCrsGlHaN_UeXgu-ZRo6je2_t02bJr4fttP3EVpfgwCXup6CTvAqAKRJ9u2KnrpTw-PpB7524ewbEoeBtaV78v-fBmkKppd-bbeKa9HapOeCx5LoMmBpCROGgPxMFGOz5WbtUVDLI_uQFaN1UZZ53eKFMguce10eB_jnENvbhUXTbP8ua7IuJHivIUsJYiXZDptijXbpFmClLdqi84a5OKANEhcXtfbg_hTDBF1g6QkgtOdGk6bSiq5xQz2cQ-YMpspIHWjSoo-HOz-qC_n3ZgMckOA88nveBR60YrzGe23fcTfLC6adSh5ZcfOBaECnSzCZdxu3VxoDT7OsmzPYH-ruOjo4cUvlRk9tEYCxrJK2_ZhL45NNIZ5Lka2Hj-8qvN1kUww34T1A__RpsumqNlu8Xz-BVIGIoI"
   },
   {
    "id": "c-Smx20smxfzj",
