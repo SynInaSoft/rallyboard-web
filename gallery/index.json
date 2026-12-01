@@ -13,6 +13,51 @@
  ],
  "items": [
   {
+   "id": "c-Smx4vhkc831",
+   "subId": "Smx4vhkc831",
+   "src": "coach",
+   "title": {
+    "ko": "Interclasse",
+    "en": "Interclasse",
+    "ja": "Interclasse",
+    "pt": "Interclasse",
+    "es": "Interclasse",
+    "zh": "Interclasse",
+    "it": "Interclasse",
+    "pl": "Interclasse",
+    "fr": "Interclasse",
+    "de": "Interclasse",
+    "sr": "Interclasse",
+    "tr": "Interclasse",
+    "ru": "Interclasse"
+   },
+   "desc": {
+    "ko": "5-1 공격 전개: 양 팀 6명 기본 자리(1~6번) 배치(장면 없음)",
+    "en": "5-1 attack build-up: both teams (6 each) in base positions 1–6 (single board, no steps)",
+    "ja": "5-1の攻撃展開:両チーム6人の基本ポジション(1〜6番)配置(場面なし)",
+    "pt": "Construção de ataque 5-1: as duas equipes (6 cada) nas posições base 1–6 (quadro único, sem passos)",
+    "es": "Construcción de ataque 5-1: ambos equipos (6 cada uno) en posiciones base 1–6 (pizarra única, sin pasos)",
+    "zh": "5-1 进攻组织:两队各6人的基本站位(1~6号位)(无步骤)",
+    "it": "Costruzione d'attacco 5-1: entrambe le squadre (6 ciascuna) nelle posizioni base 1–6 (lavagna singola, senza passi)",
+    "pl": "Budowanie ataku 5-1: obie drużyny (po 6) w podstawowych pozycjach 1–6 (jedna plansza, bez kroków)",
+    "fr": "Construction offensive 5-1 : les deux équipes (6 chacune) en positions de base 1–6 (tableau unique, sans étapes)",
+    "de": "5-1-Angriffsaufbau: beide Teams (je 6) auf den Grundpositionen 1–6 (ein Bild, ohne Schritte)",
+    "sr": "Izgradnja napada 5-1: obe ekipe (po 6) na osnovnim pozicijama 1–6 (jedna tabla, bez koraka)",
+    "tr": "5-1 hücum kurgusu: iki takım (6’şar) temel 1–6 pozisyonlarında (tek tahta, adım yok)",
+    "ru": "Построение атаки 5-1: обе команды (по 6) на базовых позициях 1–6 (одна схема, без шагов)"
+   },
+   "tags": {
+    "skill": "attack",
+    "level": "high",
+    "system": "5-1"
+   },
+   "author": "Pedro Igor",
+   "team": "",
+   "addedAt": "2026-12-02",
+   "frames": 0,
+   "code": "RB1.eNqt1EtvgzAMAOD_kl2rKE5CQri1kybtvOM0TWkbVsZTgPpQ1f8-t1DIpu6WE44j9GHL-Ez2JIEF6UlCXqvetZvCdp0jC7ImyZnsM3d4623v8Hpni3RV931d4m1aZE3jtiRJbdE5fL_OXdWR5P1MMsySHKLP8ij36abJjYjxjTyrrhdNYU-uxXPvbInnJYbdzjZXYZMhf7U3dVG3mHgCLV7UCjOFXbsCM4DxkSRCKsr0gpxIIiVQUJfFBKsJBhkFg_kIC3ZTlWEeqedaYxaMFAMZC8pgKFVEVBjPjedSIZwrBxf4o1LNRCojg5HRQPKR1MwjOZurVOFINZIQUyWH9nJNI-3B4LVX_w-vPPjbtZ07-bBeyiV_MMLAFI3iG8x1RJn0YD7B2gRzxwnGSbmh-PREMYnShCPF_W8Fyu-lGsr9HssJFsCDweMIC_6o1nkzQSSCkX9GGH6N8LyTDA9H3keY86m9CjfE5QO3t22v2xijbWsPWfU1ntLWlm6MbZWVz7jHxyMuf_wGuFx-AIIDuXo"
+  },
+  {
    "id": "c-Smx3non9kax",
    "subId": "Smx3non9kax",
    "src": "coach",
