@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-01",
+ "updatedAt": "2026-12-02",
  "community": {
   "enabled": false,
   "counts": false,
@@ -1143,6 +1143,48 @@
    "likes": 2,
    "imports": 20,
    "saves": 2
+  },
+  {
+   "id": "def-perimeter",
+   "title": {
+    "ko": "퍼리미터 수비 (2인 블록 + 후위 둘레)",
+    "en": "Perimeter defense (double block + back row on the edges)",
+    "ja": "ペリメーター守備 (2枚ブロック+後衛は外周)",
+    "pt": "Defesa de perímetro (bloqueio duplo + fundo nas bordas)",
+    "es": "Defensa perimetral (bloqueo doble + zaguero en los bordes)",
+    "zh": "外围防守 (双人拦网 + 后排守边)",
+    "it": "Difesa perimetrale (muro a due + seconda linea sui bordi)",
+    "pl": "Obrona obwodowa (podwójny blok + tył na krawędziach)",
+    "fr": "Défense périmétrique (contre à deux + arrière sur les bords)",
+    "de": "Perimeter-Abwehr (Doppelblock + Hinterfeld an den Rändern)",
+    "sr": "Perimetarska odbrana (dvojni blok + zadnja linija po ivicama)",
+    "tr": "Çevre savunması (ikili blok + arka sıra kenarlarda)",
+    "ru": "Защита по периметру (двойной блок + задняя линия по краям)"
+   },
+   "desc": {
+    "ko": "상대 레프트 공격에 OP·MB가 2인 블록(라인은 OP), 오프 블로커는 어택라인으로 빠져 연타를 받고, 후위는 라인·대각·엔드라인 쪽 둘레에 선다. 대각으로 빠진 공을 디그해 세터 목표로 올리고, 세터가 후위면 OP가 2구",
+    "en": "Against the opponent's outside hitter, OP and MB form a double block (OP takes the line), the off-blocker drops to the attack line for tips, and the back row stands on the edges: line, cross and deep. The cross-court ball is dug to the setter target; with the setter in the back row, the OP takes the second ball",
+    "ja": "相手レフトの攻撃にOP・MBが2枚ブロック(ストレートはOP)、オフブロッカーはアタックラインへ下がってフェイントを拾い、後衛はストレート・クロス・エンドライン側の外周に立つ。クロスに抜けたボールをレシーブしてセッター位置へ、セッターが後衛ならOPが2本目",
+    "pt": "Contra a entrada adversária, oposto e central fazem bloqueio duplo (o oposto fecha a paralela), o bloqueador livre recua até a linha de ataque para a largada e o fundo fica nas bordas: paralela, diagonal e fundo. A bola na diagonal é defendida para o alvo do levantador; com o levantador no fundo, o oposto faz o segundo toque",
+    "es": "Contra la punta rival, opuesto y central forman bloqueo doble (el opuesto cierra la línea), el bloqueador libre baja a la línea de ataque para la finta y el zaguero se coloca en los bordes: línea, diagonal y fondo. El balón en diagonal se defiende al objetivo del colocador; con el colocador zaguero, el opuesto hace el segundo toque",
+    "zh": "对方4号位进攻时，接应和副攻组成双人拦网(接应封直线)，不拦网的前排退到进攻线接吊球，后排站在直线、斜线和底线一圈。防起斜线球送到二传位置，二传在后排时由接应传第二球",
+    "it": "Contro la banda avversaria, opposto e centrale fanno muro a due (l'opposto chiude la parallela), il giocatore fuori dal muro scende alla linea d'attacco per i pallonetti e la seconda linea sta sui bordi: parallela, diagonale e fondo. La palla in diagonale viene difesa verso il palleggiatore; con il palleggiatore in seconda linea, il secondo tocco è dell'opposto",
+    "pl": "Przy ataku lewego skrzydła rywali atakujący i środkowy stawiają podwójny blok (atakujący zamyka linię), wolny blokujący cofa się do linii ataku na kiwki, a tył staje na krawędziach: linia, skos i głąb. Piłkę po skosie broni się do rozgrywającego; gdy rozgrywający jest w tyle, drugie odbicie wykonuje atakujący",
+    "fr": "Contre l'aile gauche adverse, l'opposé et le central font un contre à deux (l'opposé ferme la ligne), le joueur hors contre recule à la ligne d'attaque pour les feintes et l'arrière se place sur les bords : ligne, diagonale et fond. La balle en diagonale est défendue vers la cible du passeur ; passeur à l'arrière, l'opposé fait la deuxième touche",
+    "de": "Gegen den gegnerischen Außenangreifer stellen Diagonal und Mitte einen Doppelblock (Diagonal sperrt die Linie), der freie Blocker fällt zur Angriffslinie für Lobs zurück, und das Hinterfeld steht an den Rändern: Linie, Diagonale und tief. Der Diagonalball wird zum Zuspielerziel abgewehrt; steht der Zuspieler hinten, spielt der Diagonalangreifer den zweiten Ball",
+    "sr": "Protiv levog krila protivnika korektor i srednji postavljaju dvojni blok (korektor zatvara paralelu), slobodni bloker se povlači do linije napada zbog kratkih lopti, a zadnja linija stoji po ivicama: paralela, dijagonala i dubina. Loptu po dijagonali brani se ka tehničaru; kad je tehničar u zadnjoj liniji, drugi dodir ima korektor",
+    "tr": "Rakibin sol kanat hücumuna pasör çaprazı ve orta oyuncu ikili blok yapar (çizgiyi pasör çaprazı kapatır), bloğa girmeyen oyuncu plase için hücum çizgisine iner, arka sıra kenarlarda durur: çizgi, çapraz ve derin. Çapraza giden top pasör hedefine savunulur; pasör arka sıradaysa ikinci topu pasör çaprazı oynar",
+    "ru": "Против нападающего из зоны 4 соперника диагональный и центральный ставят двойной блок (диагональный закрывает линию), свободный блокирующий отходит к линии атаки на скидки, а задняя линия встаёт по краям: линия, диагональ и глубина. Мяч по диагонали принимают в зону связующего; если связующий в задней линии, вторую передачу делает диагональный"
+   },
+   "tags": {
+    "skill": "defense",
+    "level": "high",
+    "system": "-"
+   },
+   "author": "RallyBoard",
+   "addedAt": "2026-12-02",
+   "frames": 4,
+   "code": "RB1.eNrVV01v0zAY_iuVuYDowR9xvm77YOIAAmlHxMFtnTVa1lRJtjKq3nrYhQMSh0kwCS6ckOA4JP5Rtv-AEyepnTbpENEElyq24_d53ievn9edgzPgoj5IgAtu3_1Kv35Lv1_fLn_0bi4u05_L3kN8c3XdS68_pF-ueo97tx-XN5-WvfT9Zfr54hHogwFw5-DM57PDhCVcBPFOg0DMe4E_nfIRcD0WxFzED4_5JAbuqznwxSyYYhuJ1479ST4K2DmPxDjh7ESMd8RjPGbTLODQj4YBFxPDMAgjMfHAow6HAzETsAEPxIwlnqMwyN5-8TTb6r_leVZvxC-EfXAOXIPARX8FjjsDR2iF_ny3ho7xRnTSGTpRUn9ZAyfGRnCjM3D7DrqbWAOn3emOV-jPGmQ3HQ3c7A58hX3YoHotcasZe7cVmwxs7JkKttGiOjFoDk4IVcHtzsDJHYq9Bu50Bo5bit3ZlLgDO8OmbaoTmTii6id3UGfg5vZSR6aGjTvDbil1hNbzHmBHcbcBy7tBtWnEY_9oIhbiWXacVP4WXbwW_YRFWZcQT6OIzfzJkdIzRtjJaj85z6mzKApnYjgN_Uki38rC0aIOYF4H2pGAGUCVqAl36EF27Gf-KBkDV7w1YvE461lJdCpaVpxEzD8aJ3JcJShY0G0sKkyjZGEXpmB0RsLcKkXZewxYSoEkLQPZGosD8wA9sTayKNp3Mw1rG42qAVc0EJE0aE2Mv6Fhb6NhS0yTliyEOUheVo3F3j4x9v-AhdjsReyEK5XqYcfJGcR-4ofZvWcubzzufO1OIm8j7nztuiAvCu58rZXLJq6HyruNbLB6qLwFyuanh6p2WNWCYqGya-ihqgWnWHD0DcJti0iqH0on1CPlZiVtqkhDdRLpIbUdwh4W1Qf3CIT3o295bkmDvBaqy2vWdlTyVs4E713eyhVxXV7FLjV5UZu8yvnV5F35C67Ja9YWSnmtlS3q8kK5wSo1qeQtPwiiDdVr0H9HXrX3aPLiFnmLAlpTt4SnsF68ZbnThuItJVnzBrupeCH8D9RVHXyR2TCb-Cd74o9ncYNIeCTuO2ix-A2K8xPG"
   },
   {
    "id": "rcv-42-s3",
