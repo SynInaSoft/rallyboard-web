@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RallyBoard — Privacy Policy</title>
+<title>RallyBoard Privacy Policy</title>
 <style>
   body { font-family: -apple-system, "Segoe UI", Roboto, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
          max-width: 720px; margin: 0 auto; padding: 32px 20px 80px; color: #16233B; line-height: 1.7; }
@@ -16,55 +16,73 @@
 </head>
 <body>
 
-<h1>RallyBoard — Privacy Policy</h1>
-<p class="muted">Effective date: 2026-11-05 (previous version: 2026-10-25) · Developer: SynIna Soft</p>
+<h1>RallyBoard Privacy Policy</h1>
+<p class="muted">Effective date: 2026-12-03 (previous version: 2026-11-05) · Developer: SynIna Soft</p>
 
 <h2>The short version</h2>
-<p><strong>RallyBoard stores everything on your device.</strong> Boards, rotations, formations, animations, and player rosters live in local storage on your phone. There are no accounts, no ads, no tracking across apps, and no server of ours — the app works fully offline. What leaves your device is anonymous usage statistics (which features are used), purchase validation if you buy Pro, and app update checks — all described below.</p>
+<p><strong>RallyBoard stores your work on your device.</strong> Your boards (rotations/formations/animations) and player rosters live in local storage on your phone, and the app works fully offline. There are no ads and no tracking across apps. Only a few things leave your device: anonymous usage statistics (which features are used) and app update checks. If you buy Pro, purchase validation is sent too. Gallery likes and submissions, plus the optional Rally Cloud sign-in and sync, are sent only if you use them. All of this is described below.</p>
 
 <h2>Data stored on your device</h2>
-<p>Saved boards, player rosters (numbers, names, positions you enter), formations, animations, and app settings are saved locally on your device. This data does not leave your device unless you explicitly share it yourself — for example by exporting a board image or a backup text and sending it through an app of your choice. Your device's standard backup (e.g. iCloud backup) may include the app's data, under Apple's terms.</p>
+<p>The following are saved locally on your device: saved boards; player rosters (the numbers/names/positions you enter); formations; animations; app settings. This data does not leave your device unless you explicitly share it yourself, for example by exporting a board image or a backup text and sending it through an app of your choice. Your device's standard backup (e.g. iCloud backup) may include the app's data, under Apple's terms.</p>
 
 <h2>Data we do NOT collect</h2>
 <ul>
-  <li>No account, email, or sign-up of any kind</li>
+  <li>No account or email unless you choose to sign in to Rally Cloud (see below)</li>
   <li>No tracking across other apps or websites, no advertising identifiers</li>
   <li>No advertising or advertising identifiers</li>
-  <li>No location (precise or approximate), contacts, camera, or photo access</li>
-  <li>No server of ours — the app never uploads your boards or rosters, except a play you choose to submit to the gallery (see below)</li>
+  <li>No access to location (precise or approximate), contacts or the camera/photos</li>
+  <li>Your boards and rosters stay on your device unless you turn on Rally Cloud sync or submit a play to the gallery (see below)</li>
 </ul>
 
 <h2>Anonymous usage statistics</h2>
-<p>To understand which features are useful and to prioritize improvements, RallyBoard sends anonymous usage events to PostHog, an analytics service (servers in the United States). An event is a simple signal such as "match mode opened", "a drawing was created" or "an animation was played", together with the app version, app language, the device's region setting (for example, US), device model, OS version and a randomly generated installation identifier that is not linked to you. Your IP address is not stored and no location is collected. Usage statistics are kept for 1 year and then deleted. <strong>We never send player names, rosters, board contents, scores or anything you type.</strong> This data is not used for advertising and is not shared with third parties other than PostHog, which processes it on our behalf. See <a href="https://posthog.com/privacy">PostHog's privacy policy</a>.</p>
+<p>To understand which features are useful and to prioritize improvements, RallyBoard sends anonymous usage events to PostHog, an analytics service (servers in the United States). An event is a simple signal such as "match mode opened", "a drawing was created" or "an animation was played". Each event carries the app version and language, the device's region setting (for example, US) and device model, the OS version, plus a randomly generated installation identifier that is not linked to you. Your IP address is not stored and no location is collected. Usage statistics are kept for 1 year and then deleted. <strong>We never send player names or rosters. Board contents and scores stay on your device too, as does anything you type.</strong> This data is not used for advertising and is not shared with third parties other than PostHog, which processes it on our behalf. See <a href="https://posthog.com/privacy">PostHog's privacy policy</a>.</p>
 
 <h2>Submitting a play to the gallery (optional)</h2>
-<p>If you tap <strong>Submit</strong> in the play gallery, the app sends the play you chose — positions, movements and lines only, with <strong>player names removed</strong> — together with the title, skill, level, system, the optional description, the name and team or school you type, the app language and the device platform and app version. It is sent to Google Forms (Google LLC) and stored in our Google account so that we can review it. If we publish it, the play, its title and description and the name and team you entered (or "Anonymous coach") become visible to everyone in the gallery. Nothing is sent unless you submit. To withdraw a submission or a published play, email <strong>syninasoft@gmail.com</strong>.</p>
+<p>If you tap <strong>Submit</strong> in the play gallery, the app sends the play you chose (positions and movements plus drawn lines only, with <strong>player names removed</strong>). Along with it go the title, the tags you picked (skill/level/system) and the optional description. The name and team or school you type are sent too, along with the app language and version and the device platform. It is sent to our server (Supabase), or to Google Forms (Google LLC) if our server cannot be reached, and stored so that we can review it. If we publish it, everyone in the gallery can see the play with its title and description. The name and team you entered (or "Anonymous coach") are shown with it. Nothing is sent unless you submit. To withdraw a submission or a published play, email <strong>syninasoft@gmail.com</strong>.</p>
+
+<h2>Likes and import counts in the shared gallery (optional)</h2>
+<p>When you first like a play, import a play from the gallery, or submit a play, the app creates an anonymous account for you on our server. It has only a random ID: no name or email, and no phone number. We use it to count each like and each import once per person and to show the totals to everyone. It also lets the app show you the review status of the plays you submitted. Other users can see the totals but not who liked or imported what.</p>
+<p>Stored with that ID: the gallery IDs of the plays you liked or imported along with the time, plus the plays you submitted (the same fields described in the section above). If you never like or import a play and never submit one, no account is created and nothing is sent.</p>
+<p>Anonymous accounts that have had no activity for 90 days are deleted, together with their likes and imports. Submissions are kept until they are reviewed; published plays stay in the gallery until you ask us to remove them. Uninstalling the app does not delete the account on the server, because we cannot tell who it belongs to without your submission number. To delete it, email <strong>syninasoft@gmail.com</strong> with the submission number shown in the app, or wait for the 90 days.</p>
+<p>Service provider: Supabase, Inc. (United States). Data is stored in the Seoul, South Korea region (Northeast Asia) and is sent over HTTPS.</p>
+
+<h2 id="cloud">Rally Cloud (optional sign-in and sync between devices)</h2>
+<p>If you sign in with Apple or Google and subscribe to Rally Cloud, your saved plays (the board library) and your rosters are kept the same on up to 3 devices. Devices are counted separately for each app (devices registered in RallyStat do not count toward RallyBoard's 3). The current screen is not uploaded, and neither are match records or settings; they stay separate on each device.</p>
+<p>Stored when you sign in: a random account ID, your sign-in method, your email (if you choose Apple's Hide My Email, the relay address), a random device ID and the model name of each registered device, and the time of the last sync. We never receive your password.</p>
+<p>Stored when you subscribe and sync: the names and contents of your saved plays and your rosters (number/name/position/team plus display color and shape). If you turn on "Upload numbers only, without player names", player names are not sent to our server.</p>
+<p>RevenueCat checks your subscription using the store receipt, with your account ID as the RevenueCat user ID. Rally Cloud is shared with our other app, RallyStat: sign in with the same account and a subscription bought in either app works in both. Each app's synced data is stored separately.</p>
+<p>Where it is stored: our server (Supabase, Seoul, South Korea region), operated by Supabase, Inc. (United States), and sent over HTTPS.</p>
+<p>Retention: if two devices change the same play or roster at the same time and one version is overwritten, we keep up to the 3 most recent overwritten versions for 30 days. Devices that have not connected for 60 days are removed from your device list; the random device ID and model name are deleted when you delete your account. 180 days after the subscription ends, the contents of your uploaded plays and rosters (including their names) are deleted, and only a record of what was deleted and when is kept (it uses random IDs and times) until you delete your account. Deleting your account removes the account and all of these records right away.</p>
+<p>If you never sign in, no account is created and nothing in this section is sent. To delete your account, see <a href="delete-account.html">Delete your RallyBoard account</a>.</p>
 
 <h2>In-app purchases</h2>
-<p>If you purchase RallyBoard Pro, the payment is processed entirely by Apple (App Store) or Google (Google Play), depending on your device. To validate and restore your purchase, the app uses RevenueCat, a purchase-management service. RevenueCat receives an anonymous, randomly generated identifier and your purchase status — never your name, email, or board data. See <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a>.</p>
+<p>If you purchase RallyBoard Pro, the payment is processed entirely by Apple (App Store) or Google (Google Play), depending on your device. To validate and restore your purchase, the app uses RevenueCat, a purchase-management service. RevenueCat receives a randomly generated identifier and your purchase status, never your name or email and never your board data. If you sign in to Rally Cloud, your random account ID is used as that identifier and your Rally Cloud subscription status is also checked (see Rally Cloud above). See <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a>.</p>
 
-<h2>Service providers, international transfer and retention</h2>
+<h2>Service providers: international transfer and retention</h2>
 <p>To work and to improve, the app sends the data below to these services. It is sent over an encrypted connection (HTTPS) from time to time while you use the app.</p>
 <ul>
-  <li><strong>PostHog Inc.</strong> (United States) — usage statistics: a random install identifier, screen and feature usage events, device type, operating system and app version, and the device's language and region settings (for example, en, US). Kept for 1 year, then deleted.</li>
-  <li><strong>RevenueCat Inc.</strong> (United States) — purchase validation and restore: a random identifier and your purchase status. Kept until you ask us to delete it.</li>
-  <li><strong>Expo (650 Industries, Inc.)</strong> (United States) — checking for app updates: a random per-install identifier (EAS client ID), app version and platform (iOS or Android).</li>
-  <li><strong>Google LLC</strong> (United States) — receiving gallery submissions (Google Forms): only what you submit, described above. Kept until the play is reviewed; published plays stay in the gallery until you ask us to remove them.</li>
+  <li><strong>PostHog Inc.</strong> (United States). Usage statistics: a random install identifier; screen and feature usage events; device type; operating system and app version; the device's language and region settings (for example, en, US). Kept for 1 year, then deleted.</li>
+  <li><strong>RevenueCat Inc.</strong> (United States). Purchase validation and restore: a random identifier and your purchase status, including Rally Cloud subscription status. Kept until you ask us to delete it.</li>
+  <li><strong>Expo (650 Industries, Inc.)</strong> (United States). Checking for app updates: a random per-install identifier (EAS client ID), app version and platform (iOS or Android).</li>
+  <li><strong>Google LLC</strong> (United States). Receiving gallery submissions when our server cannot be reached (Google Forms): only what you submit, described above. Kept until the play is reviewed; published plays stay in the gallery until you ask us to remove them.</li>
+  <li><strong>Supabase, Inc.</strong> (United States; data stored in the Seoul, South Korea region). The anonymous gallery account (likes, imports, submissions; deleted after 90 days without activity) and Rally Cloud accounts and synced data (retention described in the Rally Cloud section).</li>
+  <li><strong>Apple (Sign in with Apple)</strong> and <strong>Google (Google Sign-In)</strong>. Only if you sign in to Rally Cloud: they confirm your sign-in and give us your account email (or Apple's relay address).</li>
 </ul>
 <p>Your device's IP address is processed by these services while communicating, but it is not stored with usage statistics or crash reports, and no location (precise or approximate) is collected. Transfers to the United States rely on the safeguards offered by those providers (for example, the EU Standard Contractual Clauses).</p>
 <p>How to refuse: uninstalling the app stops all sending. To have data that was already sent deleted, email <strong>syninasoft@gmail.com</strong>.</p>
 
 <h2>Children's privacy</h2>
-<p>RallyBoard is a tool for coaches and PE teachers and does not knowingly collect any personal information from anyone, including children. Player names entered by a coach stay on the coach's device.</p>
+<p>RallyBoard is a tool for coaches and PE teachers and does not knowingly collect any personal information from anyone, including children. Player names entered by a coach stay on the coach's device, unless the coach turns on Rally Cloud sync with player names included.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, the updated version will be posted at this URL with a new effective date.</p>
 
 <h2 id="delete">Deleting your data</h2>
-<p>RallyBoard (developer: Synina Soft) has no accounts. To delete your data:</p>
+<p>Accounts exist only if you sign in to Rally Cloud. To delete one, see <a href="delete-account.html">Delete your RallyBoard account</a>. To delete other data:</p>
 <ol>
   <li><strong>Data on your device</strong> (boards, rosters, formations, animations, settings): uninstall the app, or delete items inside the app. This removes it immediately.</li>
   <li><strong>Anonymous usage statistics and purchase records</strong> (the random installation identifier, usage events, purchase status): email <strong>syninasoft@gmail.com</strong> with the subject "RallyBoard data deletion". Include your device type and, if possible, the approximate date you installed the app. We delete the matching analytics data within 30 days.</li>
+  <li><strong>Anonymous gallery account</strong> (likes, imports, submissions): email <strong>syninasoft@gmail.com</strong> with the submission number shown in the app, or wait: it is deleted after 90 days without activity.</li>
 </ol>
 <p>Purchase transaction records kept by Apple or Google are governed by their own policies. Uninstalling the app also stops all future data collection.</p>
 
@@ -73,60 +91,928 @@
 
 <div class="lang-divider"></div>
 
-<h1 id="ko">RallyBoard(랠리보드) — 개인정보처리방침</h1>
-<p class="muted">시행일: 2026-11-05 (이전 판: 2026-10-25) · 개발사: SynIna Soft</p>
+<h1 id="ko">RallyBoard(랠리보드) 개인정보처리방침</h1>
+<p class="muted">시행일: 2026-12-03 (이전 판: 2026-11-05) · 개발사: SynIna Soft</p>
 
 <h2>요약</h2>
-<p><strong>RallyBoard의 모든 데이터는 사용자의 기기에 저장됩니다.</strong> 작전판, 로테이션, 대형, 애니메이션, 선수 명단은 휴대폰의 로컬 저장소에 보관됩니다. 계정·광고·앱 간 추적이 전혀 없고 자체 서버도 없습니다 — 앱은 완전 오프라인으로 동작합니다. 기기 밖으로 나가는 것은 아래에 설명하는 익명 사용 통계(어떤 기능이 쓰였는지), Pro 구매 시 구매 확인, 앱 업데이트 확인뿐입니다.</p>
+<p><strong>RallyBoard에서 만든 것은 사용자의 기기에 저장됩니다.</strong> 작전판, 로테이션, 대형, 애니메이션, 선수 명단은 휴대폰의 로컬 저장소에 보관되고, 앱은 오프라인으로 모두 동작합니다. 광고와 앱 간 추적은 없습니다. 기기 밖으로 나가는 것은 익명 사용 통계(어떤 기능이 쓰였는지), Pro 구매 시 구매 확인, 앱 업데이트 확인, 그리고 직접 쓸 때만 갤러리 좋아요·제출과 Rally 클라우드 로그인·동기화(선택)입니다. 모두 아래에 적었습니다.</p>
 
 <h2>기기에 저장되는 데이터</h2>
 <p>저장한 작전판, 선수 명단(직접 입력한 등번호·이름·포지션), 대형, 애니메이션, 앱 설정은 기기 내 로컬 저장소에 저장됩니다. 사용자가 직접 공유하지 않는 한(예: 보드 이미지 내보내기, 백업 텍스트를 원하는 앱으로 전송) 이 데이터는 기기를 떠나지 않습니다. 기기의 표준 백업(예: iCloud 백업)에는 Apple의 약관에 따라 앱 데이터가 포함될 수 있습니다.</p>
 
 <h2>수집하지 않는 것</h2>
 <ul>
-  <li>계정·이메일·가입 절차 없음</li>
+  <li>Rally 클라우드에 직접 로그인하지 않으면 계정·이메일 없음(아래 참고)</li>
   <li>다른 앱·웹사이트에 걸친 추적 없음, 광고 식별자 없음</li>
   <li>광고·광고 식별자 없음</li>
   <li>위치(정밀·대략 모두)·연락처·카메라·사진 수집·접근 없음</li>
-  <li>자체 서버 없음 — 작전판·명단을 업로드하지 않습니다(직접 갤러리에 제출한 작전만 예외, 아래 참고)</li>
+  <li>작전판·명단은 Rally 클라우드 동기화를 켜거나 갤러리에 작전을 제출할 때만 기기 밖으로 나갑니다(아래 참고)</li>
 </ul>
 
 <h2>익명 사용 통계</h2>
 <p>어떤 기능이 유용한지 파악하고 개선 우선순위를 정하기 위해, RallyBoard는 분석 서비스인 PostHog(미국 서버)에 익명 사용 이벤트를 전송합니다. 이벤트는 "경기 모드 열림", "드로잉 생성", "애니메이션 재생" 같은 단순한 신호이며, 앱 버전·앱 언어·기기 지역 설정(예: KR)·기기 모델·OS 버전과 사용자와 연결되지 않는 무작위 설치 식별자가 함께 전송됩니다. IP 주소는 저장하지 않고 위치도 수집하지 않습니다. 사용 통계는 1년 동안 보관한 뒤 삭제합니다. <strong>선수 이름, 명단, 작전판 내용, 점수 등 사용자가 입력한 내용은 절대 전송하지 않습니다.</strong> 이 데이터는 광고에 사용되지 않으며, 저희를 대신해 처리하는 PostHog 외의 제3자와 공유되지 않습니다. <a href="https://posthog.com/privacy">PostHog 개인정보처리방침</a>을 참고하세요.</p>
 
 <h2>작전 갤러리 제출(선택)</h2>
-<p>작전 갤러리에서 <strong>제출하기</strong>를 누르면, 고른 작전(위치·움직임·선만, <strong>선수 이름은 빠짐</strong>)과 제목·기술·수준·시스템, 선택해서 쓴 설명, 직접 쓴 이름과 팀·학교 이름, 앱 언어, 기기 종류(iOS·Android)와 앱 버전을 보냅니다. 이 정보는 검수를 위해 Google 설문지(Google LLC)를 거쳐 개발자의 Google 계정에 저장됩니다. 게시되면 작전과 제목·설명, 쓴 이름과 팀(또는 "익명 코치")이 갤러리에서 누구에게나 보입니다. 제출하지 않으면 아무것도 보내지 않습니다. 제출이나 게시된 작전을 내리려면 <strong>syninasoft@gmail.com</strong>으로 알려 주세요.</p>
+<p>작전 갤러리에서 <strong>제출하기</strong>를 누르면, 고른 작전(위치·움직임·선만, <strong>선수 이름은 빠짐</strong>)과 제목·기술·수준·시스템, 선택해서 쓴 설명, 직접 쓴 이름과 팀·학교 이름, 앱 언어, 기기 종류(iOS·Android)와 앱 버전을 보냅니다. 이 정보는 검수를 위해 우리 서버(Supabase)로, 서버에 닿지 않으면 Google 설문지(Google LLC)로 보내 저장합니다. 게시되면 작전과 제목·설명, 쓴 이름과 팀(또는 "익명 코치")이 갤러리에서 누구에게나 보입니다. 제출하지 않으면 아무것도 보내지 않습니다. 제출이나 게시된 작전을 내리려면 <strong>syninasoft@gmail.com</strong>으로 알려 주세요.</p>
+
+<h2>좋아요·가져간 수·공유 갤러리(선택)</h2>
+<p>갤러리에서 처음 좋아요를 누르거나, 작전을 가져오거나, 작전을 제출하면 앱이 우리 서버에 익명 계정을 하나 만듭니다. 이 계정에는 무작위 ID만 있고 이름·이메일·전화번호는 없습니다. 좋아요와 가져가기를 한 사람당 한 번씩 세어 합계를 모두에게 보여 주고, 내가 낸 작전의 검수 상태를 보여 주는 데 씁니다. 다른 사용자는 합계만 볼 수 있고 누가 무엇을 눌렀는지는 볼 수 없습니다.</p>
+<p>그 ID와 함께 저장하는 것: 좋아요나 가져가기를 한 작전의 갤러리 번호와 시각, 내가 제출한 작전(위 절에 적은 항목과 같음). 좋아요·가져가기·제출을 한 번도 하지 않으면 계정을 만들지 않고 아무것도 보내지 않습니다.</p>
+<p>90일 동안 아무 활동이 없는 익명 계정은 좋아요·가져가기 기록과 함께 지웁니다. 제출한 작전은 검수가 끝날 때까지 보관하고, 공개된 작전은 삭제를 요청할 때까지 갤러리에 남습니다. 앱을 지워도 서버의 계정은 지워지지 않습니다. 제출 번호 없이는 누구 계정인지 알 수 없기 때문입니다. 지우려면 앱에 보이는 제출 번호를 적어 <strong>syninasoft@gmail.com</strong>으로 메일을 보내거나 90일을 기다려 주세요.</p>
+<p>처리 위탁: Supabase, Inc.(미국). 대한민국 서울 리전(Northeast Asia, Seoul)에 저장하고 HTTPS로 주고받습니다.</p>
+
+<h2 id="cloud-ko">Rally 클라우드(선택, 로그인·기기 간 동기화)</h2>
+<p>Apple 또는 Google로 로그인하고 Rally 클라우드를 구독하면, 저장한 작전(작전판 보관함)과 선수 명단을 기기 3대까지 같게 맞춥니다. 기기 수는 앱마다 따로 셉니다(RallyStat에 등록한 기기는 RallyBoard 3대에 들어가지 않음). 지금 화면, 경기 기록, 설정은 올리지 않고 기기마다 따로 둡니다.</p>
+<p>로그인하면 저장하는 것: 계정 ID(무작위), 로그인 수단, 이메일(Apple 「나의 이메일 가리기」를 고르면 그 대리 주소), 등록한 기기의 무작위 기기 ID와 기기 모델 이름, 마지막 동기화 시각. 비밀번호는 받지 않습니다.</p>
+<p>구독하고 동기화를 켜면 저장하는 것: 저장한 작전의 이름과 내용, 선수 명단(번호·이름·포지션·팀·표시 색과 모양). 「선수 이름 빼고 등번호만 올리기」를 켜면 명단의 선수 이름은 서버로 보내지 않습니다.</p>
+<p>구독 상태는 RevenueCat이 스토어 영수증으로 확인하고, 계정 ID를 RevenueCat 사용자 ID로 씁니다. Rally 클라우드는 같은 회사 앱 RallyStat과 함께 쓰는 구독이라, 같은 계정으로 로그인하면 두 앱 어디서 구독해도 함께 열립니다. 각 앱의 동기화 데이터는 앱별로 따로 저장됩니다.</p>
+<p>저장 위치: 서버(Supabase, 대한민국 서울 리전). 서버 운영 회사는 Supabase, Inc.(미국)이고, HTTPS로 주고받습니다.</p>
+<p>보관 기간: 두 기기에서 같은 작전·명단을 동시에 고쳐 한쪽 판이 밀리면, 밀린 판을 최근 3개까지 30일 동안 보관합니다. 60일 동안 접속하지 않은 기기는 기기 목록에서 빠지고, 그 기기의 무작위 ID와 모델 이름 기록은 계정을 지울 때 함께 지웁니다. 구독이 끝나고 180일이 지나면 올린 작전·명단의 내용(이름 포함)을 지우고, 무엇이 언제 지워졌는지만 무작위 ID와 시각으로 계정을 지울 때까지 남깁니다. 계정 삭제를 하면 계정과 이 모든 기록을 바로 지웁니다.</p>
+<p>로그인하지 않으면 계정을 만들지 않고 이 절의 어떤 것도 보내지 않습니다. 계정 삭제 방법은 <a href="delete-account.html#ko">RallyBoard 계정 삭제</a>를 보세요.</p>
 
 <h2>인앱 구매</h2>
-<p>RallyBoard Pro를 구매하는 경우 결제는 사용하는 기기에 따라 Apple(App Store) 또는 Google(Google Play)이 전적으로 처리합니다. 구매 확인·복원을 위해 구매 관리 서비스인 RevenueCat을 사용하며, RevenueCat은 무작위로 생성된 익명 식별자와 구매 상태만 전달받습니다. 이름, 이메일, 작전판 데이터는 절대 전달되지 않습니다. <a href="https://www.revenuecat.com/privacy">RevenueCat 개인정보처리방침</a>을 참고하세요.</p>
+<p>RallyBoard Pro를 구매하는 경우 결제는 사용하는 기기에 따라 Apple(App Store) 또는 Google(Google Play)이 전적으로 처리합니다. 구매 확인·복원을 위해 구매 관리 서비스인 RevenueCat을 사용하며, RevenueCat은 무작위로 생성된 식별자와 구매 상태만 전달받습니다. 이름, 이메일, 작전판 데이터는 절대 전달되지 않습니다. Rally 클라우드에 로그인하면 무작위 계정 ID를 그 식별자로 쓰고 Rally 클라우드 구독 상태도 확인합니다(위 Rally 클라우드 절 참고). <a href="https://www.revenuecat.com/privacy">RevenueCat 개인정보처리방침</a>을 참고하세요.</p>
 
 <h2>처리 위탁·국외 이전·보관 기간</h2>
 <p>앱은 동작과 개선을 위해 아래 서비스로 다음 정보를 보냅니다. 앱을 쓰는 동안 암호화된 연결(HTTPS)로 수시로 전송됩니다.</p>
 <ul>
-  <li><strong>PostHog Inc.</strong>(미국) — 사용 통계: 무작위 설치 ID, 화면·기능 사용 이벤트, 기기 종류·운영체제·앱 버전, 기기 언어·지역 설정(예: ko, KR). 1년 보관 뒤 삭제합니다.</li>
-  <li><strong>RevenueCat Inc.</strong>(미국) — 구매 확인·복원: 무작위 식별자와 구매 상태. 삭제를 요청할 때까지 보관합니다.</li>
-  <li><strong>Expo(650 Industries, Inc.)</strong>(미국) — 앱 업데이트 확인: 설치마다 무작위로 만든 식별자(EAS 클라이언트 ID), 앱 버전, 플랫폼(iOS·Android).</li>
-  <li><strong>Google LLC</strong>(미국) — 작전 갤러리 제출 접수(Google 설문지): 위에 적은 제출 내용만. 검수가 끝날 때까지 보관하고, 게시된 작전은 내려 달라고 요청할 때까지 갤러리에 둡니다.</li>
+  <li><strong>PostHog Inc.</strong>(미국). 사용 통계: 무작위 설치 ID, 화면·기능 사용 이벤트, 기기 종류·운영체제·앱 버전, 기기 언어·지역 설정(예: ko, KR). 1년 보관 뒤 삭제합니다.</li>
+  <li><strong>RevenueCat Inc.</strong>(미국). 구매 확인·복원: 무작위 식별자와 구매 상태(Rally 클라우드 구독 상태 포함). 삭제를 요청할 때까지 보관합니다.</li>
+  <li><strong>Expo(650 Industries, Inc.)</strong>(미국). 앱 업데이트 확인: 설치마다 무작위로 만든 식별자(EAS 클라이언트 ID), 앱 버전, 플랫폼(iOS·Android).</li>
+  <li><strong>Google LLC</strong>(미국). 우리 서버에 닿지 않을 때의 작전 갤러리 제출 접수(Google 설문지): 위에 적은 제출 내용만. 검수가 끝날 때까지 보관하고, 게시된 작전은 내려 달라고 요청할 때까지 갤러리에 둡니다.</li>
+  <li><strong>Supabase, Inc.</strong>(미국, 저장 지역 대한민국 서울 리전). 갤러리 익명 계정(좋아요·가져가기·제출, 90일 활동 없으면 삭제)과 Rally 클라우드 계정·동기화 데이터(보관 기간은 Rally 클라우드 절).</li>
+  <li><strong>Apple(Sign in with Apple)</strong>·<strong>Google(Google 로그인)</strong>. Rally 클라우드에 로그인할 때만: 로그인을 확인하고 계정 이메일(또는 Apple 대리 주소)을 알려 줍니다.</li>
 </ul>
-<p>통신 과정에서 기기의 IP 주소가 각 서비스에서 처리되지만, 사용 통계·오류 보고에는 저장하지 않으며 위치(정밀·대략 모두)는 수집하지 않습니다. 미국으로의 이전은 각 제공자가 제공하는 보호조치(예: EU 표준계약조항)에 따릅니다.</p>
+<p>통신 과정에서 기기의 IP 주소가 각 서비스에서 처리되지만, 사용 통계에는 저장하지 않으며 위치(정밀·대략 모두)는 수집하지 않습니다. 미국으로의 이전은 각 회사가 마련한 보호조치(예: EU 표준계약조항)에 따릅니다.</p>
 <p>거부 방법: 앱을 삭제하면 모든 전송이 멈춥니다. 이미 보낸 정보의 삭제는 <strong>syninasoft@gmail.com</strong>으로 요청해 주세요.</p>
 
 <h2>아동의 개인정보</h2>
-<p>RallyBoard는 코치와 체육 교사를 위한 도구이며, 아동을 포함한 누구의 개인정보도 의도적으로 수집하지 않습니다. 코치가 입력한 선수 이름은 코치의 기기에만 저장됩니다.</p>
+<p>RallyBoard는 코치와 체육 교사를 위한 도구이며, 아동을 포함한 누구의 개인정보도 의도적으로 수집하지 않습니다. 코치가 입력한 선수 이름은 코치의 기기에만 저장됩니다. 코치가 선수 이름을 포함해 Rally 클라우드 동기화를 켠 경우만 예외입니다.</p>
 
 <h2>변경</h2>
 <p>본 방침이 변경되면 새 시행일과 함께 이 주소에 게시됩니다.</p>
 
 <h2 id="delete-ko">데이터 삭제</h2>
-<p>RallyBoard(개발자: Synina Soft)는 계정이 없습니다. 데이터를 삭제하려면:</p>
+<p>계정은 Rally 클라우드에 로그인한 경우에만 있습니다. 계정 삭제는 <a href="delete-account.html#ko">RallyBoard 계정 삭제</a>를 보세요. 그 밖의 데이터를 삭제하려면:</p>
 <ol>
   <li><strong>기기에 저장된 데이터</strong>(작전판·명단·대형·애니메이션·설정): 앱을 삭제하거나 앱 안에서 항목을 지우면 즉시 삭제됩니다.</li>
   <li><strong>익명 사용 통계와 구매 기록</strong>(무작위 설치 식별자, 사용 이벤트, 구매 상태): <strong>syninasoft@gmail.com</strong>으로 제목 "RallyBoard 데이터 삭제"로 메일을 보내 주세요. 기기 종류와 가능하면 설치한 대략의 날짜를 적어 주시면, 해당 분석 데이터를 30일 안에 삭제합니다.</li>
+  <li><strong>갤러리 익명 계정</strong>(좋아요·가져가기·제출): 앱에 보이는 제출 번호를 적어 <strong>syninasoft@gmail.com</strong>으로 메일을 보내 주세요. 90일 동안 활동이 없으면 저절로 삭제됩니다.</li>
 </ol>
 <p>Apple 또는 Google이 보관하는 결제 거래 기록은 각 회사의 정책을 따릅니다. 앱을 삭제하면 이후의 데이터 수집도 모두 멈춥니다.</p>
 
 <h2>문의</h2>
 <p><strong>syninasoft@gmail.com</strong>로 문의해 주세요.</p>
+
+
+<!-- i18n:start -->
+<div class="lang-divider"></div>
+
+<div lang="ja">
+<h1 id="ja">RallyBoard プライバシーポリシー</h1>
+<p class="muted">施行日: 2026-12-03（以前の版: 2026-11-05） · 開発者: SynIna Soft</p>
+
+<h2>要点</h2>
+<p><strong>RallyBoard は作業内容をお使いの端末に保存します。</strong>ボード、ローテーション、フォーメーション、アニメーション、選手名簿はスマートフォンのローカルストレージに保存され、アプリはオフラインですべて使えます。広告はなく、アプリをまたいだトラッキングもありません。端末の外に送られるのは、匿名の利用統計（どの機能が使われたか）、Pro を購入した場合の購入確認、アプリの更新確認、そして利用した場合に限り、ギャラリーのいいねと投稿、任意の Rally Cloud のログインと同期です。これらはすべて以下で説明します。</p>
+
+<h2>端末に保存されるデータ</h2>
+<p>保存したボード、選手名簿（入力した背番号、名前、ポジション）、フォーメーション、アニメーション、アプリの設定は端末内に保存されます。このデータは、ご自身で明示的に共有しない限り端末の外に出ません。たとえば、ボード画像やバックアップのテキストを書き出し、お好きなアプリで送る場合です。端末の標準バックアップ（例: iCloud バックアップ）には、Apple の規約のもとでアプリのデータが含まれることがあります。</p>
+
+<h2>収集しないデータ</h2>
+<ul>
+  <li>Rally Cloud にログインすることを選ばない限り、アカウントやメールアドレスはありません（下記参照）</li>
+  <li>他のアプリやウェブサイトをまたいだトラッキングはなく、広告識別子もありません</li>
+  <li>広告も広告識別子もありません</li>
+  <li>位置情報（正確なものもおおよそのものも）、連絡先、カメラ、写真へのアクセスはありません</li>
+  <li>Rally Cloud の同期をオンにするか、作戦をギャラリーに投稿しない限り、ボードと名簿は端末に残ります（下記参照）</li>
+</ul>
+
+<h2>匿名の利用統計</h2>
+<p>どの機能が役に立っているかを知り、改善の優先順位を決めるため、RallyBoard は匿名の利用イベントを分析サービスの PostHog（サーバーは米国）に送ります。イベントとは「試合モードを開いた」「描画を作成した」「アニメーションを再生した」といった単純な信号で、アプリのバージョン、アプリの言語、端末の地域設定（例: US）、端末の機種、OS のバージョン、そしてあなたに結び付かない、ランダムに生成されたインストール識別子と一緒に送られます。IP アドレスは保存されず、位置情報も収集しません。利用統計は1年間保存された後に削除されます。<strong>選手名、名簿、ボードの内容、スコア、入力した文字は一切送りません。</strong>このデータは広告には使われず、当社に代わって処理を行う PostHog 以外の第三者とは共有しません。<a href="https://posthog.com/privacy">PostHog のプライバシーポリシー</a>をご覧ください。</p>
+
+<h2>ギャラリーへの作戦の投稿（任意）</h2>
+<p>作戦ギャラリーで<strong>投稿する</strong>をタップすると、アプリは選んだ作戦（位置、動き、線のみで、<strong>選手名は除かれます</strong>）を、タイトル、技術、レベル、システム、任意の説明、入力した名前とチームまたは学校、アプリの言語、端末のプラットフォームとアプリのバージョンと一緒に送ります。送り先は当社のサーバー（Supabase）で、当社のサーバーに接続できない場合は Google フォーム（Google LLC）です。審査のために保存されます。公開した場合、作戦、そのタイトルと説明、入力した名前とチーム（または「匿名のコーチ」）がギャラリーで誰でも見られるようになります。投稿しない限り何も送られません。投稿や公開された作戦を取り下げるには、<strong>syninasoft@gmail.com</strong> にメールしてください。</p>
+
+<h2>いいね、取り込み数、共有ギャラリー（任意）</h2>
+<p>初めて作戦にいいねをしたとき、ギャラリーから作戦を取り込んだとき、または作戦を投稿したとき、アプリは当社のサーバーに匿名アカウントを作成します。このアカウントにはランダムな ID があり、名前、メールアドレス、電話番号はありません。これを使って、いいねと取り込みを1人1回として数え、合計を全員に表示し、あなたが投稿した作戦の審査状況をあなたに表示します。他の利用者には合計が見えますが、誰が何にいいねをしたか、何を取り込んだかは見えません。</p>
+<p>その ID とともに保存されるもの: いいねまたは取り込みをした作戦のギャラリー ID、その時刻、投稿した作戦（上の項で説明したのと同じ項目）。いいね、取り込み、投稿を一度もしなければ、アカウントは作成されず、何も送られません。</p>
+<p>90日間利用のない匿名アカウントは、そのいいねと取り込みとともに削除されます。投稿は審査されるまで保存され、公開された作戦は削除を依頼されるまでギャラリーに残ります。アプリをアンインストールしてもサーバー上のアカウントは削除されません。投稿番号がないと、誰のアカウントか当社には分からないためです。削除するには、アプリに表示される投稿番号を添えて <strong>syninasoft@gmail.com</strong> にメールするか、90日が過ぎるのをお待ちください。</p>
+<p>サービス提供者: Supabase, Inc.（米国）。データは韓国ソウルのリージョン（北東アジア）に保存され、HTTPS で送られます。</p>
+
+<h2 id="cloud-ja">Rally Cloud（任意のログインと端末間の同期）</h2>
+<p>Apple または Google でログインして Rally Cloud を購読すると、保存した作戦（ボード保管箱）と名簿が最大3台の端末で同じ状態に保たれます。端末はアプリごとに別に数えます（RallyStat に登録した端末は RallyBoard の3台に含まれません）。今の画面、試合記録、設定はアップロードされず、端末ごとに別のままです。</p>
+<p>ログインしたときに保存されるもの: ランダムなアカウント ID、ログイン方法、メールアドレス（Apple の「メールを非公開」を選んだ場合はリレー用アドレス）、登録した各端末のランダムな端末 ID と機種名、最後に同期した時刻。パスワードを受け取ることはありません。</p>
+<p>購読して同期したときに保存されるもの: 保存した作戦と名簿の名前と内容（背番号、名前、ポジション、チーム、表示の色と形）。「選手名を除いて背番号だけアップロード」をオンにすると、選手名は当社のサーバーに送られません。</p>
+<p>RevenueCat は、アカウント ID を RevenueCat のユーザー ID として、ストアのレシートで購読を確認します。Rally Cloud は当社のもう一つのアプリ RallyStat と共通です。同じアカウントでログインすれば、どちらのアプリで購入した購読も両方で使えます。各アプリの同期データは別々に保存されます。</p>
+<p>保存場所: 当社のサーバー（Supabase、韓国ソウルのリージョン）。運営は Supabase, Inc.（米国）で、HTTPS で送られます。</p>
+<p>保存期間: 2台の端末が同じ作戦や名簿を同時に変更し、一方の版が上書きされた場合、上書きされた版を新しいものから最大3つまで30日間保存します。60日間接続のない端末は端末一覧から外されます。ランダムな端末 ID と機種名はアカウントを削除したときに削除されます。購読が終わってから180日後、アップロードした作戦と名簿の内容（その名前を含む）は削除され、ランダムな ID と時刻を使った、何がいつ削除されたかの記録だけがアカウントを削除するまで保存されます。アカウントを削除すると、アカウントとこれらの記録はすべてすぐに削除されます。</p>
+<p>一度もログインしなければ、アカウントは作成されず、この項の内容は何も送られません。アカウントを削除するには、<a href="delete-account.html#ja">RallyBoard アカウントの削除</a>をご覧ください。</p>
+
+<h2>アプリ内課金</h2>
+<p>RallyBoard Pro を購入した場合、支払いは端末に応じて Apple（App Store）または Google（Google Play）がすべて処理します。購入の確認と復元のため、アプリは購入管理サービスの RevenueCat を使います。RevenueCat が受け取るのはランダムに生成された識別子と購入状況だけで、名前、メールアドレス、ボードのデータは受け取りません。Rally Cloud にログインした場合は、ランダムなアカウント ID がその識別子として使われ、Rally Cloud の購読状況も確認されます（上の Rally Cloud を参照）。<a href="https://www.revenuecat.com/privacy">RevenueCat のプライバシーポリシー</a>をご覧ください。</p>
+
+<h2>サービス提供者、国外への移転、保存期間</h2>
+<p>動作と改善のため、アプリは以下のデータを次のサービスに送ります。アプリを使っている間、暗号化された接続（HTTPS）で随時送られます。</p>
+<ul>
+  <li><strong>PostHog Inc.</strong>（米国）。利用統計: ランダムなインストール識別子、画面と機能の利用イベント、端末の種類、OS とアプリのバージョン、端末の言語と地域の設定（例: en, US）。1年間保存した後に削除します。</li>
+  <li><strong>RevenueCat Inc.</strong>（米国）。購入の確認と復元: ランダムな識別子と購入状況（Rally Cloud の購読状況を含む）。削除を依頼されるまで保存します。</li>
+  <li><strong>Expo (650 Industries, Inc.)</strong>（米国）。アプリの更新確認: インストールごとのランダムな識別子（EAS client ID）、アプリのバージョン、プラットフォーム（iOS または Android）。</li>
+  <li><strong>Google LLC</strong>（米国）。当社のサーバーに接続できないときのギャラリー投稿の受け付け（Google フォーム）: 上で説明した、投稿した内容のみ。作戦が審査されるまで保存し、公開された作戦は削除を依頼されるまでギャラリーに残ります。</li>
+  <li><strong>Supabase, Inc.</strong>（米国。データは韓国ソウルのリージョンに保存）。匿名のギャラリーアカウント（いいね、取り込み、投稿。90日間利用がなければ削除）と、Rally Cloud のアカウントと同期データ（保存期間は Rally Cloud の項に記載）。</li>
+  <li><strong>Apple（Apple でサインイン）</strong>と<strong>Google（Google ログイン）</strong>。Rally Cloud にログインした場合のみ: ログインを確認し、アカウントのメールアドレス（または Apple のリレー用アドレス）を当社に渡します。</li>
+</ul>
+<p>端末の IP アドレスは通信の間これらのサービスで処理されますが、利用統計やクラッシュレポートと一緒には保存されず、位置情報（正確なものもおおよそのものも）は収集しません。米国への移転は、各提供者が用意している保護措置（例: EU 標準契約条項）に基づきます。</p>
+<p>拒否する方法: アプリをアンインストールすると、すべての送信が止まります。すでに送られたデータの削除を希望する場合は、<strong>syninasoft@gmail.com</strong> にメールしてください。</p>
+
+<h2>子どものプライバシー</h2>
+<p>RallyBoard はコーチと体育教師のためのツールで、子どもを含め誰からも、故意に個人情報を収集することはありません。コーチが入力した選手名はコーチの端末に残ります。ただし、コーチが選手名を含めて Rally Cloud の同期をオンにした場合を除きます。</p>
+
+<h2>変更</h2>
+<p>このポリシーが変わった場合、更新した版を新しい施行日とともにこの URL に掲載します。</p>
+
+<h2 id="delete-ja">データの削除</h2>
+<p>アカウントがあるのは Rally Cloud にログインした場合だけです。アカウントを削除するには、<a href="delete-account.html#ja">RallyBoard アカウントの削除</a>をご覧ください。その他のデータを削除するには:</p>
+<ol>
+  <li><strong>端末上のデータ</strong>（ボード、名簿、フォーメーション、アニメーション、設定）: アプリをアンインストールするか、アプリ内で項目を削除してください。すぐに消えます。</li>
+  <li><strong>匿名の利用統計と購入記録</strong>（ランダムなインストール識別子、利用イベント、購入状況）: 件名を「RallyBoard data deletion」として <strong>syninasoft@gmail.com</strong> にメールしてください。端末の種類と、できればアプリをインストールしたおおよその日付を書いてください。該当する分析データを30日以内に削除します。</li>
+  <li><strong>匿名のギャラリーアカウント</strong>（いいね、取り込み、投稿）: アプリに表示される投稿番号を添えて <strong>syninasoft@gmail.com</strong> にメールするか、そのままお待ちください。90日間利用がなければ削除されます。</li>
+</ol>
+<p>Apple または Google が保存する購入取引の記録は、それぞれのポリシーに従います。アプリをアンインストールすると、今後のデータ収集もすべて止まります。</p>
+
+<h2>お問い合わせ</h2>
+<p>ご質問は <strong>syninasoft@gmail.com</strong> までご連絡ください。</p>
+</div>
+
+<div class="lang-divider"></div>
+
+<div lang="zh">
+<h1 id="zh">RallyBoard 隐私政策</h1>
+<p class="muted">生效日期：2026-12-03（上一版本：2026-11-05） · 开发者：SynIna Soft</p>
+
+<h2>简要说明</h2>
+<p><strong>RallyBoard 将你的内容保存在你的设备上。</strong>战术板、轮转、阵型、动画和球员名单保存在手机的本地存储中，应用可以完全离线使用。没有广告，也没有跨应用追踪。离开你设备的只有：匿名使用统计（使用了哪些功能）、购买 Pro 时的购买验证、应用更新检查，以及仅在你使用时才会发送的战术库点赞和提交、可选的 Rally Cloud 登录与同步。以下逐一说明。</p>
+
+<h2>保存在设备上的数据</h2>
+<p>保存的战术板、球员名单（你输入的号码、姓名、位置）、阵型、动画和应用设置都保存在你的设备上。除非你自己明确分享，这些数据不会离开你的设备，例如导出战术板图片或备份文本，并通过你选择的应用发送。设备的标准备份（例如 iCloud 备份）可能会按照 Apple 的条款包含本应用的数据。</p>
+
+<h2>我们不收集的数据</h2>
+<ul>
+  <li>除非你选择登录 Rally Cloud，否则没有账户，也没有电子邮件（见下文）</li>
+  <li>不跨其他应用或网站进行追踪，不使用广告标识符</li>
+  <li>没有广告，也没有广告标识符</li>
+  <li>不访问位置（精确或大致）、通讯录、相机或照片</li>
+  <li>除非你开启 Rally Cloud 同步或向战术库提交战术，否则你的战术板和名单只留在你的设备上（见下文）</li>
+</ul>
+
+<h2>匿名使用统计</h2>
+<p>为了了解哪些功能有用并确定改进的优先顺序，RallyBoard 会向分析服务 PostHog（服务器位于美国）发送匿名使用事件。事件是一种简单的信号，例如“打开了比赛模式”“创建了一个绘图”或“播放了一段动画”，并附带应用版本、应用语言、设备的地区设置（例如 US）、设备型号、系统版本，以及一个随机生成、与你本人无关的安装标识符。不保存你的 IP 地址，也不收集位置。使用统计保存 1 年后删除。<strong>我们从不发送球员姓名、名单、战术板内容、比分或你输入的任何内容。</strong>这些数据不用于广告，除代表我们处理数据的 PostHog 外，不与任何第三方共享。请参阅 <a href="https://posthog.com/privacy">PostHog 的隐私政策</a>。</p>
+
+<h2>向战术库提交战术（可选）</h2>
+<p>如果你在战术库中点击<strong>提交</strong>，应用会发送你选择的战术（只有位置、移动和线条，<strong>球员姓名已去除</strong>），以及标题、技术、水平、体系、可选的说明、你填写的姓名和队伍或学校、应用语言、设备平台和应用版本。数据发送到我们的服务器（Supabase）；如果无法连接我们的服务器，则发送到 Google 表单（Google LLC），并保存以供我们审核。如果我们公开它，该战术、其标题和说明以及你填写的姓名和队伍（或“匿名教练”）将在战术库中对所有人可见。不提交就不会发送任何内容。如需撤回提交或已公开的战术，请发送邮件至 <strong>syninasoft@gmail.com</strong>。</p>
+
+<h2>点赞、导入次数和共享战术库（可选）</h2>
+<p>当你第一次为战术点赞、从战术库导入战术或提交战术时，应用会在我们的服务器上为你创建一个匿名账户。它只有一个随机 ID，没有姓名、电子邮件或电话号码。我们用它来让每个人的每次点赞和每次导入只计一次，向所有人显示总数，并向你显示你所提交战术的审核状态。其他用户可以看到总数，但看不到谁点赞或导入了什么。</p>
+<p>与该 ID 一起保存的内容：你点赞或导入的战术的战术库 ID、时间，以及你提交的战术（与上一节所述的项目相同）。如果你从未点赞、导入或提交，就不会创建账户，也不会发送任何内容。</p>
+<p>90 天内没有任何活动的匿名账户会连同其点赞和导入一起删除。提交的内容保存到审核完成为止；已公开的战术会一直留在战术库中，直到你要求我们移除。卸载应用不会删除服务器上的账户，因为没有你的提交编号，我们无法知道账户属于谁。如需删除，请将应用中显示的提交编号发送至 <strong>syninasoft@gmail.com</strong>，或等待 90 天。</p>
+<p>服务提供商：Supabase, Inc.（美国）。数据存储在韩国首尔区域（东北亚），通过 HTTPS 传输。</p>
+
+<h2 id="cloud-zh">Rally Cloud（可选的登录与设备间同步）</h2>
+<p>如果你使用 Apple 或 Google 登录并订阅 Rally Cloud，你保存的战术（战术板保管箱）和名单会在最多 3 台设备上保持一致。设备按每个应用分别计算（在 RallyStat 中登记的设备不计入 RallyBoard 的 3 台）。当前画面、比赛记录和设置不会上传，在每台设备上各自独立。</p>
+<p>登录时保存的内容：一个随机账户 ID、你的登录方式、你的电子邮件（如果你选择了 Apple 的“隐藏邮件地址”，则为转发地址）、每台已登记设备的随机设备 ID 和型号名称，以及上次同步的时间。我们从不接收你的密码。</p>
+<p>订阅并同步时保存的内容：你保存的战术和名单的名称与内容（号码、姓名、位置、队伍，以及显示的颜色和形状）。如果你开启“只上传号码，不含球员姓名”，球员姓名不会发送到我们的服务器。</p>
+<p>RevenueCat 使用商店收据核对你的订阅，并以你的账户 ID 作为 RevenueCat 用户 ID。Rally Cloud 与我们的另一款应用 RallyStat 共用：使用同一账户登录，在任一应用中购买的订阅在两个应用中都有效。每个应用的同步数据分别保存。</p>
+<p>保存位置：我们的服务器（Supabase，韩国首尔区域），由 Supabase, Inc.（美国）运营，通过 HTTPS 传输。</p>
+<p>保存期限：如果两台设备同时修改同一个战术或名单，导致其中一个版本被覆盖，我们会将最近被覆盖的版本最多保留 3 个，保存 30 天。60 天未连接的设备会从你的设备列表中移除；随机设备 ID 和型号名称会在你删除账户时删除。订阅结束 180 天后，你上传的战术和名单的内容（包括其名称）会被删除，只保留一份使用随机 ID 和时间、记录删除了什么以及何时删除的记录，直到你删除账户。删除账户会立即删除账户和以上所有记录。</p>
+<p>如果你从未登录，就不会创建账户，本节的任何内容都不会发送。如需删除账户，请参阅<a href="delete-account.html#zh">删除你的 RallyBoard 账户</a>。</p>
+
+<h2>应用内购买</h2>
+<p>如果你购买 RallyBoard Pro，付款根据你的设备完全由 Apple（App Store）或 Google（Google Play）处理。为了验证和恢复你的购买，应用使用购买管理服务 RevenueCat。RevenueCat 只接收一个随机生成的标识符和你的购买状态，从不接收你的姓名、电子邮件或战术板数据。如果你登录 Rally Cloud，你的随机账户 ID 会被用作该标识符，同时也会核对你的 Rally Cloud 订阅状态（见上文 Rally Cloud）。请参阅 <a href="https://www.revenuecat.com/privacy">RevenueCat 的隐私政策</a>。</p>
+
+<h2>服务提供商、跨境传输和保存期限</h2>
+<p>为了运行和改进，应用会将以下数据发送给这些服务。在你使用应用期间，数据会不时通过加密连接（HTTPS）发送。</p>
+<ul>
+  <li><strong>PostHog Inc.</strong>（美国）。使用统计：随机安装标识符、画面和功能使用事件、设备类型、系统和应用版本，以及设备的语言和地区设置（例如 en, US）。保存 1 年后删除。</li>
+  <li><strong>RevenueCat Inc.</strong>（美国）。购买验证和恢复：一个随机标识符和你的购买状态，包括 Rally Cloud 订阅状态。保存到你要求我们删除为止。</li>
+  <li><strong>Expo (650 Industries, Inc.)</strong>（美国）。检查应用更新：每次安装的随机标识符（EAS client ID）、应用版本和平台（iOS 或 Android）。</li>
+  <li><strong>Google LLC</strong>（美国）。在无法连接我们的服务器时接收战术库提交（Google 表单）：只有你提交的内容，如上文所述。保存到战术审核完成为止；已公开的战术会一直留在战术库中，直到你要求我们移除。</li>
+  <li><strong>Supabase, Inc.</strong>（美国；数据存储在韩国首尔区域）。匿名战术库账户（点赞、导入、提交；90 天无活动后删除），以及 Rally Cloud 账户和同步数据（保存期限见 Rally Cloud 一节）。</li>
+  <li><strong>Apple（通过 Apple 登录）</strong>和<strong>Google（Google 登录）</strong>。仅在你登录 Rally Cloud 时：它们确认你的登录，并向我们提供你的账户电子邮件（或 Apple 的转发地址）。</li>
+</ul>
+<p>在通信过程中，这些服务会处理你设备的 IP 地址，但不会与使用统计或崩溃报告一起保存，也不收集位置（精确或大致）。向美国的传输依据这些提供商提供的保障措施（例如欧盟标准合同条款）。</p>
+<p>如何拒绝：卸载应用即可停止所有发送。如需删除已经发送的数据，请发送邮件至 <strong>syninasoft@gmail.com</strong>。</p>
+
+<h2>儿童隐私</h2>
+<p>RallyBoard 是供教练和体育教师使用的工具，不会故意收集任何人（包括儿童）的个人信息。教练输入的球员姓名留在教练的设备上，除非教练开启了包含球员姓名的 Rally Cloud 同步。</p>
+
+<h2>变更</h2>
+<p>如果本政策发生变更，更新后的版本将以新的生效日期发布在此网址。</p>
+
+<h2 id="delete-zh">删除你的数据</h2>
+<p>只有登录 Rally Cloud 才会有账户。如需删除账户，请参阅<a href="delete-account.html#zh">删除你的 RallyBoard 账户</a>。如需删除其他数据：</p>
+<ol>
+  <li><strong>设备上的数据</strong>（战术板、名单、阵型、动画、设置）：卸载应用，或在应用内删除相应项目。数据会立即删除。</li>
+  <li><strong>匿名使用统计和购买记录</strong>（随机安装标识符、使用事件、购买状态）：发送邮件至 <strong>syninasoft@gmail.com</strong>，主题为“RallyBoard data deletion”。请写明你的设备类型，如有可能，也请写明大致的安装日期。我们会在 30 天内删除对应的分析数据。</li>
+  <li><strong>匿名战术库账户</strong>（点赞、导入、提交）：将应用中显示的提交编号发送至 <strong>syninasoft@gmail.com</strong>，或者等待：90 天无活动后会被删除。</li>
+</ol>
+<p>Apple 或 Google 保存的购买交易记录受其各自政策约束。卸载应用也会停止今后的所有数据收集。</p>
+
+<h2>联系我们</h2>
+<p>如有疑问，请联系 <strong>syninasoft@gmail.com</strong>。</p>
+</div>
+
+<div class="lang-divider"></div>
+
+<div lang="it">
+<h1 id="it">Informativa sulla privacy di RallyBoard</h1>
+<p class="muted">Data di entrata in vigore: 2026-12-03 (versione precedente: 2026-11-05) · Sviluppatore: SynIna Soft</p>
+
+<h2>In breve</h2>
+<p><strong>RallyBoard salva il tuo lavoro sul tuo dispositivo.</strong> Lavagne, rotazioni, formazioni, animazioni e rose dei giocatori restano nella memoria locale del telefono e l'app funziona completamente offline. Non ci sono pubblicità né tracciamento tra app. Dal dispositivo escono solo statistiche d'uso anonime (quali funzioni vengono usate), la verifica dell'acquisto se compri Pro, i controlli degli aggiornamenti dell'app e, solo se li usi, i «Mi piace» e gli invii alla galleria e l'accesso e la sincronizzazione facoltativi di Rally Cloud. Tutto questo è descritto qui sotto.</p>
+
+<h2>Dati salvati sul dispositivo</h2>
+<p>Le lavagne salvate, le rose dei giocatori (numeri, nomi e ruoli che inserisci), le formazioni, le animazioni e le impostazioni dell'app sono salvate localmente sul dispositivo. Questi dati non lasciano il dispositivo a meno che non sia tu a condividerli in modo esplicito, per esempio esportando un'immagine della lavagna o un testo di backup e inviandolo con un'app a tua scelta. Il backup standard del dispositivo (per esempio il backup iCloud) può includere i dati dell'app, secondo le condizioni di Apple.</p>
+
+<h2>Dati che NON raccogliamo</h2>
+<ul>
+  <li>Nessun account né email, a meno che tu non scelga di accedere a Rally Cloud (vedi sotto)</li>
+  <li>Nessun tracciamento su altre app o siti web, nessun identificatore pubblicitario</li>
+  <li>Nessuna pubblicità né identificatore pubblicitario</li>
+  <li>Nessun accesso alla posizione (precisa o approssimativa), ai contatti, alla fotocamera o alle foto</li>
+  <li>Le tue lavagne e le tue rose restano sul dispositivo, a meno che tu non attivi la sincronizzazione di Rally Cloud o invii uno schema alla galleria (vedi sotto)</li>
+</ul>
+
+<h2>Statistiche d'uso anonime</h2>
+<p>Per capire quali funzioni sono utili e decidere quali miglioramenti fare prima, RallyBoard invia eventi d'uso anonimi a PostHog, un servizio di analisi (server negli Stati Uniti). Un evento è un semplice segnale come «modalità partita aperta», «disegno creato» o «animazione riprodotta», insieme alla versione dell'app, alla lingua dell'app, all'impostazione di area geografica del dispositivo (per esempio US), al modello del dispositivo, alla versione del sistema operativo e a un identificatore di installazione generato a caso e non collegato a te. Il tuo indirizzo IP non viene salvato e la posizione non viene raccolta. Le statistiche d'uso sono conservate per 1 anno e poi cancellate. <strong>Non inviamo mai nomi dei giocatori, rose, contenuti delle lavagne, punteggi o qualsiasi cosa tu scriva.</strong> Questi dati non sono usati per la pubblicità e non sono condivisi con terzi diversi da PostHog, che li tratta per nostro conto. Vedi l'<a href="https://posthog.com/privacy">informativa sulla privacy di PostHog</a>.</p>
+
+<h2>Inviare uno schema alla galleria (facoltativo)</h2>
+<p>Se tocchi <strong>Invia</strong> nella galleria degli schemi, l'app invia lo schema che hai scelto (solo posizioni, movimenti e linee, con i <strong>nomi dei giocatori rimossi</strong>), insieme a titolo, fondamentale, livello, sistema, la descrizione facoltativa, il nome e la squadra o scuola che scrivi, la lingua dell'app, la piattaforma del dispositivo e la versione dell'app. Viene inviato al nostro server (Supabase), oppure a Google Forms (Google LLC) se il nostro server non è raggiungibile, e conservato per poterlo esaminare. Se lo pubblichiamo, lo schema, il suo titolo e la descrizione e il nome e la squadra che hai inserito (oppure «Allenatore anonimo») diventano visibili a tutti nella galleria. Non viene inviato nulla se non invii. Per ritirare un invio o uno schema pubblicato, scrivi a <strong>syninasoft@gmail.com</strong>.</p>
+
+<h2>«Mi piace», importazioni e galleria condivisa (facoltativo)</h2>
+<p>La prima volta che metti «Mi piace» a uno schema, importi uno schema dalla galleria o invii uno schema, l'app crea per te un account anonimo sul nostro server. Ha un ID casuale e nessun nome, email o numero di telefono. Lo usiamo per contare ogni «Mi piace» e ogni importazione una sola volta per persona, per mostrare i totali a tutti e per mostrarti lo stato di revisione degli schemi che hai inviato. Gli altri utenti vedono i totali ma non chi ha messo «Mi piace» o importato cosa.</p>
+<p>Salvati con quell'ID: gli ID di galleria degli schemi a cui hai messo «Mi piace» o che hai importato, l'ora, e gli schemi che hai inviato (gli stessi campi descritti nella sezione precedente). Se non metti mai «Mi piace», non importi e non invii, non viene creato alcun account e non viene inviato nulla.</p>
+<p>Gli account anonimi senza attività da 90 giorni vengono cancellati, insieme ai loro «Mi piace» e alle importazioni. Gli invii sono conservati finché non vengono esaminati; gli schemi pubblicati restano nella galleria finché non ci chiedi di rimuoverli. Disinstallare l'app non cancella l'account sul server, perché senza il tuo numero di invio non possiamo sapere a chi appartiene. Per cancellarlo, scrivi a <strong>syninasoft@gmail.com</strong> indicando il numero di invio mostrato nell'app, oppure attendi i 90 giorni.</p>
+<p>Fornitore del servizio: Supabase, Inc. (Stati Uniti). I dati sono conservati nella regione di Seul, Corea del Sud (Asia nord-orientale) e sono inviati tramite HTTPS.</p>
+
+<h2 id="cloud-it">Rally Cloud (accesso facoltativo e sincronizzazione tra dispositivi)</h2>
+<p>Se accedi con Apple o Google e ti abboni a Rally Cloud, i tuoi schemi salvati (l'archivio delle lavagne) e le tue rose restano uguali su un massimo di 3 dispositivi. I dispositivi sono contati separatamente per ogni app (i dispositivi registrati in RallyStat non contano per i 3 di RallyBoard). La schermata attuale, i dati delle partite e le impostazioni non vengono caricati e restano separati su ogni dispositivo.</p>
+<p>Salvati quando accedi: un ID account casuale, il metodo di accesso, la tua email (se scegli Nascondi la mia email di Apple, l'indirizzo di inoltro), un ID dispositivo casuale e il nome del modello di ogni dispositivo registrato, e l'ora dell'ultima sincronizzazione. Non riceviamo mai la tua password.</p>
+<p>Salvati quando ti abboni e sincronizzi: i nomi e i contenuti dei tuoi schemi salvati e le tue rose (numero, nome, ruolo, squadra, colore e forma di visualizzazione). Se attivi «Carica solo i numeri, senza nomi», i nomi dei giocatori non vengono inviati al nostro server.</p>
+<p>RevenueCat verifica il tuo abbonamento usando la ricevuta dello store, con il tuo ID account come ID utente RevenueCat. Rally Cloud è condiviso con l'altra nostra app, RallyStat: accedi con lo stesso account e un abbonamento acquistato in una delle due app funziona in entrambe. I dati sincronizzati di ogni app sono conservati separatamente.</p>
+<p>Dove sono conservati: sul nostro server (Supabase, regione di Seul, Corea del Sud), gestito da Supabase, Inc. (Stati Uniti), e inviati tramite HTTPS.</p>
+<p>Conservazione: se due dispositivi modificano lo stesso schema o la stessa rosa nello stesso momento e una versione viene sovrascritta, conserviamo fino alle 3 versioni sovrascritte più recenti per 30 giorni. I dispositivi che non si collegano da 60 giorni vengono tolti dall'elenco dei dispositivi; l'ID dispositivo casuale e il nome del modello vengono cancellati quando elimini l'account. 180 giorni dopo la fine dell'abbonamento, i contenuti degli schemi e delle rose caricati (compresi i loro nomi) vengono cancellati, e resta solo una registrazione di cosa è stato cancellato e quando, con ID casuali e orari, fino a quando elimini l'account. Eliminando l'account si rimuovono subito l'account e tutte queste registrazioni.</p>
+<p>Se non accedi mai, non viene creato alcun account e non viene inviato nulla di quanto descritto in questa sezione. Per eliminare l'account, vedi <a href="delete-account.html#it">Eliminare l'account RallyBoard</a>.</p>
+
+<h2>Acquisti in-app</h2>
+<p>Se acquisti RallyBoard Pro, il pagamento è gestito interamente da Apple (App Store) o da Google (Google Play), a seconda del dispositivo. Per verificare e ripristinare l'acquisto, l'app usa RevenueCat, un servizio di gestione degli acquisti. RevenueCat riceve un identificatore generato a caso e lo stato dell'acquisto, mai il tuo nome, la tua email o i dati delle lavagne. Se accedi a Rally Cloud, come identificatore viene usato il tuo ID account casuale e viene verificato anche lo stato del tuo abbonamento Rally Cloud (vedi Rally Cloud sopra). Vedi l'<a href="https://www.revenuecat.com/privacy">informativa sulla privacy di RevenueCat</a>.</p>
+
+<h2>Fornitori di servizi, trasferimento internazionale e conservazione</h2>
+<p>Per funzionare e migliorare, l'app invia i dati qui sotto a questi servizi. Vengono inviati tramite una connessione cifrata (HTTPS) di tanto in tanto mentre usi l'app.</p>
+<ul>
+  <li><strong>PostHog Inc.</strong> (Stati Uniti). Statistiche d'uso: un identificatore di installazione casuale, eventi d'uso di schermate e funzioni, tipo di dispositivo, sistema operativo e versione dell'app, e le impostazioni di lingua e area geografica del dispositivo (per esempio en, US). Conservate per 1 anno, poi cancellate.</li>
+  <li><strong>RevenueCat Inc.</strong> (Stati Uniti). Verifica e ripristino degli acquisti: un identificatore casuale e lo stato dell'acquisto, compreso lo stato dell'abbonamento Rally Cloud. Conservati finché non ci chiedi di cancellarli.</li>
+  <li><strong>Expo (650 Industries, Inc.)</strong> (Stati Uniti). Controllo degli aggiornamenti dell'app: un identificatore casuale per installazione (EAS client ID), la versione dell'app e la piattaforma (iOS o Android).</li>
+  <li><strong>Google LLC</strong> (Stati Uniti). Ricezione degli invii alla galleria quando il nostro server non è raggiungibile (Google Forms): solo ciò che invii, come descritto sopra. Conservati finché lo schema non viene esaminato; gli schemi pubblicati restano nella galleria finché non ci chiedi di rimuoverli.</li>
+  <li><strong>Supabase, Inc.</strong> (Stati Uniti; dati conservati nella regione di Seul, Corea del Sud). L'account anonimo della galleria («Mi piace», importazioni, invii; cancellato dopo 90 giorni senza attività) e gli account Rally Cloud con i dati sincronizzati (conservazione descritta nella sezione Rally Cloud).</li>
+  <li><strong>Apple (Accedi con Apple)</strong> e <strong>Google (Accedi con Google)</strong>. Solo se accedi a Rally Cloud: confermano l'accesso e ci forniscono l'email del tuo account (o l'indirizzo di inoltro di Apple).</li>
+</ul>
+<p>L'indirizzo IP del dispositivo viene trattato da questi servizi durante la comunicazione, ma non viene salvato con le statistiche d'uso o i rapporti sugli arresti anomali, e la posizione (precisa o approssimativa) non viene raccolta. I trasferimenti verso gli Stati Uniti si basano sulle garanzie offerte da questi fornitori (per esempio le clausole contrattuali standard dell'UE).</p>
+<p>Come opporsi: disinstallando l'app si interrompe ogni invio. Per far cancellare i dati già inviati, scrivi a <strong>syninasoft@gmail.com</strong>.</p>
+
+<h2>Privacy dei minori</h2>
+<p>RallyBoard è uno strumento per allenatori e insegnanti di educazione fisica e non raccoglie consapevolmente informazioni personali di nessuno, compresi i minori. I nomi dei giocatori inseriti da un allenatore restano sul dispositivo dell'allenatore, a meno che l'allenatore non attivi la sincronizzazione di Rally Cloud con i nomi dei giocatori inclusi.</p>
+
+<h2>Modifiche</h2>
+<p>Se questa informativa cambia, la versione aggiornata sarà pubblicata a questo indirizzo con una nuova data di entrata in vigore.</p>
+
+<h2 id="delete-it">Cancellare i tuoi dati</h2>
+<p>Gli account esistono solo se accedi a Rally Cloud. Per eliminarne uno, vedi <a href="delete-account.html#it">Eliminare l'account RallyBoard</a>. Per cancellare gli altri dati:</p>
+<ol>
+  <li><strong>Dati sul dispositivo</strong> (lavagne, rose, formazioni, animazioni, impostazioni): disinstalla l'app o elimina gli elementi nell'app. Vengono rimossi subito.</li>
+  <li><strong>Statistiche d'uso anonime e registrazioni degli acquisti</strong> (l'identificatore di installazione casuale, gli eventi d'uso, lo stato degli acquisti): scrivi a <strong>syninasoft@gmail.com</strong> con oggetto "RallyBoard data deletion". Indica il tipo di dispositivo e, se possibile, la data approssimativa in cui hai installato l'app. Cancelliamo i dati di analisi corrispondenti entro 30 giorni.</li>
+  <li><strong>Account anonimo della galleria</strong> («Mi piace», importazioni, invii): scrivi a <strong>syninasoft@gmail.com</strong> indicando il numero di invio mostrato nell'app, oppure attendi: viene cancellato dopo 90 giorni senza attività.</li>
+</ol>
+<p>Le registrazioni delle transazioni di acquisto conservate da Apple o Google sono regolate dalle loro informative. Disinstallando l'app si interrompe anche ogni futura raccolta di dati.</p>
+
+<h2>Contatti</h2>
+<p>Domande? Scrivici a <strong>syninasoft@gmail.com</strong>.</p>
+</div>
+
+<div class="lang-divider"></div>
+
+<div lang="pl">
+<h1 id="pl">Polityka prywatności RallyBoard</h1>
+<p class="muted">Obowiązuje od: 2026-12-03 (poprzednia wersja: 2026-11-05) · Twórca: SynIna Soft</p>
+
+<h2>W skrócie</h2>
+<p><strong>RallyBoard przechowuje Twoją pracę na Twoim urządzeniu.</strong> Tablice, rotacje, formacje, animacje i składy zawodników są zapisane w pamięci lokalnej telefonu, a aplikacja działa w pełni offline. Nie ma reklam ani śledzenia między aplikacjami. Poza urządzenie trafiają tylko anonimowe statystyki użycia (z których funkcji się korzysta), weryfikacja zakupu, jeśli kupisz Pro, sprawdzanie aktualizacji aplikacji oraz, tylko jeśli z nich korzystasz, polubienia i zgłoszenia w galerii oraz opcjonalne logowanie i synchronizacja Rally Cloud. Wszystko to opisujemy poniżej.</p>
+
+<h2>Dane przechowywane na urządzeniu</h2>
+<p>Zapisane tablice, składy zawodników (wpisane przez Ciebie numery, imiona i nazwiska, pozycje), formacje, animacje i ustawienia aplikacji są zapisywane lokalnie na urządzeniu. Te dane nie opuszczają urządzenia, chyba że sam je wyraźnie udostępnisz, na przykład eksportując obraz tablicy lub tekst kopii zapasowej i wysyłając go wybraną aplikacją. Standardowa kopia zapasowa urządzenia (np. kopia w iCloud) może zawierać dane aplikacji, na warunkach Apple.</p>
+
+<h2>Dane, których NIE zbieramy</h2>
+<ul>
+  <li>Nie ma konta ani adresu e-mail, chyba że sam zdecydujesz się zalogować do Rally Cloud (zobacz niżej)</li>
+  <li>Nie ma śledzenia w innych aplikacjach ani na stronach internetowych, nie ma identyfikatorów reklamowych</li>
+  <li>Nie ma reklam ani identyfikatorów reklamowych</li>
+  <li>Nie ma dostępu do lokalizacji (dokładnej ani przybliżonej), kontaktów, aparatu ani zdjęć</li>
+  <li>Twoje tablice i składy zostają na urządzeniu, chyba że włączysz synchronizację Rally Cloud albo wyślesz zagranie do galerii (zobacz niżej)</li>
+</ul>
+
+<h2>Anonimowe statystyki użycia</h2>
+<p>Aby zrozumieć, które funkcje są przydatne, i ustalić kolejność ulepszeń, RallyBoard wysyła anonimowe zdarzenia użycia do PostHog, usługi analitycznej (serwery w Stanach Zjednoczonych). Zdarzenie to prosty sygnał, na przykład "otwarto tryb meczu", "utworzono rysunek" albo "odtworzono animację", razem z wersją aplikacji, językiem aplikacji, ustawieniem regionu urządzenia (na przykład US), modelem urządzenia, wersją systemu i losowo wygenerowanym identyfikatorem instalacji, który nie jest powiązany z Tobą. Twój adres IP nie jest przechowywany i nie zbieramy lokalizacji. Statystyki użycia przechowujemy przez 1 rok, a potem je usuwamy. <strong>Nigdy nie wysyłamy imion i nazwisk zawodników, składów, zawartości tablic, wyników ani niczego, co wpisujesz.</strong> Te dane nie są używane do reklam i nie są przekazywane osobom trzecim poza PostHog, który przetwarza je w naszym imieniu. Zobacz <a href="https://posthog.com/privacy">politykę prywatności PostHog</a>.</p>
+
+<h2>Wysyłanie zagrania do galerii (opcjonalne)</h2>
+<p>Jeśli w galerii zagrań dotkniesz <strong>Wyślij</strong>, aplikacja wysyła wybrane zagranie (tylko pozycje, ruchy i linie, <strong>bez imion i nazwisk zawodników</strong>) razem z tytułem, elementem techniki, poziomem, systemem, opcjonalnym opisem, wpisanym przez Ciebie imieniem i nazwą drużyny lub szkoły, językiem aplikacji oraz platformą urządzenia i wersją aplikacji. Zagranie trafia na nasz serwer (Supabase) albo, jeśli nasz serwer jest niedostępny, do Formularzy Google (Google LLC) i jest przechowywane, abyśmy mogli je sprawdzić. Jeśli je opublikujemy, zagranie, jego tytuł i opis oraz wpisane przez Ciebie imię i drużyna (albo "Anonimowy trener") będą widoczne dla wszystkich w galerii. Bez wysłania nic nie jest przesyłane. Aby wycofać zgłoszenie lub opublikowane zagranie, napisz na <strong>syninasoft@gmail.com</strong>.</p>
+
+<h2>Polubienia, liczba pobrań i wspólna galeria (opcjonalne)</h2>
+<p>Gdy po raz pierwszy polubisz zagranie, zaimportujesz zagranie z galerii albo wyślesz zagranie, aplikacja tworzy dla Ciebie anonimowe konto na naszym serwerze. Ma ono losowy identyfikator i nie ma imienia, adresu e-mail ani numeru telefonu. Używamy go, aby liczyć każde polubienie i każdy import raz na osobę, pokazywać sumy wszystkim i pokazywać Ci stan sprawdzania wysłanych przez Ciebie zagrań. Inni użytkownicy widzą sumy, ale nie widzą, kto co polubił lub zaimportował.</p>
+<p>Z tym identyfikatorem przechowujemy: identyfikatory galerii zagrań, które polubiłeś lub zaimportowałeś, czas oraz wysłane przez Ciebie zagrania (te same pola, które opisano w sekcji powyżej). Jeśli nigdy niczego nie polubisz, nie zaimportujesz ani nie wyślesz, konto nie jest tworzone i nic nie jest wysyłane.</p>
+<p>Anonimowe konta bez żadnej aktywności przez 90 dni są usuwane razem z ich polubieniami i importami. Zgłoszenia przechowujemy do czasu ich sprawdzenia; opublikowane zagrania pozostają w galerii, dopóki nie poprosisz nas o ich usunięcie. Odinstalowanie aplikacji nie usuwa konta na serwerze, ponieważ bez numeru zgłoszenia nie wiemy, do kogo ono należy. Aby je usunąć, napisz na <strong>syninasoft@gmail.com</strong>, podając numer zgłoszenia widoczny w aplikacji, albo poczekaj 90 dni.</p>
+<p>Dostawca usługi: Supabase, Inc. (Stany Zjednoczone). Dane są przechowywane w regionie Seul, Korea Południowa (Azja Północno-Wschodnia) i przesyłane przez HTTPS.</p>
+
+<h2 id="cloud-pl">Rally Cloud (opcjonalne logowanie i synchronizacja między urządzeniami)</h2>
+<p>Jeśli zalogujesz się przez Apple lub Google i wykupisz subskrypcję Rally Cloud, Twoje zapisane zagrania (biblioteka tablic) i składy są takie same na maksymalnie 3 urządzeniach. Urządzenia są liczone osobno dla każdej aplikacji (urządzenia zarejestrowane w RallyStat nie wliczają się do 3 urządzeń RallyBoard). Bieżący ekran, zapisy meczów i ustawienia nie są przesyłane i pozostają osobne na każdym urządzeniu.</p>
+<p>Przechowywane po zalogowaniu: losowy identyfikator konta, sposób logowania, Twój adres e-mail (jeśli wybierzesz w Apple opcję Ukryj mój e-mail, adres przekierowujący), losowy identyfikator urządzenia i nazwa modelu każdego zarejestrowanego urządzenia oraz czas ostatniej synchronizacji. Nigdy nie otrzymujemy Twojego hasła.</p>
+<p>Przechowywane po wykupieniu subskrypcji i synchronizacji: nazwy i zawartość zapisanych zagrań oraz Twoje składy (numer, imię i nazwisko, pozycja, drużyna oraz kolor i kształt wyświetlania). Jeśli włączysz "Przesyłaj tylko numery, bez nazwisk", imiona i nazwiska zawodników nie są wysyłane na nasz serwer.</p>
+<p>RevenueCat sprawdza Twoją subskrypcję na podstawie potwierdzenia zakupu ze sklepu, używając identyfikatora konta jako identyfikatora użytkownika RevenueCat. Rally Cloud jest wspólne z naszą drugą aplikacją, RallyStat: zaloguj się tym samym kontem, a subskrypcja kupiona w jednej z aplikacji działa w obu. Zsynchronizowane dane każdej aplikacji są przechowywane osobno.</p>
+<p>Miejsce przechowywania: nasz serwer (Supabase, region Seul, Korea Południowa), obsługiwany przez Supabase, Inc. (Stany Zjednoczone), przesyłanie przez HTTPS.</p>
+<p>Okres przechowywania: jeśli dwa urządzenia jednocześnie zmienią to samo zagranie lub skład i jedna wersja zostanie nadpisana, przechowujemy do 3 ostatnio nadpisanych wersji przez 30 dni. Urządzenia, które nie łączyły się przez 60 dni, są usuwane z listy urządzeń; losowy identyfikator urządzenia i nazwa modelu są usuwane, gdy usuniesz konto. 180 dni po zakończeniu subskrypcji zawartość przesłanych zagrań i składów (wraz z ich nazwami) jest usuwana, a do czasu usunięcia konta zostaje tylko zapis tego, co i kiedy usunięto, z losowymi identyfikatorami i czasami. Usunięcie konta od razu usuwa konto i wszystkie te zapisy.</p>
+<p>Jeśli nigdy się nie zalogujesz, konto nie jest tworzone i nic z tej sekcji nie jest wysyłane. Jak usunąć konto, opisujemy w <a href="delete-account.html#pl">Usuwanie konta RallyBoard</a>.</p>
+
+<h2>Zakupy w aplikacji</h2>
+<p>Jeśli kupisz RallyBoard Pro, płatność w całości obsługuje Apple (App Store) albo Google (Google Play), zależnie od urządzenia. Aby zweryfikować i przywrócić zakup, aplikacja używa RevenueCat, usługi do zarządzania zakupami. RevenueCat otrzymuje losowo wygenerowany identyfikator i stan zakupu, nigdy Twoje imię i nazwisko, adres e-mail ani dane tablic. Jeśli zalogujesz się do Rally Cloud, jako ten identyfikator używany jest Twój losowy identyfikator konta i sprawdzany jest też stan subskrypcji Rally Cloud (zobacz Rally Cloud powyżej). Zobacz <a href="https://www.revenuecat.com/privacy">politykę prywatności RevenueCat</a>.</p>
+
+<h2>Dostawcy usług, przekazywanie danych za granicę i okres przechowywania</h2>
+<p>Aby działać i być ulepszana, aplikacja wysyła poniższe dane do tych usług. Są one wysyłane przez szyfrowane połączenie (HTTPS) od czasu do czasu podczas korzystania z aplikacji.</p>
+<ul>
+  <li><strong>PostHog Inc.</strong> (Stany Zjednoczone). Statystyki użycia: losowy identyfikator instalacji, zdarzenia użycia ekranów i funkcji, typ urządzenia, system operacyjny i wersja aplikacji oraz ustawienia języka i regionu urządzenia (na przykład en, US). Przechowywane przez 1 rok, potem usuwane.</li>
+  <li><strong>RevenueCat Inc.</strong> (Stany Zjednoczone). Weryfikacja i przywracanie zakupów: losowy identyfikator i stan zakupu, w tym stan subskrypcji Rally Cloud. Przechowywane, dopóki nie poprosisz nas o usunięcie.</li>
+  <li><strong>Expo (650 Industries, Inc.)</strong> (Stany Zjednoczone). Sprawdzanie aktualizacji aplikacji: losowy identyfikator instalacji (EAS client ID), wersja aplikacji i platforma (iOS lub Android).</li>
+  <li><strong>Google LLC</strong> (Stany Zjednoczone). Odbieranie zgłoszeń do galerii, gdy nasz serwer jest niedostępny (Formularze Google): tylko to, co wysyłasz, opisane powyżej. Przechowywane do czasu sprawdzenia zagrania; opublikowane zagrania pozostają w galerii, dopóki nie poprosisz nas o ich usunięcie.</li>
+  <li><strong>Supabase, Inc.</strong> (Stany Zjednoczone; dane przechowywane w regionie Seul, Korea Południowa). Anonimowe konto galerii (polubienia, importy, zgłoszenia; usuwane po 90 dniach bez aktywności) oraz konta Rally Cloud i zsynchronizowane dane (okres przechowywania opisany w sekcji Rally Cloud).</li>
+  <li><strong>Apple (Zaloguj się przez Apple)</strong> i <strong>Google (Logowanie przez Google)</strong>. Tylko jeśli logujesz się do Rally Cloud: potwierdzają logowanie i przekazują nam adres e-mail konta (albo adres przekierowujący Apple).</li>
+</ul>
+<p>Adres IP urządzenia jest przetwarzany przez te usługi podczas komunikacji, ale nie jest przechowywany ze statystykami użycia ani raportami o awariach, a lokalizacja (dokładna ani przybliżona) nie jest zbierana. Przekazywanie danych do Stanów Zjednoczonych opiera się na zabezpieczeniach oferowanych przez tych dostawców (na przykład standardowych klauzulach umownych UE).</p>
+<p>Jak odmówić: odinstalowanie aplikacji zatrzymuje całe wysyłanie. Aby usunąć dane, które zostały już wysłane, napisz na <strong>syninasoft@gmail.com</strong>.</p>
+
+<h2>Prywatność dzieci</h2>
+<p>RallyBoard to narzędzie dla trenerów i nauczycieli wychowania fizycznego i świadomie nie zbiera żadnych danych osobowych od nikogo, w tym od dzieci. Imiona i nazwiska zawodników wpisane przez trenera pozostają na urządzeniu trenera, chyba że trener włączy synchronizację Rally Cloud z imionami i nazwiskami zawodników.</p>
+
+<h2>Zmiany</h2>
+<p>Jeśli ta polityka się zmieni, zaktualizowana wersja zostanie opublikowana pod tym adresem URL z nową datą obowiązywania.</p>
+
+<h2 id="delete-pl">Usuwanie danych</h2>
+<p>Konto istnieje tylko wtedy, gdy logujesz się do Rally Cloud. Jak je usunąć, opisujemy w <a href="delete-account.html#pl">Usuwanie konta RallyBoard</a>. Aby usunąć inne dane:</p>
+<ol>
+  <li><strong>Dane na urządzeniu</strong> (tablice, składy, formacje, animacje, ustawienia): odinstaluj aplikację albo usuń elementy w aplikacji. Zostają one usunięte od razu.</li>
+  <li><strong>Anonimowe statystyki użycia i dane o zakupach</strong> (losowy identyfikator instalacji, zdarzenia użycia, stan zakupu): napisz na <strong>syninasoft@gmail.com</strong> z tematem "RallyBoard data deletion". Podaj typ urządzenia i, jeśli to możliwe, przybliżoną datę instalacji aplikacji. Pasujące dane analityczne usuniemy w ciągu 30 dni.</li>
+  <li><strong>Anonimowe konto galerii</strong> (polubienia, importy, zgłoszenia): napisz na <strong>syninasoft@gmail.com</strong>, podając numer zgłoszenia widoczny w aplikacji, albo poczekaj: konto jest usuwane po 90 dniach bez aktywności.</li>
+</ol>
+<p>Zapisy transakcji zakupu przechowywane przez Apple lub Google podlegają ich własnym zasadom. Odinstalowanie aplikacji zatrzymuje też dalsze zbieranie danych.</p>
+
+<h2>Kontakt</h2>
+<p>Pytania? Napisz do nas na <strong>syninasoft@gmail.com</strong>.</p>
+</div>
+
+<div class="lang-divider"></div>
+
+<div lang="fr">
+<h1 id="fr">Politique de confidentialité de RallyBoard</h1>
+<p class="muted">Date d'entrée en vigueur : 2026-12-03 (version précédente : 2026-11-05) · Développeur : SynIna Soft</p>
+
+<h2>En bref</h2>
+<p><strong>RallyBoard enregistre votre travail sur votre appareil.</strong> Les tableaux, rotations, formations, animations et effectifs restent dans le stockage local de votre téléphone, et l'application fonctionne entièrement hors ligne. Il n'y a ni publicité ni suivi entre applications. Ce qui quitte votre appareil : des statistiques d'utilisation anonymes (quelles fonctions sont utilisées), la validation d'achat si vous achetez Pro, la vérification des mises à jour de l'application et, seulement si vous les utilisez, les « J'aime » et les envois à la galerie ainsi que la connexion et la synchronisation facultatives de Rally Cloud. Tout cela est décrit ci-dessous.</p>
+
+<h2>Données stockées sur votre appareil</h2>
+<p>Les tableaux enregistrés, les effectifs (numéros, noms et postes que vous saisissez), les formations, les animations et les réglages de l'application sont enregistrés localement sur votre appareil. Ces données ne quittent pas votre appareil, sauf si vous les partagez vous-même de façon explicite, par exemple en exportant une image du tableau ou un texte de sauvegarde et en l'envoyant avec l'application de votre choix. La sauvegarde standard de votre appareil (par exemple la sauvegarde iCloud) peut inclure les données de l'application, selon les conditions d'Apple.</p>
+
+<h2>Données que nous ne collectons PAS</h2>
+<ul>
+  <li>Aucun compte ni e-mail, sauf si vous choisissez de vous connecter à Rally Cloud (voir ci-dessous)</li>
+  <li>Aucun suivi sur d'autres applications ou sites web, aucun identifiant publicitaire</li>
+  <li>Aucune publicité ni identifiant publicitaire</li>
+  <li>Aucun accès à la localisation (précise ou approximative), aux contacts, à l'appareil photo ou aux photos</li>
+  <li>Vos tableaux et vos effectifs restent sur votre appareil, sauf si vous activez la synchronisation Rally Cloud ou envoyez un schéma à la galerie (voir ci-dessous)</li>
+</ul>
+
+<h2>Statistiques d'utilisation anonymes</h2>
+<p>Pour comprendre quelles fonctions sont utiles et choisir les améliorations prioritaires, RallyBoard envoie des événements d'utilisation anonymes à PostHog, un service d'analyse (serveurs aux États-Unis). Un événement est un simple signal comme « mode match ouvert », « dessin créé » ou « animation lue », accompagné de la version de l'application, de la langue de l'application, du réglage de région de l'appareil (par exemple US), du modèle de l'appareil, de la version du système d'exploitation et d'un identifiant d'installation généré au hasard qui n'est pas lié à vous. Votre adresse IP n'est pas enregistrée et aucune localisation n'est collectée. Les statistiques d'utilisation sont conservées 1 an, puis supprimées. <strong>Nous n'envoyons jamais les noms des joueurs, les effectifs, le contenu des tableaux, les scores ni rien de ce que vous saisissez.</strong> Ces données ne servent pas à la publicité et ne sont partagées avec aucun tiers autre que PostHog, qui les traite pour notre compte. Voir la <a href="https://posthog.com/privacy">politique de confidentialité de PostHog</a>.</p>
+
+<h2>Envoyer un schéma à la galerie (facultatif)</h2>
+<p>Si vous touchez <strong>Envoyer</strong> dans la galerie de schémas, l'application envoie le schéma choisi (positions, déplacements et lignes uniquement, avec les <strong>noms des joueurs retirés</strong>), avec le titre, la technique, le niveau, le système, la description facultative, le nom et l'équipe ou l'école que vous saisissez, la langue de l'application, la plateforme de l'appareil et la version de l'application. Il est envoyé à notre serveur (Supabase), ou à Google Forms (Google LLC) si notre serveur est injoignable, et conservé pour que nous puissions l'examiner. Si nous le publions, le schéma, son titre et sa description ainsi que le nom et l'équipe que vous avez saisis (ou « Coach anonyme ») deviennent visibles par tous dans la galerie. Rien n'est envoyé si vous n'envoyez pas. Pour retirer un envoi ou un schéma publié, écrivez à <strong>syninasoft@gmail.com</strong>.</p>
+
+<h2>« J'aime », importations et galerie partagée (facultatif)</h2>
+<p>La première fois que vous mettez « J'aime » à un schéma, importez un schéma depuis la galerie ou envoyez un schéma, l'application crée pour vous un compte anonyme sur notre serveur. Il a un identifiant aléatoire et aucun nom, e-mail ni numéro de téléphone. Nous l'utilisons pour compter chaque « J'aime » et chaque importation une seule fois par personne, pour afficher les totaux à tous et pour vous montrer l'état d'examen des schémas que vous avez envoyés. Les autres utilisateurs voient les totaux, mais pas qui a aimé ou importé quoi.</p>
+<p>Enregistrés avec cet identifiant : les identifiants de galerie des schémas que vous avez aimés ou importés, l'heure, et les schémas que vous avez envoyés (les mêmes champs que dans la section ci-dessus). Si vous n'aimez, n'importez ni n'envoyez jamais rien, aucun compte n'est créé et rien n'est envoyé.</p>
+<p>Les comptes anonymes sans activité depuis 90 jours sont supprimés, avec leurs « J'aime » et leurs importations. Les envois sont conservés jusqu'à leur examen ; les schémas publiés restent dans la galerie jusqu'à ce que vous nous demandiez de les retirer. Désinstaller l'application ne supprime pas le compte sur le serveur, car sans votre numéro d'envoi nous ne pouvons pas savoir à qui il appartient. Pour le supprimer, écrivez à <strong>syninasoft@gmail.com</strong> en indiquant le numéro d'envoi affiché dans l'application, ou attendez les 90 jours.</p>
+<p>Prestataire : Supabase, Inc. (États-Unis). Les données sont stockées dans la région de Séoul, Corée du Sud (Asie du Nord-Est) et envoyées en HTTPS.</p>
+
+<h2 id="cloud-fr">Rally Cloud (connexion facultative et synchronisation entre appareils)</h2>
+<p>Si vous vous connectez avec Apple ou Google et vous abonnez à Rally Cloud, vos schémas enregistrés (la bibliothèque de tableaux) et vos effectifs restent identiques sur 3 appareils au maximum. Les appareils sont comptés séparément pour chaque application (les appareils enregistrés dans RallyStat ne comptent pas dans les 3 de RallyBoard). L'écran en cours, les données de match et les réglages ne sont pas envoyés et restent séparés sur chaque appareil.</p>
+<p>Enregistrés lors de la connexion : un identifiant de compte aléatoire, votre méthode de connexion, votre e-mail (si vous choisissez Masquer mon adresse e-mail d'Apple, l'adresse relais), un identifiant d'appareil aléatoire et le nom du modèle de chaque appareil enregistré, et l'heure de la dernière synchronisation. Nous ne recevons jamais votre mot de passe.</p>
+<p>Enregistrés lors de l'abonnement et de la synchronisation : les noms et le contenu de vos schémas enregistrés et vos effectifs (numéro, nom, poste, équipe, couleur et forme d'affichage). Si vous activez « Envoyer seulement les numéros, sans noms », les noms des joueurs ne sont pas envoyés à notre serveur.</p>
+<p>RevenueCat vérifie votre abonnement à l'aide du reçu de la boutique, avec votre identifiant de compte comme identifiant utilisateur RevenueCat. Rally Cloud est partagé avec notre autre application, RallyStat : connectez-vous avec le même compte et un abonnement acheté dans l'une des deux applications fonctionne dans les deux. Les données synchronisées de chaque application sont stockées séparément.</p>
+<p>Lieu de stockage : notre serveur (Supabase, région de Séoul, Corée du Sud), exploité par Supabase, Inc. (États-Unis), avec envoi en HTTPS.</p>
+<p>Durée de conservation : si deux appareils modifient le même schéma ou le même effectif en même temps et qu'une version est écrasée, nous conservons jusqu'aux 3 versions écrasées les plus récentes pendant 30 jours. Les appareils qui ne se sont pas connectés depuis 60 jours sont retirés de votre liste d'appareils ; l'identifiant d'appareil aléatoire et le nom du modèle sont supprimés lorsque vous supprimez votre compte. 180 jours après la fin de l'abonnement, le contenu de vos schémas et effectifs envoyés (y compris leurs noms) est supprimé, et seule une trace de ce qui a été supprimé et quand, avec des identifiants aléatoires et des heures, est conservée jusqu'à la suppression de votre compte. La suppression du compte efface immédiatement le compte et toutes ces données.</p>
+<p>Si vous ne vous connectez jamais, aucun compte n'est créé et rien de ce qui est décrit dans cette section n'est envoyé. Pour supprimer votre compte, voir <a href="delete-account.html#fr">Supprimer votre compte RallyBoard</a>.</p>
+
+<h2>Achats intégrés</h2>
+<p>Si vous achetez RallyBoard Pro, le paiement est entièrement traité par Apple (App Store) ou Google (Google Play), selon votre appareil. Pour valider et restaurer votre achat, l'application utilise RevenueCat, un service de gestion des achats. RevenueCat reçoit un identifiant généré au hasard et l'état de votre achat, jamais votre nom, votre e-mail ni les données de vos tableaux. Si vous vous connectez à Rally Cloud, votre identifiant de compte aléatoire sert d'identifiant et l'état de votre abonnement Rally Cloud est aussi vérifié (voir Rally Cloud ci-dessus). Voir la <a href="https://www.revenuecat.com/privacy">politique de confidentialité de RevenueCat</a>.</p>
+
+<h2>Prestataires, transferts internationaux et conservation</h2>
+<p>Pour fonctionner et s'améliorer, l'application envoie les données ci-dessous à ces services. Elles sont envoyées par une connexion chiffrée (HTTPS) de temps en temps pendant que vous utilisez l'application.</p>
+<ul>
+  <li><strong>PostHog Inc.</strong> (États-Unis). Statistiques d'utilisation : un identifiant d'installation aléatoire, des événements d'utilisation des écrans et des fonctions, le type d'appareil, le système d'exploitation et la version de l'application, et les réglages de langue et de région de l'appareil (par exemple en, US). Conservées 1 an, puis supprimées.</li>
+  <li><strong>RevenueCat Inc.</strong> (États-Unis). Validation et restauration des achats : un identifiant aléatoire et l'état de votre achat, y compris l'état de l'abonnement Rally Cloud. Conservés jusqu'à ce que vous nous demandiez de les supprimer.</li>
+  <li><strong>Expo (650 Industries, Inc.)</strong> (États-Unis). Vérification des mises à jour de l'application : un identifiant aléatoire par installation (EAS client ID), la version de l'application et la plateforme (iOS ou Android).</li>
+  <li><strong>Google LLC</strong> (États-Unis). Réception des envois à la galerie lorsque notre serveur est injoignable (Google Forms) : uniquement ce que vous envoyez, décrit plus haut. Conservés jusqu'à l'examen du schéma ; les schémas publiés restent dans la galerie jusqu'à ce que vous nous demandiez de les retirer.</li>
+  <li><strong>Supabase, Inc.</strong> (États-Unis ; données stockées dans la région de Séoul, Corée du Sud). Le compte anonyme de la galerie (« J'aime », importations, envois ; supprimé après 90 jours sans activité) et les comptes Rally Cloud avec les données synchronisées (conservation décrite dans la section Rally Cloud).</li>
+  <li><strong>Apple (Se connecter avec Apple)</strong> et <strong>Google (Google Sign-In)</strong>. Uniquement si vous vous connectez à Rally Cloud : ils confirment votre connexion et nous transmettent l'e-mail de votre compte (ou l'adresse relais d'Apple).</li>
+</ul>
+<p>L'adresse IP de votre appareil est traitée par ces services pendant la communication, mais elle n'est pas enregistrée avec les statistiques d'utilisation ni avec les rapports de plantage, et aucune localisation (précise ou approximative) n'est collectée. Les transferts vers les États-Unis reposent sur les garanties proposées par ces prestataires (par exemple les clauses contractuelles types de l'UE).</p>
+<p>Comment refuser : désinstaller l'application arrête tout envoi. Pour faire supprimer les données déjà envoyées, écrivez à <strong>syninasoft@gmail.com</strong>.</p>
+
+<h2>Confidentialité des enfants</h2>
+<p>RallyBoard est un outil pour les entraîneurs et les professeurs d'EPS et ne collecte sciemment aucune information personnelle de qui que ce soit, y compris des enfants. Les noms des joueurs saisis par un entraîneur restent sur l'appareil de l'entraîneur, sauf si l'entraîneur active la synchronisation Rally Cloud avec les noms des joueurs inclus.</p>
+
+<h2>Modifications</h2>
+<p>Si cette politique change, la version mise à jour sera publiée à cette adresse avec une nouvelle date d'entrée en vigueur.</p>
+
+<h2 id="delete-fr">Supprimer vos données</h2>
+<p>Un compte n'existe que si vous vous connectez à Rally Cloud. Pour en supprimer un, voir <a href="delete-account.html#fr">Supprimer votre compte RallyBoard</a>. Pour supprimer les autres données :</p>
+<ol>
+  <li><strong>Données sur votre appareil</strong> (tableaux, effectifs, formations, animations, réglages) : désinstallez l'application ou supprimez les éléments dans l'application. Elles sont effacées immédiatement.</li>
+  <li><strong>Statistiques d'utilisation anonymes et données d'achat</strong> (l'identifiant d'installation aléatoire, les événements d'utilisation, l'état des achats) : écrivez à <strong>syninasoft@gmail.com</strong> avec l'objet "RallyBoard data deletion". Indiquez le type de votre appareil et, si possible, la date approximative d'installation de l'application. Nous supprimons les données d'analyse correspondantes dans un délai de 30 jours.</li>
+  <li><strong>Compte anonyme de la galerie</strong> (« J'aime », importations, envois) : écrivez à <strong>syninasoft@gmail.com</strong> en indiquant le numéro d'envoi affiché dans l'application, ou attendez : il est supprimé après 90 jours sans activité.</li>
+</ol>
+<p>Les données de transaction conservées par Apple ou Google relèvent de leurs propres politiques. Désinstaller l'application arrête aussi toute collecte future de données.</p>
+
+<h2>Contact</h2>
+<p>Des questions ? Écrivez-nous à <strong>syninasoft@gmail.com</strong>.</p>
+</div>
+
+<div class="lang-divider"></div>
+
+<div lang="de">
+<h1 id="de">RallyBoard Datenschutzerklärung</h1>
+<p class="muted">Gültig ab: 2026-12-03 (vorherige Fassung: 2026-11-05) · Entwickler: SynIna Soft</p>
+
+<h2>Kurz gesagt</h2>
+<p><strong>RallyBoard speichert deine Arbeit auf deinem Gerät.</strong> Spielfelder, Rotationen, Aufstellungen, Animationen und Spielerkader liegen im lokalen Speicher deines Telefons, und die App funktioniert vollständig offline. Es gibt keine Werbung und kein Tracking über Apps hinweg. Dein Gerät verlassen nur anonyme Nutzungsstatistiken (welche Funktionen genutzt werden), die Kaufprüfung, wenn du Pro kaufst, die Suche nach App-Updates und, nur wenn du sie nutzt, Gefällt-mir-Angaben und Einreichungen in der Galerie sowie die optionale Anmeldung und Synchronisierung mit Rally Cloud. All das wird unten beschrieben.</p>
+
+<h2>Daten auf deinem Gerät</h2>
+<p>Gespeicherte Spielfelder, Spielerkader (Nummern, Namen und Positionen, die du eingibst), Aufstellungen, Animationen und App-Einstellungen werden lokal auf deinem Gerät gespeichert. Diese Daten verlassen dein Gerät nicht, außer du teilst sie ausdrücklich selbst, zum Beispiel indem du ein Bild des Spielfelds oder einen Sicherungstext exportierst und über eine App deiner Wahl versendest. Die normale Sicherung deines Geräts (z. B. iCloud-Backup) kann die Daten der App enthalten, nach den Bedingungen von Apple.</p>
+
+<h2>Daten, die wir NICHT erheben</h2>
+<ul>
+  <li>Kein Konto und keine E-Mail-Adresse, außer du meldest dich freiwillig bei Rally Cloud an (siehe unten)</li>
+  <li>Kein Tracking über andere Apps oder Websites, keine Werbe-IDs</li>
+  <li>Keine Werbung und keine Werbe-IDs</li>
+  <li>Kein Zugriff auf Standort (genau oder ungefähr), Kontakte, Kamera oder Fotos</li>
+  <li>Deine Spielfelder und Kader bleiben auf deinem Gerät, außer du schaltest die Synchronisierung mit Rally Cloud ein oder reichst einen Spielzug in der Galerie ein (siehe unten)</li>
+</ul>
+
+<h2>Anonyme Nutzungsstatistiken</h2>
+<p>Um zu verstehen, welche Funktionen nützlich sind, und um Verbesserungen zu priorisieren, sendet RallyBoard anonyme Nutzungsereignisse an PostHog, einen Analysedienst (Server in den USA). Ein Ereignis ist ein einfaches Signal wie "Spielmodus geöffnet", "eine Zeichnung wurde erstellt" oder "eine Animation wurde abgespielt", zusammen mit der App-Version, der App-Sprache, der Regionseinstellung des Geräts (zum Beispiel US), dem Gerätemodell, der Betriebssystemversion und einer zufällig erzeugten Installations-ID, die nicht mit dir verknüpft ist. Deine IP-Adresse wird nicht gespeichert und es wird kein Standort erhoben. Nutzungsstatistiken werden 1 Jahr lang aufbewahrt und dann gelöscht. <strong>Wir senden niemals Spielernamen, Kader, Inhalte von Spielfeldern, Spielstände oder irgendetwas, das du eintippst.</strong> Diese Daten werden nicht für Werbung verwendet und nicht an Dritte weitergegeben, außer an PostHog, das sie in unserem Auftrag verarbeitet. Siehe <a href="https://posthog.com/privacy">Datenschutzerklärung von PostHog</a>.</p>
+
+<h2>Einen Spielzug in der Galerie einreichen (optional)</h2>
+<p>Wenn du in der Spielzug-Galerie auf <strong>Einreichen</strong> tippst, sendet die App den gewählten Spielzug (nur Positionen, Bewegungen und Linien, <strong>ohne Spielernamen</strong>), zusammen mit Titel, Technik, Niveau, System, der optionalen Beschreibung, dem Namen und dem Team oder der Schule, die du eingibst, der App-Sprache sowie der Geräteplattform und App-Version. Er wird an unseren Server (Supabase) gesendet, oder an Google Forms (Google LLC), wenn unser Server nicht erreichbar ist, und gespeichert, damit wir ihn prüfen können. Wenn wir ihn veröffentlichen, werden der Spielzug, sein Titel und seine Beschreibung sowie der Name und das Team, die du eingegeben hast (oder "Anonymer Coach"), für alle in der Galerie sichtbar. Ohne Einreichung wird nichts gesendet. Um eine Einreichung oder einen veröffentlichten Spielzug zurückzuziehen, schreib eine E-Mail an <strong>syninasoft@gmail.com</strong>.</p>
+
+<h2>Gefällt mir, Importzahlen und die gemeinsame Galerie (optional)</h2>
+<p>Wenn du zum ersten Mal einen Spielzug mit Gefällt mir markierst, einen Spielzug aus der Galerie importierst oder einen Spielzug einreichst, erstellt die App für dich ein anonymes Konto auf unserem Server. Es hat eine zufällige ID und keinen Namen, keine E-Mail-Adresse und keine Telefonnummer. Wir nutzen es, um jedes Gefällt mir und jeden Import einmal pro Person zu zählen, die Summen allen anzuzeigen und dir den Prüfstatus deiner eingereichten Spielzüge zu zeigen. Andere Nutzer sehen die Summen, aber nicht, wer was mit Gefällt mir markiert oder importiert hat.</p>
+<p>Mit dieser ID gespeichert werden: die Galerie-IDs der Spielzüge, die du mit Gefällt mir markiert oder importiert hast, die Uhrzeit und die Spielzüge, die du eingereicht hast (dieselben Felder wie im Abschnitt oben). Wenn du nie etwas mit Gefällt mir markierst, importierst oder einreichst, wird kein Konto erstellt und nichts gesendet.</p>
+<p>Anonyme Konten, die 90 Tage lang keine Aktivität hatten, werden zusammen mit ihren Gefällt-mir-Angaben und Importen gelöscht. Einreichungen werden aufbewahrt, bis sie geprüft sind; veröffentlichte Spielzüge bleiben in der Galerie, bis du uns bittest, sie zu entfernen. Wenn du die App deinstallierst, wird das Konto auf dem Server nicht gelöscht, weil wir ohne deine Einreichungsnummer nicht erkennen können, wem es gehört. Um es zu löschen, schreib eine E-Mail an <strong>syninasoft@gmail.com</strong> mit der Einreichungsnummer, die in der App angezeigt wird, oder warte die 90 Tage ab.</p>
+<p>Dienstleister: Supabase, Inc. (USA). Die Daten werden in der Region Seoul, Südkorea (Nordostasien) gespeichert und über HTTPS übertragen.</p>
+
+<h2 id="cloud-de">Rally Cloud (optionale Anmeldung und Synchronisierung zwischen Geräten)</h2>
+<p>Wenn du dich mit Apple oder Google anmeldest und Rally Cloud abonnierst, werden deine gespeicherten Spielzüge (die Spielfeld-Sammlung) und deine Kader auf bis zu 3 Geräten gleich gehalten. Geräte werden für jede App getrennt gezählt (in RallyStat registrierte Geräte zählen nicht zu den 3 Geräten von RallyBoard). Der aktuelle Bildschirm, Spielaufzeichnungen und Einstellungen werden nicht hochgeladen und bleiben auf jedem Gerät getrennt.</p>
+<p>Gespeichert bei der Anmeldung: eine zufällige Konto-ID, deine Anmeldemethode, deine E-Mail-Adresse (wenn du bei Apple "E-Mail-Adresse verbergen" wählst, die Weiterleitungsadresse), eine zufällige Geräte-ID und der Modellname jedes registrierten Geräts sowie der Zeitpunkt der letzten Synchronisierung. Dein Passwort erhalten wir nie.</p>
+<p>Gespeichert, wenn du abonnierst und synchronisierst: die Namen und Inhalte deiner gespeicherten Spielzüge und deine Kader (Nummer, Name, Position, Team sowie Anzeigefarbe und Form). Wenn du "Nur Nummern hochladen, ohne Namen" einschaltest, werden Spielernamen nicht an unseren Server gesendet.</p>
+<p>RevenueCat prüft dein Abo anhand des Store-Belegs und verwendet deine Konto-ID als RevenueCat-Nutzer-ID. Rally Cloud wird mit unserer anderen App RallyStat geteilt: Melde dich mit demselben Konto an, dann gilt ein in einer der beiden Apps gekauftes Abo in beiden. Die synchronisierten Daten jeder App werden getrennt gespeichert.</p>
+<p>Speicherort: unser Server (Supabase, Region Seoul, Südkorea), betrieben von Supabase, Inc. (USA), Übertragung über HTTPS.</p>
+<p>Aufbewahrung: Wenn zwei Geräte denselben Spielzug oder Kader gleichzeitig ändern und eine Fassung überschrieben wird, bewahren wir bis zu 3 der zuletzt überschriebenen Fassungen 30 Tage lang auf. Geräte, die sich 60 Tage lang nicht verbunden haben, werden aus deiner Geräteliste entfernt; die zufällige Geräte-ID und der Modellname werden gelöscht, wenn du dein Konto löschst. 180 Tage nach Ende des Abos werden die Inhalte deiner hochgeladenen Spielzüge und Kader (einschließlich ihrer Namen) gelöscht, und nur ein Vermerk, was wann gelöscht wurde, mit zufälligen IDs und Zeitpunkten, wird aufbewahrt, bis du dein Konto löschst. Wenn du dein Konto löschst, werden das Konto und alle diese Daten sofort entfernt.</p>
+<p>Wenn du dich nie anmeldest, wird kein Konto erstellt und nichts aus diesem Abschnitt gesendet. Wie du dein Konto löschst, steht unter <a href="delete-account.html#de">RallyBoard-Konto löschen</a>.</p>
+
+<h2>In-App-Käufe</h2>
+<p>Wenn du RallyBoard Pro kaufst, wird die Zahlung vollständig von Apple (App Store) oder Google (Google Play) abgewickelt, je nach Gerät. Um deinen Kauf zu prüfen und wiederherzustellen, nutzt die App RevenueCat, einen Dienst zur Kaufverwaltung. RevenueCat erhält eine zufällig erzeugte Kennung und deinen Kaufstatus, niemals deinen Namen, deine E-Mail-Adresse oder Daten deiner Spielfelder. Wenn du dich bei Rally Cloud anmeldest, wird deine zufällige Konto-ID als diese Kennung verwendet und auch dein Rally-Cloud-Abostatus geprüft (siehe Rally Cloud oben). Siehe <a href="https://www.revenuecat.com/privacy">Datenschutzerklärung von RevenueCat</a>.</p>
+
+<h2>Dienstleister, Übermittlung ins Ausland und Aufbewahrung</h2>
+<p>Damit die App funktioniert und verbessert werden kann, sendet sie die unten genannten Daten an diese Dienste. Sie werden während der Nutzung der App von Zeit zu Zeit über eine verschlüsselte Verbindung (HTTPS) gesendet.</p>
+<ul>
+  <li><strong>PostHog Inc.</strong> (USA). Nutzungsstatistiken: eine zufällige Installations-ID, Ereignisse zur Nutzung von Bildschirmen und Funktionen, Gerätetyp, Betriebssystem und App-Version sowie die Sprach- und Regionseinstellungen des Geräts (zum Beispiel en, US). 1 Jahr lang aufbewahrt, dann gelöscht.</li>
+  <li><strong>RevenueCat Inc.</strong> (USA). Prüfung und Wiederherstellung von Käufen: eine zufällige Kennung und dein Kaufstatus, einschließlich des Rally-Cloud-Abostatus. Aufbewahrt, bis du uns bittest, sie zu löschen.</li>
+  <li><strong>Expo (650 Industries, Inc.)</strong> (USA). Suche nach App-Updates: eine zufällige Kennung pro Installation (EAS client ID), App-Version und Plattform (iOS oder Android).</li>
+  <li><strong>Google LLC</strong> (USA). Empfang von Galerie-Einreichungen, wenn unser Server nicht erreichbar ist (Google Forms): nur das, was du einreichst, wie oben beschrieben. Aufbewahrt, bis der Spielzug geprüft ist; veröffentlichte Spielzüge bleiben in der Galerie, bis du uns bittest, sie zu entfernen.</li>
+  <li><strong>Supabase, Inc.</strong> (USA; Daten gespeichert in der Region Seoul, Südkorea). Das anonyme Galerie-Konto (Gefällt mir, Importe, Einreichungen; gelöscht nach 90 Tagen ohne Aktivität) sowie Rally-Cloud-Konten und synchronisierte Daten (Aufbewahrung wie im Abschnitt Rally Cloud beschrieben).</li>
+  <li><strong>Apple (Mit Apple anmelden)</strong> und <strong>Google (Google Sign-In)</strong>. Nur wenn du dich bei Rally Cloud anmeldest: Sie bestätigen deine Anmeldung und geben uns die E-Mail-Adresse deines Kontos (oder die Weiterleitungsadresse von Apple).</li>
+</ul>
+<p>Die IP-Adresse deines Geräts wird von diesen Diensten während der Kommunikation verarbeitet, aber nicht zusammen mit Nutzungsstatistiken oder Absturzberichten gespeichert, und es wird kein Standort (genau oder ungefähr) erhoben. Übermittlungen in die USA stützen sich auf die Garantien dieser Anbieter (zum Beispiel die EU-Standardvertragsklauseln).</p>
+<p>Widerspruch: Wenn du die App deinstallierst, wird nichts mehr gesendet. Wenn bereits gesendete Daten gelöscht werden sollen, schreib eine E-Mail an <strong>syninasoft@gmail.com</strong>.</p>
+
+<h2>Datenschutz bei Kindern</h2>
+<p>RallyBoard ist ein Werkzeug für Trainer und Sportlehrkräfte und erhebt wissentlich keine personenbezogenen Daten von niemandem, auch nicht von Kindern. Spielernamen, die ein Trainer eingibt, bleiben auf dem Gerät des Trainers, außer der Trainer schaltet die Synchronisierung mit Rally Cloud mit Spielernamen ein.</p>
+
+<h2>Änderungen</h2>
+<p>Wenn sich diese Erklärung ändert, wird die neue Fassung unter dieser URL mit einem neuen Gültigkeitsdatum veröffentlicht.</p>
+
+<h2 id="delete-de">Deine Daten löschen</h2>
+<p>Ein Konto gibt es nur, wenn du dich bei Rally Cloud anmeldest. Wie du es löschst, steht unter <a href="delete-account.html#de">RallyBoard-Konto löschen</a>. Andere Daten löschst du so:</p>
+<ol>
+  <li><strong>Daten auf deinem Gerät</strong> (Spielfelder, Kader, Aufstellungen, Animationen, Einstellungen): Deinstalliere die App oder lösche Einträge in der App. Dadurch werden sie sofort entfernt.</li>
+  <li><strong>Anonyme Nutzungsstatistiken und Kaufdaten</strong> (die zufällige Installations-ID, Nutzungsereignisse, Kaufstatus): Schreib eine E-Mail an <strong>syninasoft@gmail.com</strong> mit dem Betreff "RallyBoard data deletion". Gib deinen Gerätetyp an und, wenn möglich, das ungefähre Datum, an dem du die App installiert hast. Wir löschen die passenden Analysedaten innerhalb von 30 Tagen.</li>
+  <li><strong>Anonymes Galerie-Konto</strong> (Gefällt mir, Importe, Einreichungen): Schreib eine E-Mail an <strong>syninasoft@gmail.com</strong> mit der Einreichungsnummer, die in der App angezeigt wird, oder warte ab: Es wird nach 90 Tagen ohne Aktivität gelöscht.</li>
+</ol>
+<p>Für Kaufbelege, die Apple oder Google aufbewahren, gelten deren eigene Richtlinien. Wenn du die App deinstallierst, endet außerdem jede weitere Datenerhebung.</p>
+
+<h2>Kontakt</h2>
+<p>Fragen? Schreib uns an <strong>syninasoft@gmail.com</strong>.</p>
+</div>
+
+<div class="lang-divider"></div>
+
+<div lang="sr">
+<h1 id="sr">RallyBoard politika privatnosti</h1>
+<p class="muted">Važi od: 2026-12-03 (prethodna verzija: 2026-11-05) · Programer: SynIna Soft</p>
+
+<h2>Ukratko</h2>
+<p><strong>RallyBoard čuva tvoj rad na tvom uređaju.</strong> Table, rotacije, formacije, animacije i sastavi igrača nalaze se u lokalnoj memoriji telefona, a aplikacija u potpunosti radi bez interneta. Nema reklama i nema praćenja kroz druge aplikacije. Sa uređaja odlaze samo anonimna statistika korišćenja (koje funkcije se koriste), provera kupovine ako kupiš Pro, provera ažuriranja aplikacije i, samo ako ih koristiš, sviđanja i slanja u galeriji i opciona prijava i sinhronizacija Rally Cloud. Sve je to opisano ispod.</p>
+
+<h2>Podaci na tvom uređaju</h2>
+<p>Sačuvane table, sastavi igrača (brojevi, imena i pozicije koje upišeš), formacije, animacije i podešavanja aplikacije čuvaju se lokalno na tvom uređaju. Ovi podaci ne napuštaju uređaj osim ako ih sam izričito podeliš, na primer kada izvezeš sliku table ili tekst rezervne kopije i pošalješ ga aplikacijom po svom izboru. Standardna rezervna kopija uređaja (npr. iCloud rezervna kopija) može da sadrži podatke aplikacije, prema Apple uslovima.</p>
+
+<h2>Podaci koje NE prikupljamo</h2>
+<ul>
+  <li>Nema naloga ni imejla, osim ako sam odlučiš da se prijaviš na Rally Cloud (vidi ispod)</li>
+  <li>Nema praćenja kroz druge aplikacije ili sajtove, nema reklamnih identifikatora</li>
+  <li>Nema reklama ni reklamnih identifikatora</li>
+  <li>Nema pristupa lokaciji (tačnoj ili približnoj), kontaktima, kameri ni fotografijama</li>
+  <li>Tvoje table i sastavi ostaju na uređaju, osim ako uključiš Rally Cloud sinhronizaciju ili pošalješ akciju u galeriju (vidi ispod)</li>
+</ul>
+
+<h2>Anonimna statistika korišćenja</h2>
+<p>Da bismo razumeli koje funkcije su korisne i odredili šta prvo da poboljšamo, RallyBoard šalje anonimne događaje korišćenja servisu za analitiku PostHog (serveri u Sjedinjenim Državama). Događaj je jednostavan signal, kao što je "otvoren režim meča", "napravljen crtež" ili "puštena animacija", zajedno sa verzijom aplikacije, jezikom aplikacije, podešavanjem regiona uređaja (na primer US), modelom uređaja, verzijom operativnog sistema i nasumično napravljenim identifikatorom instalacije koji nije povezan sa tobom. Tvoja IP adresa se ne čuva i lokacija se ne prikuplja. Statistika korišćenja se čuva 1 godinu, a zatim se briše. <strong>Nikada ne šaljemo imena igrača, sastave, sadržaj tabli, rezultate niti bilo šta što upišeš.</strong> Ovi podaci se ne koriste za reklame i ne dele se sa trećim licima osim sa servisom PostHog, koji ih obrađuje u naše ime. Vidi <a href="https://posthog.com/privacy">PostHog politiku privatnosti</a>.</p>
+
+<h2>Slanje akcije u galeriju (opciono)</h2>
+<p>Ako u galeriji akcija dodirneš <strong>Pošalji</strong>, aplikacija šalje akciju koju si izabrao (samo pozicije, kretanja i linije, <strong>bez imena igrača</strong>), zajedno sa naslovom, tehnikom, nivoom, sistemom, opcionim opisom, imenom i timom ili školom koje upišeš, jezikom aplikacije i platformom uređaja i verzijom aplikacije. Šalje se na naš server (Supabase), ili na Google Forms (Google LLC) ako naš server nije dostupan, i čuva se da bismo mogli da je pregledamo. Ako je objavimo, akcija, njen naslov i opis i ime i tim koje si upisao (ili "Anonimni trener") postaju vidljivi svima u galeriji. Ništa se ne šalje ako ne pošalješ. Da povučeš slanje ili objavljenu akciju, piši na <strong>syninasoft@gmail.com</strong>.</p>
+
+<h2>Sviđanja, broj uvoza i zajednička galerija (opciono)</h2>
+<p>Kada prvi put označiš da ti se akcija sviđa, uvezeš akciju iz galerije ili pošalješ akciju, aplikacija ti pravi anonimni nalog na našem serveru. Ima nasumični ID i nema ime, imejl ni broj telefona. Koristimo ga da bismo svako sviđanje i svaki uvoz brojali jednom po osobi, da bismo svima prikazali ukupne brojeve i da bismo tebi prikazali status pregleda akcija koje si poslao. Drugi korisnici vide ukupne brojeve, ali ne i ko je šta označio da mu se sviđa ili uvezao.</p>
+<p>Uz taj ID čuvaju se: ID-jevi u galeriji akcija koje si označio da ti se sviđaju ili uvezao, vreme i akcije koje si poslao (ista polja opisana u odeljku iznad). Ako nikada ništa ne označiš da ti se sviđa, ne uvezeš i ne pošalješ, nalog se ne pravi i ništa se ne šalje.</p>
+<p>Anonimni nalozi bez ikakve aktivnosti 90 dana brišu se zajedno sa svojim sviđanjima i uvozima. Poslate akcije se čuvaju dok ne budu pregledane; objavljene akcije ostaju u galeriji dok nas ne zamoliš da ih uklonimo. Brisanje aplikacije ne briše nalog na serveru, jer bez broja slanja ne možemo da znamo čiji je. Da ga obrišeš, piši na <strong>syninasoft@gmail.com</strong> sa brojem slanja koji je prikazan u aplikaciji, ili sačekaj 90 dana.</p>
+<p>Pružalac usluge: Supabase, Inc. (Sjedinjene Države). Podaci se čuvaju u regionu Seul, Južna Koreja (Severoistočna Azija) i šalju se preko HTTPS-a.</p>
+
+<h2 id="cloud-sr">Rally Cloud (opciona prijava i sinhronizacija između uređaja)</h2>
+<p>Ako se prijaviš preko Apple ili Google naloga i pretplatiš se na Rally Cloud, tvoje sačuvane akcije (biblioteka tabli) i sastavi ostaju isti na najviše 3 uređaja. Uređaji se broje posebno za svaku aplikaciju (uređaji registrovani u RallyStat ne računaju se u 3 uređaja za RallyBoard). Trenutni ekran, zapisi mečeva i podešavanja se ne otpremaju i ostaju odvojeni na svakom uređaju.</p>
+<p>Čuva se kada se prijaviš: nasumični ID naloga, način prijave, tvoj imejl (ako u Apple izabereš Sakrij moj imejl, adresa za prosleđivanje), nasumični ID uređaja i naziv modela svakog registrovanog uređaja i vreme poslednje sinhronizacije. Tvoju lozinku nikada ne dobijamo.</p>
+<p>Čuva se kada se pretplatiš i sinhronizuješ: nazivi i sadržaj sačuvanih akcija i tvoji sastavi (broj, ime, pozicija, tim i boja i oblik prikaza). Ako uključiš "Otpremi samo brojeve, bez imena", imena igrača se ne šalju na naš server.</p>
+<p>RevenueCat proverava tvoju pretplatu pomoću potvrde iz prodavnice, uz ID tvog naloga kao RevenueCat korisnički ID. Rally Cloud je zajednički sa našom drugom aplikacijom, RallyStat: prijavi se istim nalogom i pretplata kupljena u bilo kojoj od dve aplikacije važi u obe. Sinhronizovani podaci svake aplikacije čuvaju se odvojeno.</p>
+<p>Gde se čuva: naš server (Supabase, region Seul, Južna Koreja), kojim upravlja Supabase, Inc. (Sjedinjene Države), a podaci se šalju preko HTTPS-a.</p>
+<p>Čuvanje: ako dva uređaja u isto vreme promene istu akciju ili sastav i jedna verzija bude prepisana, čuvamo do 3 poslednje prepisane verzije 30 dana. Uređaji koji se nisu povezali 60 dana uklanjaju se sa liste uređaja; nasumični ID uređaja i naziv modela brišu se kada obrišeš nalog. 180 dana posle isteka pretplate briše se sadržaj otpremljenih akcija i sastava (uključujući njihove nazive), a samo zapis o tome šta je i kada obrisano, sa nasumičnim ID-jevima i vremenima, čuva se dok ne obrišeš nalog. Brisanje naloga odmah uklanja nalog i sve ove zapise.</p>
+<p>Ako se nikada ne prijaviš, nalog se ne pravi i ništa iz ovog odeljka se ne šalje. Da obrišeš nalog, vidi <a href="delete-account.html#sr">Brisanje RallyBoard naloga</a>.</p>
+
+<h2>Kupovine u aplikaciji</h2>
+<p>Ako kupiš RallyBoard Pro, plaćanje u potpunosti obrađuje Apple (App Store) ili Google (Google Play), u zavisnosti od uređaja. Da bi proverila i vratila kupovinu, aplikacija koristi RevenueCat, servis za upravljanje kupovinama. RevenueCat dobija nasumično napravljen identifikator i status kupovine, nikada tvoje ime, imejl ili podatke sa tabli. Ako se prijaviš na Rally Cloud, tvoj nasumični ID naloga koristi se kao taj identifikator i proverava se i status Rally Cloud pretplate (vidi Rally Cloud iznad). Vidi <a href="https://www.revenuecat.com/privacy">RevenueCat politiku privatnosti</a>.</p>
+
+<h2>Pružaoci usluga, prenos u inostranstvo i čuvanje</h2>
+<p>Da bi radila i da bi se poboljšavala, aplikacija šalje podatke navedene ispod ovim servisima. Šalju se preko šifrovane veze (HTTPS) s vremena na vreme dok koristiš aplikaciju.</p>
+<ul>
+  <li><strong>PostHog Inc.</strong> (Sjedinjene Države). Statistika korišćenja: nasumični identifikator instalacije, događaji korišćenja ekrana i funkcija, tip uređaja, operativni sistem i verzija aplikacije i podešavanja jezika i regiona uređaja (na primer en, US). Čuva se 1 godinu, zatim se briše.</li>
+  <li><strong>RevenueCat Inc.</strong> (Sjedinjene Države). Provera i vraćanje kupovina: nasumični identifikator i status kupovine, uključujući status Rally Cloud pretplate. Čuva se dok nas ne zamoliš da ga obrišemo.</li>
+  <li><strong>Expo (650 Industries, Inc.)</strong> (Sjedinjene Države). Provera ažuriranja aplikacije: nasumični identifikator po instalaciji (EAS client ID), verzija aplikacije i platforma (iOS ili Android).</li>
+  <li><strong>Google LLC</strong> (Sjedinjene Države). Prijem slanja u galeriju kada naš server nije dostupan (Google Forms): samo ono što pošalješ, opisano iznad. Čuva se dok akcija ne bude pregledana; objavljene akcije ostaju u galeriji dok nas ne zamoliš da ih uklonimo.</li>
+  <li><strong>Supabase, Inc.</strong> (Sjedinjene Države; podaci se čuvaju u regionu Seul, Južna Koreja). Anonimni nalog galerije (sviđanja, uvozi, slanja; briše se posle 90 dana bez aktivnosti) i Rally Cloud nalozi i sinhronizovani podaci (čuvanje opisano u odeljku Rally Cloud).</li>
+  <li><strong>Apple (Prijava preko Apple naloga)</strong> i <strong>Google (Google prijava)</strong>. Samo ako se prijaviš na Rally Cloud: potvrđuju tvoju prijavu i daju nam imejl tvog naloga (ili Apple adresu za prosleđivanje).</li>
+</ul>
+<p>IP adresu tvog uređaja ovi servisi obrađuju tokom komunikacije, ali se ona ne čuva uz statistiku korišćenja ni izveštaje o padovima, a lokacija (tačna ili približna) se ne prikuplja. Prenos u Sjedinjene Države oslanja se na zaštitne mere koje nude ti pružaoci (na primer standardne ugovorne klauzule EU).</p>
+<p>Kako da odbiješ: brisanje aplikacije zaustavlja svako slanje. Da bi već poslati podaci bili obrisani, piši na <strong>syninasoft@gmail.com</strong>.</p>
+
+<h2>Privatnost dece</h2>
+<p>RallyBoard je alat za trenere i nastavnike fizičkog vaspitanja i svesno ne prikuplja nikakve lične podatke ni od koga, uključujući decu. Imena igrača koja trener upiše ostaju na trenerovom uređaju, osim ako trener uključi Rally Cloud sinhronizaciju sa imenima igrača.</p>
+
+<h2>Izmene</h2>
+<p>Ako se ova politika promeni, nova verzija biće objavljena na ovoj adresi sa novim datumom važenja.</p>
+
+<h2 id="delete-sr">Brisanje tvojih podataka</h2>
+<p>Nalog postoji samo ako se prijaviš na Rally Cloud. Da ga obrišeš, vidi <a href="delete-account.html#sr">Brisanje RallyBoard naloga</a>. Da obrišeš ostale podatke:</p>
+<ol>
+  <li><strong>Podaci na uređaju</strong> (table, sastavi, formacije, animacije, podešavanja): obriši aplikaciju ili obriši stavke u aplikaciji. Time se odmah uklanjaju.</li>
+  <li><strong>Anonimna statistika korišćenja i podaci o kupovini</strong> (nasumični identifikator instalacije, događaji korišćenja, status kupovine): piši na <strong>syninasoft@gmail.com</strong> sa naslovom "RallyBoard data deletion". Navedi tip uređaja i, ako možeš, približan datum kada si instalirao aplikaciju. Odgovarajuće analitičke podatke brišemo u roku od 30 dana.</li>
+  <li><strong>Anonimni nalog galerije</strong> (sviđanja, uvozi, slanja): piši na <strong>syninasoft@gmail.com</strong> sa brojem slanja koji je prikazan u aplikaciji, ili sačekaj: briše se posle 90 dana bez aktivnosti.</li>
+</ol>
+<p>Na zapise o kupovinama koje čuvaju Apple ili Google primenjuju se njihova pravila. Brisanje aplikacije takođe zaustavlja svako dalje prikupljanje podataka.</p>
+
+<h2>Kontakt</h2>
+<p>Imaš pitanja? Piši nam na <strong>syninasoft@gmail.com</strong>.</p>
+</div>
+
+<div class="lang-divider"></div>
+
+<div lang="tr">
+<h1 id="tr">RallyBoard Gizlilik Politikası</h1>
+<p class="muted">Yürürlük tarihi: 2026-12-03 (önceki sürüm: 2026-11-05) · Geliştirici: SynIna Soft</p>
+
+<h2>Kısaca</h2>
+<p><strong>RallyBoard, yaptığınız çalışmaları cihazınızda saklar.</strong> Taktik tahtaları, rotasyonlar, dizilişler, animasyonlar ve oyuncu kadroları telefonunuzun yerel depolama alanında durur ve uygulama tamamen çevrimdışı çalışır. Reklam yoktur ve uygulamalar arası takip yapılmaz. Cihazınızdan çıkan veriler şunlardır: anonim kullanım istatistikleri (hangi özelliklerin kullanıldığı), Pro satın alırsanız satın alma doğrulaması, uygulama güncelleme kontrolleri ve yalnızca kullanırsanız galeri beğenileri ve gönderimleri ile isteğe bağlı Rally Cloud girişi ve eşitlemesi. Bunların hepsi aşağıda anlatılmıştır.</p>
+
+<h2>Cihazınızda saklanan veriler</h2>
+<p>Kaydedilen tahtalar, oyuncu kadroları (girdiğiniz numaralar, adlar, pozisyonlar), dizilişler, animasyonlar ve uygulama ayarları cihazınızda yerel olarak kaydedilir. Bu veriler, siz kendiniz açıkça paylaşmadıkça cihazınızdan çıkmaz. Örneğin bir tahta görselini veya yedek metnini dışa aktarıp seçtiğiniz bir uygulamayla gönderdiğinizde paylaşmış olursunuz. Cihazınızın standart yedeklemesi (örneğin iCloud yedeği) Apple'ın koşulları kapsamında uygulamanın verilerini içerebilir.</p>
+
+<h2>Toplamadığımız veriler</h2>
+<ul>
+  <li>Rally Cloud'a giriş yapmayı seçmediğiniz sürece hesap veya e-posta yok (aşağıya bakın)</li>
+  <li>Diğer uygulamalar veya web siteleri arasında takip yok, reklam tanımlayıcısı yok</li>
+  <li>Reklam veya reklam tanımlayıcısı yok</li>
+  <li>Konum (kesin veya yaklaşık), kişiler, kamera veya fotoğraf erişimi yok</li>
+  <li>Rally Cloud eşitlemesini açmadığınız veya galeriye bir oyun göndermediğiniz sürece tahtalarınız ve kadrolarınız cihazınızda kalır (aşağıya bakın)</li>
+</ul>
+
+<h2>Anonim kullanım istatistikleri</h2>
+<p>Hangi özelliklerin işe yaradığını anlamak ve iyileştirmelere öncelik vermek için RallyBoard, bir analiz hizmeti olan PostHog'a (sunucular Amerika Birleşik Devletleri'nde) anonim kullanım olayları gönderir. Bir olay, "maç modu açıldı", "bir çizim oluşturuldu" veya "bir animasyon oynatıldı" gibi basit bir sinyaldir. Olayla birlikte uygulama sürümü, uygulama dili, cihazın bölge ayarı (örneğin TR), cihaz modeli, işletim sistemi sürümü ve sizinle ilişkilendirilmeyen, rastgele oluşturulmuş bir kurulum tanımlayıcısı gönderilir. IP adresiniz saklanmaz ve konum toplanmaz. Kullanım istatistikleri 1 yıl saklanır ve sonra silinir. <strong>Oyuncu adlarını, kadroları, tahta içeriklerini, skorları veya yazdığınız hiçbir şeyi asla göndermeyiz.</strong> Bu veriler reklam için kullanılmaz ve bizim adımıza işleyen PostHog dışında üçüncü taraflarla paylaşılmaz. <a href="https://posthog.com/privacy">PostHog'un gizlilik politikasına</a> bakın.</p>
+
+<h2>Galeriye oyun gönderme (isteğe bağlı)</h2>
+<p>Oyun galerisinde <strong>Gönder</strong>'e dokunursanız uygulama seçtiğiniz oyunu (yalnızca konumlar, hareketler ve çizgiler, <strong>oyuncu adları çıkarılmış olarak</strong>) başlık, teknik, seviye, sistem, isteğe bağlı açıklama, yazdığınız ad ve takım ya da okul, uygulama dili, cihaz platformu ve uygulama sürümüyle birlikte gönderir. Bunlar sunucumuza (Supabase) veya sunucumuza ulaşılamazsa Google Formlar'a (Google LLC) gönderilir ve inceleyebilmemiz için saklanır. Oyunu yayımlarsak oyun, başlığı ve açıklaması ile girdiğiniz ad ve takım (veya "Anonim antrenör") galeride herkese görünür hale gelir. Siz göndermedikçe hiçbir şey gönderilmez. Bir gönderimi veya yayımlanmış bir oyunu geri çekmek için <strong>syninasoft@gmail.com</strong> adresine e-posta gönderin.</p>
+
+<h2>Beğeniler, içe aktarma sayıları ve ortak galeri (isteğe bağlı)</h2>
+<p>Bir oyunu ilk kez beğendiğinizde, galeriden bir oyunu içe aktardığınızda veya bir oyun gönderdiğinizde uygulama sunucumuzda sizin için anonim bir hesap oluşturur. Bu hesabın rastgele bir kimliği vardır; ad, e-posta veya telefon numarası yoktur. Bu hesabı her beğeniyi ve her içe aktarmayı kişi başına bir kez saymak, toplamları herkese göstermek ve gönderdiğiniz oyunların inceleme durumunu size göstermek için kullanırız. Diğer kullanıcılar toplamları görebilir, ancak kimin neyi beğendiğini veya içe aktardığını göremez.</p>
+<p>Bu kimlikle birlikte saklananlar: beğendiğiniz veya içe aktardığınız oyunların galeri kimlikleri, zaman ve gönderdiğiniz oyunlar (yukarıdaki bölümde anlatılan alanların aynısı). Hiç beğenmez, içe aktarmaz veya göndermezseniz hesap oluşturulmaz ve hiçbir şey gönderilmez.</p>
+<p>90 gün boyunca hiçbir etkinliği olmayan anonim hesaplar, beğenileri ve içe aktarmalarıyla birlikte silinir. Gönderimler incelenene kadar saklanır; yayımlanan oyunlar, kaldırmamızı isteyene kadar galeride kalır. Uygulamayı kaldırmak sunucudaki hesabı silmez, çünkü gönderim numaranız olmadan hesabın kime ait olduğunu bilemeyiz. Silmek için uygulamada gösterilen gönderim numarasıyla <strong>syninasoft@gmail.com</strong> adresine e-posta gönderin veya 90 günü bekleyin.</p>
+<p>Hizmet sağlayıcı: Supabase, Inc. (Amerika Birleşik Devletleri). Veriler Seul, Güney Kore bölgesinde (Kuzeydoğu Asya) saklanır ve HTTPS üzerinden gönderilir.</p>
+
+<h2 id="cloud-tr">Rally Cloud (isteğe bağlı giriş ve cihazlar arası eşitleme)</h2>
+<p>Apple veya Google ile giriş yapıp Rally Cloud'a abone olursanız kaydedilen oyunlarınız (tahta kitaplığı) ve kadrolarınız en fazla 3 cihazda aynı tutulur. Cihazlar her uygulama için ayrı sayılır (RallyStat'ta kayıtlı cihazlar RallyBoard'un 3 cihazına dahil edilmez). Geçerli ekran, maç kayıtları ve ayarlar yüklenmez ve her cihazda ayrı kalır.</p>
+<p>Giriş yaptığınızda saklananlar: rastgele bir hesap kimliği, giriş yönteminiz, e-postanız (Apple'ın E-postamı Gizle özelliğini seçerseniz aktarma adresi), kayıtlı her cihazın rastgele cihaz kimliği ve model adı ve son eşitleme zamanı. Şifrenizi asla almayız.</p>
+<p>Abone olup eşitlediğinizde saklananlar: kaydedilen oyunlarınızın adları ve içerikleri ile kadrolarınız (numara, ad, pozisyon, takım ve görünen renk ve şekil). "Oyuncu adları olmadan yalnızca numaraları yükle" seçeneğini açarsanız oyuncu adları sunucumuza gönderilmez.</p>
+<p>RevenueCat, aboneliğinizi mağaza makbuzunu kullanarak kontrol eder ve RevenueCat kullanıcı kimliği olarak hesap kimliğinizi kullanır. Rally Cloud, diğer uygulamamız RallyStat ile ortaktır: aynı hesapla giriş yaparsanız iki uygulamadan birinde satın alınan abonelik ikisinde de geçerlidir. Her uygulamanın eşitlenen verileri ayrı saklanır.</p>
+<p>Saklandığı yer: Supabase, Inc. (Amerika Birleşik Devletleri) tarafından işletilen sunucumuz (Supabase, Seul, Güney Kore bölgesi). Veriler HTTPS üzerinden gönderilir.</p>
+<p>Saklama süresi: iki cihaz aynı oyunu veya kadroyu aynı anda değiştirir ve bir sürümün üzerine yazılırsa, üzerine yazılan en son 3 sürüme kadar 30 gün saklarız. 60 gün boyunca bağlanmayan cihazlar cihaz listenizden çıkarılır; rastgele cihaz kimliği ve model adı, hesabınızı sildiğinizde silinir. Abonelik bittikten 180 gün sonra yüklediğiniz oyunların ve kadroların içerikleri (adları dahil) silinir ve yalnızca neyin ne zaman silindiğine dair, rastgele kimlikler ve zamanlar kullanan bir kayıt, hesabınızı silene kadar saklanır. Hesabınızı silmek hesabı ve bu kayıtların hepsini hemen kaldırır.</p>
+<p>Hiç giriş yapmazsanız hesap oluşturulmaz ve bu bölümdeki hiçbir şey gönderilmez. Hesabınızı silmek için <a href="delete-account.html#tr">RallyBoard hesabınızı silin</a> sayfasına bakın.</p>
+
+<h2>Uygulama içi satın almalar</h2>
+<p>RallyBoard Pro satın alırsanız ödeme, cihazınıza bağlı olarak tamamen Apple (App Store) veya Google (Google Play) tarafından işlenir. Satın almanızı doğrulamak ve geri yüklemek için uygulama, bir satın alma yönetim hizmeti olan RevenueCat'i kullanır. RevenueCat rastgele oluşturulmuş bir tanımlayıcı ve satın alma durumunuzu alır; adınızı, e-postanızı veya tahta verilerinizi asla almaz. Rally Cloud'a giriş yaparsanız bu tanımlayıcı olarak rastgele hesap kimliğiniz kullanılır ve Rally Cloud abonelik durumunuz da kontrol edilir (yukarıdaki Rally Cloud bölümüne bakın). <a href="https://www.revenuecat.com/privacy">RevenueCat'in gizlilik politikasına</a> bakın.</p>
+
+<h2>Hizmet sağlayıcılar, yurt dışına aktarım ve saklama</h2>
+<p>Çalışmak ve gelişmek için uygulama aşağıdaki verileri bu hizmetlere gönderir. Veriler, uygulamayı kullandığınız sırada zaman zaman şifreli bir bağlantı (HTTPS) üzerinden gönderilir.</p>
+<ul>
+  <li><strong>PostHog Inc.</strong> (Amerika Birleşik Devletleri). Kullanım istatistikleri: rastgele bir kurulum tanımlayıcısı, ekran ve özellik kullanım olayları, cihaz türü, işletim sistemi ve uygulama sürümü ve cihazın dil ve bölge ayarları (örneğin tr, TR). 1 yıl saklanır, sonra silinir.</li>
+  <li><strong>RevenueCat Inc.</strong> (Amerika Birleşik Devletleri). Satın alma doğrulama ve geri yükleme: rastgele bir tanımlayıcı ve Rally Cloud abonelik durumu dahil satın alma durumunuz. Silmemizi isteyene kadar saklanır.</li>
+  <li><strong>Expo (650 Industries, Inc.)</strong> (Amerika Birleşik Devletleri). Uygulama güncellemelerini kontrol etme: kurulum başına rastgele bir tanımlayıcı (EAS istemci kimliği), uygulama sürümü ve platform (iOS veya Android).</li>
+  <li><strong>Google LLC</strong> (Amerika Birleşik Devletleri). Sunucumuza ulaşılamadığında galeri gönderimlerini alma (Google Formlar): yalnızca yukarıda anlatılan, sizin gönderdikleriniz. Oyun incelenene kadar saklanır; yayımlanan oyunlar, kaldırmamızı isteyene kadar galeride kalır.</li>
+  <li><strong>Supabase, Inc.</strong> (Amerika Birleşik Devletleri; veriler Seul, Güney Kore bölgesinde saklanır). Anonim galeri hesabı (beğeniler, içe aktarmalar, gönderimler; 90 gün etkinlik olmazsa silinir) ile Rally Cloud hesapları ve eşitlenen veriler (saklama süresi Rally Cloud bölümünde anlatılmıştır).</li>
+  <li><strong>Apple (Apple ile Giriş Yap)</strong> ve <strong>Google (Google ile Oturum Açma)</strong>. Yalnızca Rally Cloud'a giriş yaparsanız: girişinizi doğrular ve bize hesap e-postanızı (veya Apple'ın aktarma adresini) verirler.</li>
+</ul>
+<p>Cihazınızın IP adresi, iletişim sırasında bu hizmetler tarafından işlenir, ancak kullanım istatistikleri veya çökme raporlarıyla birlikte saklanmaz ve konum (kesin veya yaklaşık) toplanmaz. Amerika Birleşik Devletleri'ne yapılan aktarımlar, bu sağlayıcıların sunduğu güvencelere (örneğin AB Standart Sözleşme Maddeleri) dayanır.</p>
+<p>Nasıl reddedilir: uygulamayı kaldırmak tüm gönderimleri durdurur. Daha önce gönderilmiş verilerin silinmesi için <strong>syninasoft@gmail.com</strong> adresine e-posta gönderin.</p>
+
+<h2>Çocukların gizliliği</h2>
+<p>RallyBoard, antrenörler ve beden eğitimi öğretmenleri için bir araçtır ve çocuklar dahil hiç kimseden bilerek kişisel bilgi toplamaz. Antrenörün girdiği oyuncu adları, antrenör oyuncu adları dahil Rally Cloud eşitlemesini açmadığı sürece antrenörün cihazında kalır.</p>
+
+<h2>Değişiklikler</h2>
+<p>Bu politika değişirse güncellenmiş sürüm, yeni bir yürürlük tarihiyle bu adreste yayımlanır.</p>
+
+<h2 id="delete-tr">Verilerinizi silme</h2>
+<p>Hesaplar yalnızca Rally Cloud'a giriş yaparsanız oluşur. Bir hesabı silmek için <a href="delete-account.html#tr">RallyBoard hesabınızı silin</a> sayfasına bakın. Diğer verileri silmek için:</p>
+<ol>
+  <li><strong>Cihazınızdaki veriler</strong> (tahtalar, kadrolar, dizilişler, animasyonlar, ayarlar): uygulamayı kaldırın veya öğeleri uygulama içinde silin. Bu, verileri hemen kaldırır.</li>
+  <li><strong>Anonim kullanım istatistikleri ve satın alma kayıtları</strong> (rastgele kurulum tanımlayıcısı, kullanım olayları, satın alma durumu): "RallyBoard data deletion" konulu bir e-postayı <strong>syninasoft@gmail.com</strong> adresine gönderin. Cihaz türünüzü ve mümkünse uygulamayı yaklaşık hangi tarihte yüklediğinizi yazın. Eşleşen analiz verilerini 30 gün içinde sileriz.</li>
+  <li><strong>Anonim galeri hesabı</strong> (beğeniler, içe aktarmalar, gönderimler): uygulamada gösterilen gönderim numarasıyla <strong>syninasoft@gmail.com</strong> adresine e-posta gönderin veya bekleyin: 90 gün etkinlik olmazsa silinir.</li>
+</ol>
+<p>Apple veya Google'ın sakladığı satın alma işlem kayıtları onların kendi politikalarına tabidir. Uygulamayı kaldırmak, gelecekteki tüm veri toplamayı da durdurur.</p>
+
+<h2>İletişim</h2>
+<p>Sorularınız mı var? <strong>syninasoft@gmail.com</strong> adresinden bize ulaşın.</p>
+</div>
+
+<div class="lang-divider"></div>
+
+<div lang="ru">
+<h1 id="ru">Политика конфиденциальности RallyBoard</h1>
+<p class="muted">Дата вступления в силу: 2026-12-03 (предыдущая версия: 2026-11-05) · Разработчик: SynIna Soft</p>
+
+<h2>Коротко</h2>
+<p><strong>RallyBoard хранит ваши данные на вашем устройстве.</strong> Доски, расстановки, построения, анимации и составы игроков хранятся в локальной памяти телефона, и приложение полностью работает без интернета. Рекламы нет, отслеживания между приложениями нет. С устройства передаются только анонимная статистика использования (какие функции используются), проверка покупки, если вы покупаете Pro, проверка обновлений приложения и, только если вы ими пользуетесь, лайки и отправки в галерею, а также необязательные вход и синхронизация Rally Cloud. Всё это описано ниже.</p>
+
+<h2>Данные, которые хранятся на устройстве</h2>
+<p>Сохранённые доски, составы игроков (номера, имена и позиции, которые вы вводите), построения, анимации и настройки приложения сохраняются на вашем устройстве. Эти данные не покидают устройство, если вы сами явно ими не поделитесь, например экспортировав изображение доски или текст резервной копии и отправив его через выбранное вами приложение. Стандартная резервная копия устройства (например, резервная копия iCloud) может включать данные приложения на условиях Apple.</p>
+
+<h2>Данные, которые мы НЕ собираем</h2>
+<ul>
+  <li>Нет аккаунта и электронной почты, если вы сами не решите войти в Rally Cloud (см. ниже)</li>
+  <li>Нет отслеживания в других приложениях и на других сайтах, нет рекламных идентификаторов</li>
+  <li>Нет рекламы и рекламных идентификаторов</li>
+  <li>Нет доступа к местоположению (точному или приблизительному), контактам, камере и фото</li>
+  <li>Ваши доски и составы остаются на устройстве, если вы не включите синхронизацию Rally Cloud или не отправите тактику в галерею (см. ниже)</li>
+</ul>
+
+<h2>Анонимная статистика использования</h2>
+<p>Чтобы понимать, какие функции полезны, и решать, что улучшать в первую очередь, RallyBoard отправляет анонимные события использования в сервис аналитики PostHog (серверы в США). Событие представляет собой простой сигнал, например «открыт режим матча», «создан рисунок» или «воспроизведена анимация», вместе с версией приложения, языком приложения, региональной настройкой устройства (например, US), моделью устройства, версией ОС и случайно созданным идентификатором установки, который не связан с вами. Ваш IP-адрес не сохраняется, местоположение не собирается. Статистика использования хранится 1 год, затем удаляется. <strong>Мы никогда не отправляем имена игроков, составы, содержимое досок, счёт и всё, что вы вводите.</strong> Эти данные не используются для рекламы и не передаются третьим лицам, кроме PostHog, который обрабатывает их от нашего имени. См. <a href="https://posthog.com/privacy">политику конфиденциальности PostHog</a>.</p>
+
+<h2>Отправка тактики в галерею (по желанию)</h2>
+<p>Если вы нажмёте <strong>Отправить</strong> в галерее комбинаций, приложение отправит выбранную тактику (только позиции, перемещения и линии, <strong>без имён игроков</strong>) вместе с названием, навыком, уровнем, системой, необязательным описанием, введёнными вами именем и командой или школой, языком приложения, платформой устройства и версией приложения. Данные отправляются на наш сервер (Supabase), а если он недоступен, в Google Формы (Google LLC), и хранятся, чтобы мы могли их проверить. Если мы опубликуем тактику, она, её название и описание, а также введённые вами имя и команда (или «Анонимный тренер») станут видны всем в галерее. Пока вы ничего не отправите, ничего не передаётся. Чтобы отозвать отправку или опубликованную тактику, напишите на <strong>syninasoft@gmail.com</strong>.</p>
+
+<h2>Лайки, число импортов и общая галерея (по желанию)</h2>
+<p>Когда вы впервые ставите лайк тактике, импортируете тактику из галереи или отправляете тактику, приложение создаёт для вас анонимный аккаунт на нашем сервере. У него есть случайный ID, но нет имени, электронной почты и номера телефона. Мы используем его, чтобы считать каждый лайк и каждый импорт один раз от одного человека, показывать итоги всем и показывать вам статус проверки отправленных вами тактик. Другие пользователи видят итоги, но не видят, кто что лайкнул или импортировал.</p>
+<p>Вместе с этим ID хранятся: ID в галерее тех тактик, которые вы лайкнули или импортировали, время и отправленные вами тактики (те же поля, что описаны в разделе выше). Если вы никогда не ставите лайки, не импортируете и не отправляете, аккаунт не создаётся и ничего не передаётся.</p>
+<p>Анонимные аккаунты без активности в течение 90 дней удаляются вместе с их лайками и импортами. Отправки хранятся до проверки; опубликованные тактики остаются в галерее, пока вы не попросите их удалить. Удаление приложения не удаляет аккаунт на сервере, потому что без номера отправки мы не можем понять, кому он принадлежит. Чтобы удалить его, напишите на <strong>syninasoft@gmail.com</strong>, указав номер отправки из приложения, или дождитесь окончания 90 дней.</p>
+<p>Поставщик услуг: Supabase, Inc. (США). Данные хранятся в регионе Сеул, Южная Корея (Северо-Восточная Азия) и передаются по HTTPS.</p>
+
+<h2 id="cloud-ru">Rally Cloud (необязательные вход и синхронизация между устройствами)</h2>
+<p>Если вы войдёте через Apple или Google и оформите подписку на Rally Cloud, ваши сохранённые тактики (библиотека досок) и составы будут одинаковыми на 3 устройствах максимум. Устройства считаются отдельно для каждого приложения (устройства, зарегистрированные в RallyStat, не входят в 3 устройства RallyBoard). Текущий экран, записи матчей и настройки не загружаются и остаются отдельными на каждом устройстве.</p>
+<p>Что хранится при входе: случайный ID аккаунта, способ входа, ваша электронная почта (если вы выбрали функцию Apple «Скрыть e-mail», то адрес для пересылки), случайный ID устройства и название модели каждого зарегистрированного устройства, а также время последней синхронизации. Мы никогда не получаем ваш пароль.</p>
+<p>Что хранится при подписке и синхронизации: названия и содержимое ваших сохранённых тактик и составов (номер, имя, позиция, команда, а также цвет и форма отображения). Если вы включите «Загружать только номера, без имён», имена игроков не отправляются на наш сервер.</p>
+<p>RevenueCat проверяет вашу подписку по чеку магазина, используя ID вашего аккаунта как ID пользователя RevenueCat. Rally Cloud общий с нашим другим приложением RallyStat: войдите с тем же аккаунтом, и подписка, купленная в любом из приложений, работает в обоих. Синхронизированные данные каждого приложения хранятся отдельно.</p>
+<p>Где хранятся данные: наш сервер (Supabase, регион Сеул, Южная Корея), которым управляет Supabase, Inc. (США); данные передаются по HTTPS.</p>
+<p>Срок хранения: если два устройства одновременно изменили одну и ту же тактику или состав и одна версия была перезаписана, мы храним до 3 последних перезаписанных версий в течение 30 дней. Устройства, которые не подключались 60 дней, удаляются из списка ваших устройств; случайный ID устройства и название модели удаляются, когда вы удаляете аккаунт. Через 180 дней после окончания подписки содержимое загруженных тактик и составов (включая их названия) удаляется, и до удаления аккаунта хранится только запись о том, что и когда было удалено, со случайными ID и временем. Удаление аккаунта сразу удаляет аккаунт и все эти записи.</p>
+<p>Если вы никогда не входите, аккаунт не создаётся и ничего из этого раздела не передаётся. Чтобы удалить аккаунт, см. <a href="delete-account.html#ru">Удаление аккаунта RallyBoard</a>.</p>
+
+<h2>Покупки в приложении</h2>
+<p>Если вы покупаете RallyBoard Pro, оплату полностью обрабатывает Apple (App Store) или Google (Google Play), в зависимости от устройства. Для проверки и восстановления покупки приложение использует RevenueCat, сервис управления покупками. RevenueCat получает случайно созданный идентификатор и статус покупки, но никогда не получает ваше имя, электронную почту или данные досок. Если вы входите в Rally Cloud, в качестве этого идентификатора используется случайный ID вашего аккаунта, и также проверяется статус подписки Rally Cloud (см. раздел Rally Cloud выше). См. <a href="https://www.revenuecat.com/privacy">политику конфиденциальности RevenueCat</a>.</p>
+
+<h2>Поставщики услуг, международная передача и сроки хранения</h2>
+<p>Для работы и улучшения приложение отправляет перечисленные ниже данные этим сервисам. Данные время от времени передаются по зашифрованному соединению (HTTPS), пока вы пользуетесь приложением.</p>
+<ul>
+  <li><strong>PostHog Inc.</strong> (США). Статистика использования: случайный идентификатор установки, события использования экранов и функций, тип устройства, версии ОС и приложения, а также настройки языка и региона устройства (например, en, US). Хранится 1 год, затем удаляется.</li>
+  <li><strong>RevenueCat Inc.</strong> (США). Проверка и восстановление покупок: случайный идентификатор и статус покупки, включая статус подписки Rally Cloud. Хранится, пока вы не попросите удалить.</li>
+  <li><strong>Expo (650 Industries, Inc.)</strong> (США). Проверка обновлений приложения: случайный идентификатор для каждой установки (EAS client ID), версия приложения и платформа (iOS или Android).</li>
+  <li><strong>Google LLC</strong> (США). Приём отправок в галерею, когда наш сервер недоступен (Google Формы): только то, что вы отправляете, как описано выше. Хранится до проверки тактики; опубликованные тактики остаются в галерее, пока вы не попросите их удалить.</li>
+  <li><strong>Supabase, Inc.</strong> (США; данные хранятся в регионе Сеул, Южная Корея). Анонимный аккаунт галереи (лайки, импорты, отправки; удаляется после 90 дней без активности), а также аккаунты Rally Cloud и синхронизированные данные (сроки хранения описаны в разделе Rally Cloud).</li>
+  <li><strong>Apple (вход с Apple)</strong> и <strong>Google (вход через Google)</strong>. Только если вы входите в Rally Cloud: они подтверждают ваш вход и передают нам электронную почту аккаунта (или адрес для пересылки Apple).</li>
+</ul>
+<p>IP-адрес вашего устройства обрабатывается этими сервисами во время связи, но не хранится вместе со статистикой использования или отчётами о сбоях, и местоположение (точное или приблизительное) не собирается. Передача в США осуществляется на основе мер защиты, которые предоставляют эти поставщики (например, Стандартные договорные условия ЕС).</p>
+<p>Как отказаться: удаление приложения прекращает любую передачу данных. Чтобы удалить уже отправленные данные, напишите на <strong>syninasoft@gmail.com</strong>.</p>
+
+<h2>Конфиденциальность детей</h2>
+<p>RallyBoard является инструментом для тренеров и учителей физкультуры, и он сознательно не собирает личную информацию ни у кого, включая детей. Имена игроков, введённые тренером, остаются на устройстве тренера, если только тренер не включил синхронизацию Rally Cloud с именами игроков.</p>
+
+<h2>Изменения</h2>
+<p>Если эта политика изменится, обновлённая версия будет опубликована по этому адресу с новой датой вступления в силу.</p>
+
+<h2 id="delete-ru">Удаление ваших данных</h2>
+<p>Аккаунт есть, только если вы входите в Rally Cloud. Чтобы удалить его, см. <a href="delete-account.html#ru">Удаление аккаунта RallyBoard</a>. Чтобы удалить другие данные:</p>
+<ol>
+  <li><strong>Данные на устройстве</strong> (доски, составы, построения, анимации, настройки): удалите приложение или удалите элементы в самом приложении. Данные удаляются сразу.</li>
+  <li><strong>Анонимная статистика использования и записи о покупках</strong> (случайный идентификатор установки, события использования, статус покупки): напишите на <strong>syninasoft@gmail.com</strong> с темой «RallyBoard data deletion». Укажите тип устройства и, если можете, примерную дату установки приложения. Мы удалим соответствующие аналитические данные в течение 30 дней.</li>
+  <li><strong>Анонимный аккаунт галереи</strong> (лайки, импорты, отправки): напишите на <strong>syninasoft@gmail.com</strong>, указав номер отправки из приложения, или подождите: он удаляется после 90 дней без активности.</li>
+</ol>
+<p>Записи о покупках, которые хранят Apple или Google, регулируются их собственными политиками. Удаление приложения также прекращает весь дальнейший сбор данных.</p>
+
+<h2>Контакты</h2>
+<p>Есть вопросы? Напишите нам на <strong>syninasoft@gmail.com</strong>.</p>
+</div>
+
+<div class="lang-divider"></div>
+
+<div lang="pt">
+<h1 id="pt">Política de Privacidade do RallyBoard</h1>
+<p class="muted">Data de vigência: 2026-12-03 (versão anterior: 2026-11-05) · Desenvolvedor: SynIna Soft</p>
+
+<h2>Resumo</h2>
+<p><strong>O RallyBoard guarda o seu trabalho no seu dispositivo.</strong> Pranchetas, rodízios, formações, animações e elencos de jogadores ficam no armazenamento local do seu celular, e o app funciona totalmente offline. Não há anúncios nem rastreamento entre apps. O que sai do seu dispositivo são estatísticas de uso anônimas (quais recursos são usados), a validação da compra se você comprar o Pro, as verificações de atualização do app e, somente se você usar, as curtidas e os envios da galeria e o login e a sincronização opcionais do Rally Cloud. Tudo isso está descrito abaixo.</p>
+
+<h2>Dados armazenados no seu dispositivo</h2>
+<p>Pranchetas salvas, elencos de jogadores (números, nomes e posições que você digita), formações, animações e configurações do app são salvos localmente no seu dispositivo. Esses dados não saem do seu dispositivo, a menos que você mesmo os compartilhe de forma explícita, por exemplo exportando a imagem de uma prancheta ou um texto de backup e enviando por um app de sua escolha. O backup padrão do seu dispositivo (por exemplo, o backup do iCloud) pode incluir os dados do app, sob os termos da Apple.</p>
+
+<h2>Dados que NÃO coletamos</h2>
+<ul>
+  <li>Nenhuma conta ou e-mail, a menos que você escolha fazer login no Rally Cloud (veja abaixo)</li>
+  <li>Nenhum rastreamento em outros apps ou sites, nenhum identificador de publicidade</li>
+  <li>Nenhuma publicidade ou identificador de publicidade</li>
+  <li>Nenhum acesso à localização (precisa ou aproximada), aos contatos, à câmera ou às fotos</li>
+  <li>Suas pranchetas e elencos ficam no seu dispositivo, a menos que você ative a sincronização do Rally Cloud ou envie uma jogada para a galeria (veja abaixo)</li>
+</ul>
+
+<h2>Estatísticas de uso anônimas</h2>
+<p>Para entender quais recursos são úteis e definir as prioridades de melhoria, o RallyBoard envia eventos de uso anônimos para o PostHog, um serviço de análise (servidores nos Estados Unidos). Um evento é um sinal simples, como "modo partida aberto", "um desenho foi criado" ou "uma animação foi reproduzida", junto com a versão do app, o idioma do app, a configuração de região do dispositivo (por exemplo, BR), o modelo do dispositivo, a versão do sistema operacional e um identificador de instalação gerado aleatoriamente, que não está ligado a você. Seu endereço IP não é armazenado e nenhuma localização é coletada. As estatísticas de uso são mantidas por 1 ano e depois excluídas. <strong>Nunca enviamos nomes de jogadores, elencos, conteúdo das pranchetas, placares ou qualquer coisa que você digite.</strong> Esses dados não são usados para publicidade e não são compartilhados com terceiros além do PostHog, que os processa em nosso nome. Veja a <a href="https://posthog.com/privacy">política de privacidade do PostHog</a>.</p>
+
+<h2>Enviar uma jogada para a galeria (opcional)</h2>
+<p>Se você tocar em <strong>Enviar</strong> na galeria de jogadas, o app envia a jogada que você escolheu (somente posições, movimentos e linhas, <strong>sem os nomes dos jogadores</strong>), junto com o título, o fundamento, o nível, o sistema, a descrição opcional, o nome e a equipe ou escola que você digitar, o idioma do app, a plataforma do dispositivo e a versão do app. Isso é enviado ao nosso servidor (Supabase), ou ao Google Forms (Google LLC) se não for possível acessar nosso servidor, e armazenado para que possamos revisar. Se publicarmos, a jogada, o título e a descrição e o nome e a equipe que você informou (ou "Técnico anônimo") ficam visíveis para todos na galeria. Nada é enviado se você não enviar. Para retirar um envio ou uma jogada publicada, envie um e-mail para <strong>syninasoft@gmail.com</strong>.</p>
+
+<h2>Curtidas, contagem de importações e a galeria compartilhada (opcional)</h2>
+<p>Quando você curte uma jogada pela primeira vez, importa uma jogada da galeria ou envia uma jogada, o app cria uma conta anônima para você no nosso servidor. Ela tem um ID aleatório e nenhum nome, e-mail ou número de telefone. Usamos essa conta para contar cada curtida e cada importação uma vez por pessoa, para mostrar os totais a todos e para mostrar a você o status da revisão das jogadas que você enviou. Os outros usuários podem ver os totais, mas não quem curtiu ou importou o quê.</p>
+<p>Armazenado com esse ID: os IDs na galeria das jogadas que você curtiu ou importou, o horário e as jogadas que você enviou (os mesmos campos descritos na seção acima). Se você nunca curtir, importar ou enviar, nenhuma conta é criada e nada é enviado.</p>
+<p>Contas anônimas sem nenhuma atividade por 90 dias são excluídas, junto com suas curtidas e importações. Os envios são mantidos até serem revisados; as jogadas publicadas ficam na galeria até você nos pedir para removê-las. Desinstalar o app não exclui a conta no servidor, porque não conseguimos saber a quem ela pertence sem o seu número de envio. Para excluí-la, envie um e-mail para <strong>syninasoft@gmail.com</strong> com o número de envio mostrado no app, ou aguarde os 90 dias.</p>
+<p>Prestador de serviço: Supabase, Inc. (Estados Unidos). Os dados são armazenados na região de Seul, Coreia do Sul (Nordeste Asiático) e são enviados por HTTPS.</p>
+
+<h2 id="cloud-pt">Rally Cloud (login opcional e sincronização entre dispositivos)</h2>
+<p>Se você fizer login com a Apple ou o Google e assinar o Rally Cloud, suas jogadas salvas (a biblioteca de pranchetas) e seus elencos são mantidos iguais em até 3 dispositivos. Os dispositivos são contados separadamente para cada app (dispositivos registrados no RallyStat não contam para os 3 do RallyBoard). A tela atual, os registros de partidas e as configurações não são enviados e ficam separados em cada dispositivo.</p>
+<p>Armazenado quando você faz login: um ID de conta aleatório, seu método de login, seu e-mail (se você escolher Ocultar Meu E-mail da Apple, o endereço de retransmissão), um ID de dispositivo aleatório e o nome do modelo de cada dispositivo registrado e o horário da última sincronização. Nunca recebemos a sua senha.</p>
+<p>Armazenado quando você assina e sincroniza: os nomes e o conteúdo das suas jogadas salvas e os seus elencos (número, nome, posição, equipe e cor e forma de exibição). Se você ativar "Enviar só os números, sem nomes", os nomes dos jogadores não são enviados ao nosso servidor.</p>
+<p>O RevenueCat verifica sua assinatura usando o recibo da loja, com o seu ID de conta como ID de usuário do RevenueCat. O Rally Cloud é compartilhado com o nosso outro app, o RallyStat: faça login com a mesma conta e uma assinatura comprada em qualquer um dos dois apps vale nos dois. Os dados sincronizados de cada app são armazenados separadamente.</p>
+<p>Onde é armazenado: nosso servidor (Supabase, região de Seul, Coreia do Sul), operado pela Supabase, Inc. (Estados Unidos), com envio por HTTPS.</p>
+<p>Retenção: se dois dispositivos alterarem a mesma jogada ou o mesmo elenco ao mesmo tempo e uma versão for sobrescrita, mantemos até as 3 versões sobrescritas mais recentes por 30 dias. Dispositivos que não se conectam há 60 dias são removidos da sua lista de dispositivos; o ID de dispositivo aleatório e o nome do modelo são excluídos quando você exclui a sua conta. 180 dias após o fim da assinatura, o conteúdo das jogadas e dos elencos que você enviou (incluindo os nomes) é excluído, e apenas um registro do que foi excluído e quando, usando IDs e horários aleatórios, é mantido até você excluir a sua conta. Excluir a sua conta remove a conta e todos esses registros imediatamente.</p>
+<p>Se você nunca fizer login, nenhuma conta é criada e nada desta seção é enviado. Para excluir a sua conta, veja <a href="delete-account.html#pt">Excluir sua conta do RallyBoard</a>.</p>
+
+<h2>Compras no app</h2>
+<p>Se você comprar o RallyBoard Pro, o pagamento é processado inteiramente pela Apple (App Store) ou pelo Google (Google Play), dependendo do seu dispositivo. Para validar e restaurar a sua compra, o app usa o RevenueCat, um serviço de gerenciamento de compras. O RevenueCat recebe um identificador gerado aleatoriamente e o status da sua compra, nunca o seu nome, e-mail ou dados das pranchetas. Se você fizer login no Rally Cloud, o seu ID de conta aleatório é usado como esse identificador e o status da sua assinatura do Rally Cloud também é verificado (veja Rally Cloud acima). Veja a <a href="https://www.revenuecat.com/privacy">política de privacidade do RevenueCat</a>.</p>
+
+<h2>Prestadores de serviço, transferência internacional e retenção</h2>
+<p>Para funcionar e melhorar, o app envia os dados abaixo para estes serviços. Eles são enviados por uma conexão criptografada (HTTPS) de tempos em tempos enquanto você usa o app.</p>
+<ul>
+  <li><strong>PostHog Inc.</strong> (Estados Unidos). Estatísticas de uso: um identificador de instalação aleatório, eventos de uso de telas e recursos, tipo de dispositivo, sistema operacional e versão do app e as configurações de idioma e região do dispositivo (por exemplo, pt, BR). Mantidos por 1 ano e depois excluídos.</li>
+  <li><strong>RevenueCat Inc.</strong> (Estados Unidos). Validação e restauração de compras: um identificador aleatório e o status da sua compra, incluindo o status da assinatura do Rally Cloud. Mantidos até você nos pedir para excluí-los.</li>
+  <li><strong>Expo (650 Industries, Inc.)</strong> (Estados Unidos). Verificação de atualizações do app: um identificador aleatório por instalação (ID de cliente EAS), a versão do app e a plataforma (iOS ou Android).</li>
+  <li><strong>Google LLC</strong> (Estados Unidos). Recebimento de envios para a galeria quando não é possível acessar nosso servidor (Google Forms): somente o que você envia, descrito acima. Mantidos até a jogada ser revisada; as jogadas publicadas ficam na galeria até você nos pedir para removê-las.</li>
+  <li><strong>Supabase, Inc.</strong> (Estados Unidos; dados armazenados na região de Seul, Coreia do Sul). A conta anônima da galeria (curtidas, importações, envios; excluída após 90 dias sem atividade) e as contas do Rally Cloud e os dados sincronizados (retenção descrita na seção Rally Cloud).</li>
+  <li><strong>Apple (Iniciar sessão com a Apple)</strong> e <strong>Google (Fazer login com o Google)</strong>. Somente se você fizer login no Rally Cloud: eles confirmam o seu login e nos informam o e-mail da sua conta (ou o endereço de retransmissão da Apple).</li>
+</ul>
+<p>O endereço IP do seu dispositivo é processado por esses serviços durante a comunicação, mas não é armazenado com as estatísticas de uso ou os relatórios de falhas, e nenhuma localização (precisa ou aproximada) é coletada. As transferências para os Estados Unidos se baseiam nas salvaguardas oferecidas por esses prestadores (por exemplo, as Cláusulas Contratuais Padrão da UE).</p>
+<p>Como recusar: desinstalar o app interrompe todo o envio. Para pedir a exclusão de dados que já foram enviados, envie um e-mail para <strong>syninasoft@gmail.com</strong>.</p>
+
+<h2>Privacidade de crianças</h2>
+<p>O RallyBoard é uma ferramenta para técnicos e professores de educação física e não coleta intencionalmente nenhuma informação pessoal de ninguém, incluindo crianças. Os nomes de jogadores digitados por um técnico ficam no dispositivo do técnico, a menos que o técnico ative a sincronização do Rally Cloud com os nomes dos jogadores incluídos.</p>
+
+<h2>Alterações</h2>
+<p>Se esta política mudar, a versão atualizada será publicada neste endereço com uma nova data de vigência.</p>
+
+<h2 id="delete-pt">Excluir seus dados</h2>
+<p>Só existem contas se você fizer login no Rally Cloud. Para excluir uma conta, veja <a href="delete-account.html#pt">Excluir sua conta do RallyBoard</a>. Para excluir outros dados:</p>
+<ol>
+  <li><strong>Dados no seu dispositivo</strong> (pranchetas, elencos, formações, animações, configurações): desinstale o app ou exclua os itens dentro do app. Isso os remove imediatamente.</li>
+  <li><strong>Estatísticas de uso anônimas e registros de compra</strong> (o identificador de instalação aleatório, os eventos de uso, o status da compra): envie um e-mail para <strong>syninasoft@gmail.com</strong> com o assunto "RallyBoard data deletion". Informe o tipo do seu dispositivo e, se possível, a data aproximada em que você instalou o app. Excluímos os dados de análise correspondentes em até 30 dias.</li>
+  <li><strong>Conta anônima da galeria</strong> (curtidas, importações, envios): envie um e-mail para <strong>syninasoft@gmail.com</strong> com o número de envio mostrado no app, ou aguarde: ela é excluída após 90 dias sem atividade.</li>
+</ol>
+<p>Os registros de transações de compra mantidos pela Apple ou pelo Google seguem as políticas próprias dessas empresas. Desinstalar o app também interrompe toda coleta de dados futura.</p>
+
+<h2>Contato</h2>
+<p>Dúvidas? Fale conosco em <strong>syninasoft@gmail.com</strong>.</p>
+</div>
+
+<div class="lang-divider"></div>
+
+<div lang="es">
+<h1 id="es">Política de privacidad de RallyBoard</h1>
+<p class="muted">Fecha de entrada en vigor: 2026-12-03 (versión anterior: 2026-11-05) · Desarrollador: SynIna Soft</p>
+
+<h2>En resumen</h2>
+<p><strong>RallyBoard guarda tu trabajo en tu dispositivo.</strong> Las pizarras, rotaciones, formaciones, animaciones y plantillas de jugadores se quedan en el almacenamiento local de tu teléfono, y la app funciona por completo sin conexión. No hay anuncios ni seguimiento entre apps. Lo que sale de tu dispositivo son estadísticas de uso anónimas (qué funciones se usan), la validación de la compra si compras Pro, la comprobación de actualizaciones de la app y, solo si los usas, los «Me gusta» y envíos a la galería y el inicio de sesión y la sincronización opcionales de Rally Cloud. Todo esto se describe a continuación.</p>
+
+<h2>Datos guardados en tu dispositivo</h2>
+<p>Las pizarras guardadas, las plantillas de jugadores (números, nombres y posiciones que introduces), las formaciones, las animaciones y los ajustes de la app se guardan localmente en tu dispositivo. Estos datos no salen de tu dispositivo a menos que tú mismo los compartas de forma explícita, por ejemplo exportando una imagen de la pizarra o un texto de copia de seguridad y enviándolo con la app que elijas. La copia de seguridad estándar de tu dispositivo (por ejemplo, la copia de iCloud) puede incluir los datos de la app, según las condiciones de Apple.</p>
+
+<h2>Datos que NO recopilamos</h2>
+<ul>
+  <li>Ninguna cuenta ni correo electrónico, salvo que elijas iniciar sesión en Rally Cloud (ver más abajo)</li>
+  <li>Ningún seguimiento en otras apps o sitios web, ningún identificador publicitario</li>
+  <li>Ningún anuncio ni identificador publicitario</li>
+  <li>Ningún acceso a la ubicación (precisa o aproximada), los contactos, la cámara o las fotos</li>
+  <li>Tus pizarras y plantillas se quedan en tu dispositivo, salvo que actives la sincronización de Rally Cloud o envíes una jugada a la galería (ver más abajo)</li>
+</ul>
+
+<h2>Estadísticas de uso anónimas</h2>
+<p>Para entender qué funciones son útiles y decidir qué mejoras hacer primero, RallyBoard envía eventos de uso anónimos a PostHog, un servicio de análisis (servidores en Estados Unidos). Un evento es una señal sencilla como «modo partido abierto», «dibujo creado» o «animación reproducida», junto con la versión de la app, el idioma de la app, el ajuste de región del dispositivo (por ejemplo, US), el modelo del dispositivo, la versión del sistema operativo y un identificador de instalación generado al azar que no está vinculado a ti. Tu dirección IP no se guarda y no se recopila la ubicación. Las estadísticas de uso se conservan 1 año y después se borran. <strong>Nunca enviamos nombres de jugadores, plantillas, contenido de las pizarras, marcadores ni nada de lo que escribas.</strong> Estos datos no se usan para publicidad y no se comparten con terceros distintos de PostHog, que los trata en nuestro nombre. Consulta la <a href="https://posthog.com/privacy">política de privacidad de PostHog</a>.</p>
+
+<h2>Enviar una jugada a la galería (opcional)</h2>
+<p>Si tocas <strong>Enviar</strong> en la galería de jugadas, la app envía la jugada que elegiste (solo posiciones, movimientos y líneas, con los <strong>nombres de los jugadores eliminados</strong>), junto con el título, la técnica, el nivel, el sistema, la descripción opcional, el nombre y el equipo o colegio que escribas, el idioma de la app, la plataforma del dispositivo y la versión de la app. Se envía a nuestro servidor (Supabase), o a Google Forms (Google LLC) si no se puede conectar con nuestro servidor, y se guarda para que podamos revisarla. Si la publicamos, la jugada, su título y descripción y el nombre y el equipo que introdujiste (o «Entrenador anónimo») pasan a ser visibles para todos en la galería. No se envía nada si no envías. Para retirar un envío o una jugada publicada, escribe a <strong>syninasoft@gmail.com</strong>.</p>
+
+<h2>«Me gusta», importaciones y galería compartida (opcional)</h2>
+<p>La primera vez que das «Me gusta» a una jugada, importas una jugada de la galería o envías una jugada, la app te crea una cuenta anónima en nuestro servidor. Tiene un ID aleatorio y ningún nombre, correo electrónico ni número de teléfono. La usamos para contar cada «Me gusta» y cada importación una sola vez por persona, para mostrar los totales a todos y para mostrarte el estado de revisión de las jugadas que enviaste. Los demás usuarios ven los totales, pero no quién dio «Me gusta» o importó qué.</p>
+<p>Se guarda con ese ID: los ID de galería de las jugadas a las que diste «Me gusta» o que importaste, la hora, y las jugadas que enviaste (los mismos campos descritos en la sección anterior). Si nunca das «Me gusta», importas ni envías nada, no se crea ninguna cuenta y no se envía nada.</p>
+<p>Las cuentas anónimas sin actividad durante 90 días se borran, junto con sus «Me gusta» e importaciones. Los envíos se conservan hasta que se revisan; las jugadas publicadas se quedan en la galería hasta que nos pidas retirarlas. Desinstalar la app no borra la cuenta del servidor, porque sin tu número de envío no podemos saber a quién pertenece. Para borrarla, escribe a <strong>syninasoft@gmail.com</strong> con el número de envío que aparece en la app, o espera los 90 días.</p>
+<p>Proveedor del servicio: Supabase, Inc. (Estados Unidos). Los datos se almacenan en la región de Seúl, Corea del Sur (noreste de Asia) y se envían mediante HTTPS.</p>
+
+<h2 id="cloud-es">Rally Cloud (inicio de sesión opcional y sincronización entre dispositivos)</h2>
+<p>Si inicias sesión con Apple o Google y te suscribes a Rally Cloud, tus jugadas guardadas (la biblioteca de pizarras) y tus plantillas se mantienen iguales en hasta 3 dispositivos. Los dispositivos se cuentan por separado para cada app (los dispositivos registrados en RallyStat no cuentan para los 3 de RallyBoard). La pantalla actual, los registros de partidos y los ajustes no se suben y se quedan separados en cada dispositivo.</p>
+<p>Se guarda al iniciar sesión: un ID de cuenta aleatorio, tu método de inicio de sesión, tu correo electrónico (si eliges Ocultar mi correo electrónico de Apple, la dirección de reenvío), un ID de dispositivo aleatorio y el nombre del modelo de cada dispositivo registrado, y la hora de la última sincronización. Nunca recibimos tu contraseña.</p>
+<p>Se guarda al suscribirte y sincronizar: los nombres y el contenido de tus jugadas guardadas y tus plantillas (número, nombre, posición, equipo, y color y forma de visualización). Si activas «Subir solo dorsales, sin nombres», los nombres de los jugadores no se envían a nuestro servidor.</p>
+<p>RevenueCat comprueba tu suscripción con el recibo de la tienda, usando tu ID de cuenta como ID de usuario de RevenueCat. Rally Cloud se comparte con nuestra otra app, RallyStat: inicia sesión con la misma cuenta y una suscripción comprada en cualquiera de las dos apps funciona en ambas. Los datos sincronizados de cada app se almacenan por separado.</p>
+<p>Dónde se almacenan: en nuestro servidor (Supabase, región de Seúl, Corea del Sur), gestionado por Supabase, Inc. (Estados Unidos), y se envían mediante HTTPS.</p>
+<p>Conservación: si dos dispositivos cambian la misma jugada o plantilla al mismo tiempo y una versión se sobrescribe, conservamos hasta las 3 versiones sobrescritas más recientes durante 30 días. Los dispositivos que no se conectan durante 60 días se quitan de tu lista de dispositivos; el ID de dispositivo aleatorio y el nombre del modelo se borran cuando eliminas tu cuenta. 180 días después de que termine la suscripción, se borra el contenido de las jugadas y plantillas que subiste (incluidos sus nombres), y solo se conserva un registro de qué se borró y cuándo, con ID aleatorios y horas, hasta que elimines tu cuenta. Al eliminar tu cuenta se borran de inmediato la cuenta y todos estos registros.</p>
+<p>Si nunca inicias sesión, no se crea ninguna cuenta y no se envía nada de lo descrito en esta sección. Para eliminar tu cuenta, consulta <a href="delete-account.html#es">Eliminar tu cuenta de RallyBoard</a>.</p>
+
+<h2>Compras dentro de la app</h2>
+<p>Si compras RallyBoard Pro, el pago lo procesa por completo Apple (App Store) o Google (Google Play), según tu dispositivo. Para validar y restaurar tu compra, la app usa RevenueCat, un servicio de gestión de compras. RevenueCat recibe un identificador generado al azar y el estado de tu compra, nunca tu nombre, tu correo electrónico ni los datos de tus pizarras. Si inicias sesión en Rally Cloud, se usa tu ID de cuenta aleatorio como ese identificador y también se comprueba el estado de tu suscripción a Rally Cloud (ver Rally Cloud más arriba). Consulta la <a href="https://www.revenuecat.com/privacy">política de privacidad de RevenueCat</a>.</p>
+
+<h2>Proveedores de servicios, transferencia internacional y conservación</h2>
+<p>Para funcionar y mejorar, la app envía los datos siguientes a estos servicios. Se envían mediante una conexión cifrada (HTTPS) de vez en cuando mientras usas la app.</p>
+<ul>
+  <li><strong>PostHog Inc.</strong> (Estados Unidos). Estadísticas de uso: un identificador de instalación aleatorio, eventos de uso de pantallas y funciones, tipo de dispositivo, sistema operativo y versión de la app, y los ajustes de idioma y región del dispositivo (por ejemplo, en, US). Se conservan 1 año y después se borran.</li>
+  <li><strong>RevenueCat Inc.</strong> (Estados Unidos). Validación y restauración de compras: un identificador aleatorio y el estado de tu compra, incluido el estado de la suscripción a Rally Cloud. Se conservan hasta que nos pidas borrarlos.</li>
+  <li><strong>Expo (650 Industries, Inc.)</strong> (Estados Unidos). Comprobación de actualizaciones de la app: un identificador aleatorio por instalación (EAS client ID), la versión de la app y la plataforma (iOS o Android).</li>
+  <li><strong>Google LLC</strong> (Estados Unidos). Recepción de envíos a la galería cuando no se puede conectar con nuestro servidor (Google Forms): solo lo que envías, descrito más arriba. Se conserva hasta que se revisa la jugada; las jugadas publicadas se quedan en la galería hasta que nos pidas retirarlas.</li>
+  <li><strong>Supabase, Inc.</strong> (Estados Unidos; datos almacenados en la región de Seúl, Corea del Sur). La cuenta anónima de la galería («Me gusta», importaciones, envíos; se borra tras 90 días sin actividad) y las cuentas de Rally Cloud con sus datos sincronizados (conservación descrita en la sección Rally Cloud).</li>
+  <li><strong>Apple (Iniciar sesión con Apple)</strong> y <strong>Google (Google Sign-In)</strong>. Solo si inicias sesión en Rally Cloud: confirman tu inicio de sesión y nos dan el correo electrónico de tu cuenta (o la dirección de reenvío de Apple).</li>
+</ul>
+<p>Estos servicios tratan la dirección IP de tu dispositivo durante la comunicación, pero no se guarda con las estadísticas de uso ni con los informes de errores, y no se recopila la ubicación (precisa o aproximada). Las transferencias a Estados Unidos se basan en las garantías que ofrecen esos proveedores (por ejemplo, las cláusulas contractuales tipo de la UE).</p>
+<p>Cómo oponerte: desinstalar la app detiene todos los envíos. Para que borremos los datos ya enviados, escribe a <strong>syninasoft@gmail.com</strong>.</p>
+
+<h2>Privacidad de los menores</h2>
+<p>RallyBoard es una herramienta para entrenadores y profesores de educación física y no recopila a sabiendas información personal de nadie, incluidos los menores. Los nombres de jugadores que introduce un entrenador se quedan en el dispositivo del entrenador, salvo que el entrenador active la sincronización de Rally Cloud con los nombres de los jugadores incluidos.</p>
+
+<h2>Cambios</h2>
+<p>Si esta política cambia, la versión actualizada se publicará en esta dirección con una nueva fecha de entrada en vigor.</p>
+
+<h2 id="delete-es">Borrar tus datos</h2>
+<p>Solo existen cuentas si inicias sesión en Rally Cloud. Para eliminar una, consulta <a href="delete-account.html#es">Eliminar tu cuenta de RallyBoard</a>. Para borrar otros datos:</p>
+<ol>
+  <li><strong>Datos en tu dispositivo</strong> (pizarras, plantillas, formaciones, animaciones, ajustes): desinstala la app o elimina los elementos dentro de la app. Se borran de inmediato.</li>
+  <li><strong>Estadísticas de uso anónimas y registros de compra</strong> (el identificador de instalación aleatorio, los eventos de uso, el estado de las compras): escribe a <strong>syninasoft@gmail.com</strong> con el asunto "RallyBoard data deletion". Indica tu tipo de dispositivo y, si es posible, la fecha aproximada en que instalaste la app. Borramos los datos de análisis correspondientes en un plazo de 30 días.</li>
+  <li><strong>Cuenta anónima de la galería</strong> («Me gusta», importaciones, envíos): escribe a <strong>syninasoft@gmail.com</strong> con el número de envío que aparece en la app, o espera: se borra tras 90 días sin actividad.</li>
+</ol>
+<p>Los registros de transacciones de compra que guardan Apple o Google se rigen por sus propias políticas. Desinstalar la app también detiene cualquier recopilación de datos en el futuro.</p>
+
+<h2>Contacto</h2>
+<p>¿Tienes preguntas? Escríbenos a <strong>syninasoft@gmail.com</strong>.</p>
+</div>
+<!-- i18n:end -->
 
 </body>
 </html>
