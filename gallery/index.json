@@ -59,6 +59,51 @@
    "imports": 2
   },
   {
+   "id": "c-Smx673tus6c",
+   "subId": "Smx673tus6c",
+   "src": "coach",
+   "title": {
+    "ko": "Ejercicio 2/12",
+    "en": "Ejercicio 2/12",
+    "ja": "Ejercicio 2/12",
+    "pt": "Ejercicio 2/12",
+    "es": "Ejercicio 2/12",
+    "zh": "Ejercicio 2/12",
+    "it": "Ejercicio 2/12",
+    "pl": "Ejercicio 2/12",
+    "fr": "Ejercicio 2/12",
+    "de": "Ejercicio 2/12",
+    "sr": "Ejercicio 2/12",
+    "tr": "Ejercicio 2/12",
+    "ru": "Ejercicio 2/12"
+   },
+   "desc": {
+    "ko": "양 팀 6명씩 마주 보고, 세로 선 4개로 코트를 구역으로 나눈 연습 대형(장면 없음)",
+    "en": "Drill setup: two teams of six face each other, the court split into lanes by four vertical lines (single board, no steps)",
+    "ja": "練習の配置:両チーム6人ずつ向かい合い、縦線4本でコートを区切る(場面なし)",
+    "pt": "Montagem de treino: duas equipes de seis frente a frente, quadra dividida em faixas por quatro linhas verticais (quadro único, sem passos)",
+    "es": "Montaje de ejercicio: dos equipos de seis frente a frente, la cancha dividida en carriles por cuatro líneas verticales (pizarra única, sin pasos)",
+    "zh": "练习站位:两队各6人相对,用4条竖线把场地分成几个区域(无步骤)",
+    "it": "Schema d'esercizio: due squadre da sei una di fronte all'altra, campo diviso in corsie da quattro linee verticali (lavagna singola, senza passi)",
+    "pl": "Ustawienie ćwiczenia: dwie szóstki naprzeciw siebie, boisko podzielone na pasy czterema pionowymi liniami (jedna plansza, bez kroków)",
+    "fr": "Mise en place d'exercice : deux équipes de six face à face, terrain découpé en couloirs par quatre lignes verticales (tableau unique, sans étapes)",
+    "de": "Übungsaufbau: zwei Sechser-Teams gegenüber, das Feld durch vier senkrechte Linien in Bahnen geteilt (ein Bild, ohne Schritte)",
+    "sr": "Postavka vežbe: dve ekipe po šest jedna naspram druge, teren podeljen na trake sa četiri uspravne linije (jedna tabla, bez koraka)",
+    "tr": "Alıştırma dizilişi: altışar kişilik iki takım karşı karşıya, saha dört dikey çizgiyle şeritlere bölünmüş (tek tahta, adım yok)",
+    "ru": "Расстановка упражнения: две шестёрки друг напротив друга, площадка разделена четырьмя вертикальными линиями на полосы (одна схема, без шагов)"
+   },
+   "tags": {
+    "skill": "drill",
+    "level": "-",
+    "system": "-"
+   },
+   "author": "",
+   "team": "",
+   "addedAt": "2026-12-02",
+   "frames": 0,
+   "code": "RB1.eNqlllFv2jAQx7_K5L0izz7HPpu3rlufJq1SH6dpMmCK10BQSEtpxXffJfGSaJum0Lyg82HLP-7-fx-v7InN5YxVbM4-_wzlMi5j8Q4-SGAztmDzV_YUw_Gu8lWgHevHPKf8Oo_7fVix-drnh0CHi4ewO7D5t1cWKcseMv1j-2yMx7XPEOnEQ9zVX-xzfwolravgt7S-ojD3i5BTbCgui7y-5o7Cw8bv63gZyyUlZ2xZ5EVJifcS1Y35WG-JL6GBf6ZP4bjAGTuxeSYdd9l51sGYDgZAj4PBHua_LJ9MZvDqDxZAx5VtWMAgRxywYMfinBnHYkey_LMuaKkWDYqWmsMQxXYoKoNxKGoKigLLtW5YlJVcqAGL61ukRupF9yxfb28v75JEyXUqDUjuoMfRosPRMBJH6kn6Bau4dUm_RDMojpY9jZEjaWRP8-UNrTKklbZVQAqCgZs09Na2aiSNnWInZRSH1k5aEIwZwKgexoxtVDZROBZ4MrfVXA5lk3U0Y9s0yVDSCK6gNRRm3A671D_ARolxMGISC5JiXCqL4JkdsPTvL-psHAtM0y8YKgckbwsy1vk7TTNf1jOKolXpj3F3P5xY2Mp68biyBuuHuTo1Fx79U33doSp9vN_QlKzKR5p4-yLuqvZ8_eOBhk97HUDGZWPeOq_6J0YLLk2N0ZHDzZW6rkV7jKtqQz0kMH_YdHO1ryC2Ml8cw30r80vgAICjauGUSSp5bkkxwSnkAG-Fa1W_OIlCobsQTknDZXITYHr2mjyVEVMDCfqtbK0NFi_25OSldVOaC5fcBVz9Rvs7fxEbbV6XfhuSFP0ubq_p71RaVqEkK8jz-RclCK7v"
+  },
+  {
    "id": "c-Smx3non9kax",
    "subId": "Smx3non9kax",
    "src": "coach",
