@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-02",
+ "updatedAt": "2026-12-03",
  "community": {
   "enabled": false,
   "counts": false,
@@ -13,6 +13,51 @@
   "Smx73inhxe8"
  ],
  "items": [
+  {
+   "id": "c-Smx828njowh",
+   "subId": "Smx828njowh",
+   "src": "coach",
+   "title": {
+    "ko": "Formação 5-1",
+    "en": "Formação 5-1",
+    "ja": "Formação 5-1",
+    "pt": "Formação 5-1",
+    "es": "Formação 5-1",
+    "zh": "Formação 5-1",
+    "it": "Formação 5-1",
+    "pl": "Formação 5-1",
+    "fr": "Formação 5-1",
+    "de": "Formação 5-1",
+    "sr": "Formação 5-1",
+    "tr": "Formação 5-1",
+    "ru": "Formação 5-1"
+   },
+   "desc": {
+    "ko": "5-1 서브 리시브: 한 팀 7명(리베로 포함)이 역할 배지로 8장면 동안 리시브 자리를 옮김",
+    "en": "5-1 serve receive: one team of seven (libero included), shown by role badges, moving through receive spots over 8 steps",
+    "ja": "5-1のサーブレシーブ:リベロを含む1チーム7人が役割バッジで8場面にわたってレシーブ位置を移動",
+    "pt": "Recepção 5-1: uma equipe de sete (com líbero), com crachás de função, mudando de posição de recepção em 8 passos",
+    "es": "Recepción 5-1: un equipo de siete (con líbero), con insignias de rol, cambiando de posición de recepción en 8 pasos",
+    "zh": "5-1接发球:一队7人(含自由人)以角色标记显示,在8个步骤中变换接发球站位",
+    "it": "Ricezione 5-1: una squadra di sette (libero compreso), con badge di ruolo, che cambia posizione di ricezione in 8 passi",
+    "pl": "Przyjęcie 5-1: jedna drużyna siedmiu (z libero), z plakietkami ról, zmienia pozycje przyjęcia w 8 krokach",
+    "fr": "Réception 5-1 : une équipe de sept (libéro compris), avec badges de poste, qui change de position de réception en 8 étapes",
+    "de": "5-1-Annahme: ein Team aus sieben (mit Libero), mit Rollen-Abzeichen, wechselt in 8 Schritten die Annahmepositionen",
+    "sr": "Prijem 5-1: jedna ekipa od sedam (sa liberom), sa oznakama uloga, menja pozicije prijema kroz 8 koraka",
+    "tr": "5-1 servis karşılama: liberosu dahil yedi kişilik bir takım, rol rozetleriyle, 8 adımda karşılama yerlerini değiştiriyor",
+    "ru": "Приём 5-1: одна команда из семи (с либеро), с метками амплуа, меняет позиции приёма за 8 шагов"
+   },
+   "tags": {
+    "skill": "receive",
+    "level": "-",
+    "system": "5-1"
+   },
+   "author": "Vitor",
+   "team": "",
+   "addedAt": "2026-12-04",
+   "frames": 8,
+   "code": "RB1.eNrtl8tu2kAUhl-lmm7paO4XduSCumjVSFlWVeUEE1wMRoYQUpSn6aIP0hfrGXtsTMxYoKKsuhub48k_3_nPmZMtWqM-7aEV6qNhls-iP7___MreyQ8U9dAd6m_ROomfblfRKoaISZSOL7LVKpvBr-M0WSziEeqPo3QZwxbZNJ4vUf_rFiXwFk0V_z7b6PGGLnMjGHwxTebuh0UaPcc5PK_iaAbPA1im0V2cwhqWeZa6v_XlI6yXk2jhHu6T_B7e9tB9lmY5vHhPh3ogrlxI8jMujrBBfS4MlqyHnlFfKIqZeunVYkQtRjHzFmIoIZjrQoziBFPdECNrMYzpk8Xc3HSqUVd8ODAtNQwT7dFwLGRDjdqp0Ser-XzRKeZKCaUHr8S45HDu0Rismmh0LYbak01z26nl0tBret3yjMDaa2EayyYY0wBDT9XyqVPLUA3ptX6lhTGFFfVa7L4Wu_Ov4G-RJAYKhPSOYViwl2_QEqLclTisRnn0lMwf_NM4j2Zxs_g1cXof-MJIZR27RbZMVknmOsS21Rvg1eHybRVuGXmgtlpVVUW2fN9yfBl5wJQtO1Y6W5ZpmaWMPJDQViqryNe0X3bJ17SEuR6NWdFJj4EJZ6DMH0diwoIwrcZKlIGCYxlmaW0FSMCOUpwDpVRY-0RKg1mYJHeG8IEcExMmCYZgPuPuI75HkhUkdf6YWGqPJKlBY5lEYRU2PEiSMYaV9eeGfIZRao2p8ltSTOwZUDIp6j2ZwTzsSkpAm5dJJeYszJIyrP2emrrqabA0xcEmcrR-NlocyVJCORpvNsgTDbsSzl26UkC-KQ-idJVjfOVIV27nYAmJtKqO1DrIEmQKXleZEUGUXFrsXQmJEmaPZKF2Ej3JjTJHk4SiLpOoFamOfYikIdh6PpxjGzYlB2GK7yLP0ip53VyAj1YdpoR-tdvTdLVKWVsDIoneQ1momNzZ-Q-p-XEoXceQu7Ll9j_KAmWx92Q2nz5wxY-vb39uBTcvNWGUtupWikANiTBKSjCpUBJsztIrlcCy6msSSr3jBq87tZs0VJglF3A3eJaGunu0ybL4YpItJo_MHmtLGB609G2aVWk8xFI1Zhxo2GGURuyGjPp--vdrp7odWV0TB23pmmp91RPacetQTP2WMBJSCyRhxozmyewS_un0I-cqzmHghTnpLzPdDqc"
+  },
   {
    "id": "c-Smx4vhkc831",
    "subId": "Smx4vhkc831",
