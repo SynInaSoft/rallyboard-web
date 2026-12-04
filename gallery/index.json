@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-04",
  "community": {
   "enabled": false,
   "counts": false,
@@ -1234,6 +1234,48 @@
    "likes": 2,
    "imports": 20,
    "saves": 2
+  },
+  {
+   "id": "cov-hitter",
+   "title": {
+    "ko": "공격 커버 (레프트 공격 뒤 반원)",
+    "en": "Hitter coverage (semicircle behind the left-side attack)",
+    "ja": "アタックカバー (レフト攻撃の後ろに半円)",
+    "pt": "Cobertura de ataque (semicírculo atrás da entrada)",
+    "es": "Cobertura de ataque (semicírculo tras la punta)",
+    "zh": "进攻保护 (主攻扣球后半圆)",
+    "it": "Copertura dell'attacco (semicerchio dietro la banda)",
+    "pl": "Asekuracja ataku (półkole za lewym skrzydłem)",
+    "fr": "Couverture d'attaque (demi-cercle derrière l'aile gauche)",
+    "de": "Angriffssicherung (Halbkreis hinter dem Außenangriff)",
+    "sr": "Pokrivanje napada (polukrug iza levog krila)",
+    "tr": "Hücum koruması (sol kanat hücumunun arkasında yarım daire)",
+    "ru": "Страховка атаки (полукруг за нападающим из зоны 4)"
+   },
+   "desc": {
+    "ko": "레프트가 때리는 순간 나머지 5명이 공격수 둘레에 반원으로 모인다. 가까운 3명(MB·세터·후위 레프트)은 1~2m 안에서 낮게, 먼 2명(리베로·OP)은 그 뒤를 막는다. 블록에 맞고 떨어진 공을 다시 세터 목표로 올려 한 번 더 공격",
+    "en": "As the outside hitter swings, the other five gather in a semicircle around them. The close three (MB, setter, back-left OH) stay low within 1-2 m, the far two (libero, OP) cover behind. A ball blocked back is dug to the setter target for another attack",
+    "ja": "レフトが打つ瞬間、残り5人がアタッカーの周りに半円で集まる。近い3人(MB・セッター・後衛レフト)は1~2m以内で低く、遠い2人(リベロ・OP)はその後ろを守る。ブロックに当たって落ちたボールをセッター位置へ上げてもう一度攻撃",
+    "pt": "No momento do ataque da entrada, os outros cinco formam um semicírculo em volta do atacante. Os três mais perto (central, levantador, ponteiro do fundo) ficam baixos a 1-2 m, os dois mais longe (líbero, oposto) cobrem atrás. A bola que volta do bloqueio é defendida para o alvo do levantador e vira novo ataque",
+    "es": "Cuando la punta remata, los otros cinco forman un semicírculo alrededor del atacante. Los tres cercanos (central, colocador, punta zaguero) quedan bajos a 1-2 m, los dos lejanos (líbero, opuesto) cubren detrás. El balón que rebota en el bloqueo se defiende al objetivo del colocador para atacar otra vez",
+    "zh": "主攻扣球的一瞬间，其余5人在扣球手周围围成半圆。近的3人(副攻、二传、后排主攻)在1~2米内压低重心，远的2人(自由人、接应)守住后面。被拦回的球防起送到二传位置，再攻一次",
+    "it": "Quando la banda attacca, gli altri cinque si dispongono a semicerchio intorno all'attaccante. I tre vicini (centrale, palleggiatore, banda in seconda linea) stanno bassi entro 1-2 m, i due lontani (libero, opposto) coprono dietro. La palla che torna dal muro viene difesa verso il palleggiatore per un nuovo attacco",
+    "pl": "Gdy lewe skrzydło atakuje, pozostała piątka ustawia się półkolem wokół atakującego. Trzech bliższych (środkowy, rozgrywający, przyjmujący z tyłu) nisko w odległości 1-2 m, dwóch dalszych (libero, atakujący) asekuruje z tyłu. Piłkę odbitą od bloku podbija się do rozgrywającego na kolejny atak",
+    "fr": "Au moment de la frappe de l'aile gauche, les cinq autres forment un demi-cercle autour de l'attaquant. Les trois proches (central, passeur, réceptionneur-attaquant arrière) restent bas à 1-2 m, les deux éloignés (libéro, opposé) couvrent derrière. La balle renvoyée par le contre est défendue vers la cible du passeur pour une nouvelle attaque",
+    "de": "Beim Schlag des Außenangreifers bilden die anderen fünf einen Halbkreis um ihn. Die drei Nahen (Mitte, Zuspieler, hinterer Außen) bleiben tief in 1-2 m Abstand, die zwei Fernen (Libero, Diagonal) sichern dahinter. Ein vom Block zurückkommender Ball wird zum Zuspielerziel gespielt und neu angegriffen",
+    "sr": "Kad levo krilo napada, ostalih pet se skupi u polukrug oko napadača. Trojica bliža (srednji, tehničar, primač iz zadnje linije) nisko na 1-2 m, dvojica dalja (libero, korektor) pokrivaju iza. Loptu vraćenu sa bloka brani se ka tehničaru za novi napad",
+    "tr": "Sol kanat vurduğu anda diğer beş oyuncu hücumcunun çevresinde yarım daire oluşturur. Yakındaki üç kişi (orta oyuncu, pasör, arka sol smaçör) 1-2 m içinde alçakta, uzaktaki iki kişi (libero, pasör çaprazı) arkayı kapatır. Bloktan dönen top pasör hedefine kaldırılıp yeniden hücum edilir",
+    "ru": "В момент удара нападающего из зоны 4 остальные пятеро встают полукругом вокруг него. Трое ближних (центральный, связующий, доигровщик задней линии) низко в 1-2 м, двое дальних (либеро, диагональный) страхуют сзади. Мяч, отскочивший от блока, принимают в зону связующего для новой атаки"
+   },
+   "tags": {
+    "skill": "attack",
+    "level": "middle",
+    "system": "-"
+   },
+   "author": "RallyBoard",
+   "addedAt": "2026-12-04",
+   "frames": 4,
+   "code": "RB1.eNq1Vrtu2zAU_ZWAXVrAA596bXk06NCiBToWHeRYjokotiEpcVLBW4aiU1F0KNClQ5ZuRYoCBfpHcfIPpURKJmlbMgJlE0mR59zDy3tPDs5BgHogAwG4_f3n9ubnzt2_68XN1c7TxY-P91-v7j_93VELiy_XO4tf3-6-f34GeqAPghyc82j2NguzSGwfnsWxmB_GfDqNBiAYhnEaiZMnJ9E4BcG7HHAxC6YEEvHbCR-Xozi8jBIxzqLwVIx3xWc6CqfFgUc8OYojMXE0iSeJmHgyZH4E-2ImDvtRLGZc8Z1M4uLv1y-KrfxDVMZzAQIX9sAlCBiG894Sm3aGjdAS_NWeBY6xRKeugc46Qyda5G8scEKZBPcMcKczcK9BdgRl5A41wN3udMdL9JcbZHd8A9zrDnyJ_dbG9tWVY6Zj-5ux9xqxSd_DQ0fDpg2qV1dOiA6OYGfgZItkt8BRZ-C4Idn9tYHjzrBZk-pEBo6Ynm6IdAbutKc6cgxs2hl2Q6ojtBp3nyCtuvXDshnUmwZRyo_HYiGdFc9Jfy4Izt-LdhImRZMQX4MknPHxsdYyBgQVxLLLknqYJJOZGE4nfJzJv4rjPFXzYJkHWiGiEBcAdaCH-weEHogDZnyQjUSDEJBhOipaVpaciY6VZknIj0eZHNcBChZuK4uq7MtLuSivR84wi4VziJ67a1moxrmZhre1GLSmoZ5J0Y-6ouG30ahbAa7uxFUsfNYVCwy3vRPHrTNDFUvmdEcDtdEgFNaxSxqYKYdCu6OBW-9EPV3i40oNzaroNBy4yw53H_JOMGllgQ2Hoqcsgdu-1vViiM3DJDyNtPoxJJiWFFKe8UlhRnNpQ4PcNorSIgb5ioeT7i3IV_yVdFZBvuJ9pOsxjyp9iXQkakE3DdIumBhlX5Ot3DyqXkBqwbc24OokvUnJ9mSeVHYQ2TuCfKW8y8JusRU1e15fuJCXNchb7aG2vMgKvVVeFSHzbHVt2R-uLnLUgrrzWt3qaon7ePJWL5GIEmHI6zTIW7c5hE199c5j6KvXHUNfrTob-ur10tBX7ypb6lsteN4GfauFx9AXsvX6ug36KhUZstIXkSp2O30VYQY3VQe4qTo4dv561ttprw6VjJRt0Jc-YnnQavi8KMThmJ_ux3yqnF0WJcKHovn8P3h6iBQ"
   },
   {
    "id": "def-perimeter",
