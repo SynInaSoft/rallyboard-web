@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-04",
+ "updatedAt": "2026-12-06",
  "community": {
   "enabled": false,
   "counts": false,
@@ -11,9 +11,57 @@
   "Smw8rftau6y",
   "Smx3o4xyde0",
   "Smx73inhxe8",
-  "Smx8itmffg5", "Smx8k4sbkcb", "Smx8kb9jbjl", "Smx8kenm6y2"
+  "Smx8itmffg5",
+  "Smx8k4sbkcb",
+  "Smx8kb9jbjl",
+  "Smx8kenm6y2"
  ],
  "items": [
+  {
+   "id": "c-Smxb62njo7e",
+   "subId": "Smxb62njo7e",
+   "src": "coach",
+   "title": {
+    "ko": "R1 - Serve",
+    "en": "R1 - Serve",
+    "ja": "R1 - Serve",
+    "pt": "R1 - Serve",
+    "es": "R1 - Serve",
+    "zh": "R1 - Serve",
+    "it": "R1 - Serve",
+    "pl": "R1 - Serve",
+    "fr": "R1 - Serve",
+    "de": "R1 - Serve",
+    "sr": "R1 - Serve",
+    "tr": "R1 - Serve",
+    "ru": "R1 - Serve"
+   },
+   "desc": {
+    "ko": "6-2 로테이션 1 서브 상황: 한 팀 7명(리베로 포함)이 역할 배지로 10장면 동안 공을 따라 움직임",
+    "en": "6-2 rotation 1 on serve: one team of seven (libero included), shown by role badges, following the ball over 10 steps",
+    "ja": "6-2ローテーション1のサーブ場面:リベロを含む1チーム7人が役割バッジで10場面にわたってボールに合わせて動く",
+    "pt": "Rotação 1 no saque (6-2): uma equipe de sete (com líbero), com crachás de função, acompanhando a bola em 10 passos",
+    "es": "Rotación 1 en saque (6-2): un equipo de siete (con líbero), con insignias de rol, siguiendo el balón en 10 pasos",
+    "zh": "6-2 第1轮发球:一队7人(含自由人)以角色标记显示,在10个步骤中随球移动",
+    "it": "Rotazione 1 al servizio (6-2): una squadra di sette (libero compreso), con badge di ruolo, che segue la palla in 10 passi",
+    "pl": "Ustawienie 1 przy zagrywce (6-2): jedna drużyna siedmiu (z libero), z plakietkami ról, podąża za piłką w 10 krokach",
+    "fr": "Rotation 1 au service (6-2) : une équipe de sept (libéro compris), avec badges de poste, qui suit le ballon en 10 étapes",
+    "de": "6-2, Rotation 1 bei Aufschlag: ein Team aus sieben (mit Libero), mit Rollen-Abzeichen, folgt in 10 Schritten dem Ball",
+    "sr": "Rotacija 1 na servisu (6-2): jedna ekipa od sedam (sa liberom), sa oznakama uloga, prati loptu kroz 10 koraka",
+    "tr": "6-2 rotasyon 1 servis: liberosu dahil yedi kişilik bir takım, rol rozetleriyle, 10 adımda topu takip ediyor",
+    "ru": "6-2, расстановка 1 на подаче: одна команда из семи (с либеро), с метками амплуа, следует за мячом за 10 шагов"
+   },
+   "tags": {
+    "skill": "-",
+    "level": "-",
+    "system": "6-2"
+   },
+   "author": "",
+   "team": "",
+   "addedAt": "2026-12-07",
+   "frames": 10,
+   "code": "RB1.eNrtl8lu40YQhl9lwFw9ha6qXnWLAwQ5JAgQH4MgoCzaJkQtoDhextC7p8huajUHnFhILr4ITarI_vtj9d9Vr9ljNsGrrMkm2R_46fOnm6J-LLKrbJpNXrPHsni6afKmkH8f8uruetU0q4X8e1eV63UxyyZN_aWQp1fzYrnJJn--ZqXczObO_b14pnkz55yCxM_LZXt_XeUvRS3XTZEv5PpHGVb5tKhkbGRcr6p2qhsZbh7ydTu-LevbqhV0u6pWtdz4AR3_bK_bkPJr0Yl_ll-FEPgqe8kmbAms3V7ttPidFo96nBiivZrfrr9fDhGC7eU4sHQgJ-zkGIvj5OABnN9_-X45rEJPh9CD9ns5Xu3kWBpJB9376GjlejmfQwAVDuTgXg7akXL4falDHryLcOSzkTtQQ_s0VjxOjd2L-fVfJA5qULoTEyxoc6CFd1pQjfxQ7p1pYxQ4k7JYQ9B7Ndhu8KmpaLkiZfZqpnlVZQmrA7bdw5osIB68e1ZsyvulhG-eptn2L3GbvG7tQ0azOn8ql_fpqimemzS8q_NFcegxFCVs6nLN1suk69WmbMpVa0SvpxYkd0RT8NAvR1Ymm_LMHWJc-xU0pUgD3neRxxs3RnpZZIiBYEMbdrKhYtgbGX-W6zGShZWLUyOLXOwij_OwF8nAMW9RK6BO5EmWpHcaBpMW7hSobuEnXzBGOgQTs49Vm33b_Rcn38U3oVw6Y_8n3BSo502kAP0FiCMZCD6Zo-n2_39InDT1Og0ROD5iHiLzexuoc7kP5hdhLmmuOVmTA3-InFVEvnlxHnEUcueBepIBhpEja9nPO4HBfQM5y0ojHmZQeAnkygLH2UlkKh5EjgGFXkSOkkR6EDlZOS9TmWMQ2A8iD04SJxHXYI-chbF74IuWQ8Z9IL8UcjJyNkUzJy2zH6c5ReZz-xCUGsdcjCqVSc52xcCQtQh0n1BKEcPD1sLKC5W4bHEZfxHoQgX70ruf_W1rEb-1JkEP4Iadxbn-lRQUsBlkjt7LjOnrSGLaI-Ycmb_Mng2NQt5WAIkPS1LiN-xcNlhIic6SIWaYuZZUS0kpLhxt8r3M20PMJDt3oC-AXLomk3Y4pTe-SZy1hn47CKxj4Lp74JF545T_IH4Z4iSFhY5GYOTs1u4IuYnIZw9fMYRxyM9b9yHk5131oLGcNbwXqFnO-sTBmuW0iRssWc4arMGShcGHdICG9ng6hG4j9BLnjvUH9EtBP2thBbp0ovmyXPxUletdj1pL303b7T9Wqjkq"
+  },
   {
    "id": "c-Smx828njowh",
    "subId": "Smx828njowh",
