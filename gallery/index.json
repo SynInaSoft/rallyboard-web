@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-06",
+ "updatedAt": "2026-12-07",
  "community": {
   "enabled": false,
   "counts": false,
@@ -1283,6 +1283,48 @@
    "likes": 2,
    "imports": 20,
    "saves": 2
+  },
+  {
+   "id": "rcv-62-b",
+   "title": {
+    "ko": "6-2 서브 리시브 B (후위 세터 5번 침투)",
+    "en": "6-2 serve receive B (setter penetrates from zone 5)",
+    "ja": "6-2 サーブレシーブ B (後衛セッター5番から侵入)",
+    "pt": "6-2 recepção B (levantador infiltra da posição 5)",
+    "es": "6-2 recepción B (colocador penetra desde zona 5)",
+    "zh": "6-2 接发球 B (后排二传从5号位插上)",
+    "it": "6-2 ricezione B (palleggiatore entra dalla zona 5)",
+    "pl": "6-2 przyjęcie B (rozgrywający wbiega ze strefy 5)",
+    "fr": "6-2 réception B (passeur pénètre depuis la zone 5)",
+    "de": "6-2 Annahme B (Zuspieler läuft aus Position 5 ein)",
+    "sr": "6-2 prijem B (tehničar uleće iz zone 5)",
+    "tr": "6-2 servis karşılama B (pasör 5 numaradan girer)",
+    "ru": "6-2 приём B (связующий выходит из зоны 5)"
+   },
+   "desc": {
+    "ko": "세터 2명 체계에서 후위 세터가 5번(왼쪽 뒤) 자리일 때. 세터는 전위 센터 바로 뒤에 숨었다가 네트를 따라 오른쪽 끝까지 가장 멀리 달린다. OH 2명·리베로가 받고, 받은 OH는 레프트로 빠져 공격, 센터는 속공 미끼, 라이트(전위 세터)는 선택지. 1장면은 겹침 없는 배치",
+    "en": "Two-setter system, back-row setter in zone 5 (back left): the setter hides right behind the front-row middle, then runs the longest route along the net to the right. Two outside hitters and the libero pass; the passing hitter peels off to the left and attacks, the middle is a quick decoy and the right side (front-row setter) is the other option. Frame 1 is overlap-legal",
+    "ja": "セッター2人制で後衛セッターが5番(左後ろ)の時。セッターは前衛センターのすぐ後ろに隠れ、ネット沿いに右端まで一番長く走る。OH2人とリベロがレシーブし、受けたOHはレフトへ下がって攻撃、センターは速攻のおとり、ライト(前衛セッター)も選択肢。コマ1は反則のない配置",
+    "pt": "Sistema com dois levantadores, levantador de trás na posição 5 (fundo esquerdo): o levantador se esconde logo atrás do central da frente e faz a corrida mais longa junto à rede até a direita. Dois ponteiros e o líbero recebem; o ponteiro que recebeu abre para a entrada e ataca, o central é isca de bola rápida e a saída (levantador da frente) é a outra opção. Quadro 1 sem inversão",
+    "es": "Sistema de dos colocadores, colocador zaguero en zona 5 (atrás a la izquierda): el colocador se esconde justo detrás del central delantero y hace la carrera más larga junto a la red hasta la derecha. Dos atacantes exteriores y el líbero reciben; el que recibe abre a punta y ataca, el central es señuelo de rápida y la derecha (colocador delantero) es la otra opción. Cuadro 1 sin falta de posición",
+    "zh": "双二传体系，后排二传在5号位（左后）时。二传先藏在前排副攻身后，再沿网跑到最右侧，插上距离最长。两名主攻和自由人接发球，接球的主攻退到左侧进攻，副攻做快攻掩护，右侧（前排二传）是另一个选择。第1帧站位无越位",
+    "it": "Sistema a due palleggiatori, palleggiatore di seconda linea in zona 5 (dietro a sinistra): si nasconde subito dietro il centrale di prima linea e fa il percorso più lungo lungo la rete fino a destra. Ricevono le due bande e il libero; la banda che riceve si apre a sinistra e attacca, il centrale fa da esca con la veloce e l’opposto (palleggiatore di prima linea) è l’altra opzione. Fotogramma 1 senza fallo di posizione",
+    "pl": "System z dwoma rozgrywającymi, rozgrywający z tyłu w strefie 5 (lewy tył): chowa się tuż za środkowym z przodu i biegnie najdłuższą drogą wzdłuż siatki aż na prawą stronę. Przyjmują dwaj przyjmujący i libero; przyjmujący, który przyjął, odchodzi na lewe skrzydło i atakuje, środkowy jest przynętą na szybką, a prawa strona (rozgrywający z przodu) to druga opcja. Klatka 1 bez błędu ustawienia",
+    "fr": "Système à deux passeurs, passeur arrière en zone 5 (arrière gauche) : il se cache juste derrière le central avant puis fait la plus longue course le long du filet jusqu’à droite. Les deux réceptionneurs-attaquants et le libéro réceptionnent ; celui qui a reçu s’écarte à l’aile gauche et attaque, le central sert de leurre en courte et l’aile droite (passeur avant) est l’autre option. Image 1 sans faute de position",
+    "de": "Zwei-Zuspieler-System, hinterer Zuspieler auf Position 5 (hinten links): Er versteckt sich direkt hinter dem vorderen Mittelblocker und läuft den längsten Weg am Netz entlang bis nach rechts. Beide Außenangreifer und der Libero nehmen an; der annehmende Außen löst sich nach links und greift an, die Mitte ist Schnellangriffs-Finte, rechts (vorderer Zuspieler) ist die andere Option. Bild 1 ohne Aufstellungsfehler",
+    "sr": "Sistem sa dva tehničara, tehničar iz zadnje linije u zoni 5 (levo pozadi): krije se odmah iza srednjeg blokera napred i trči najduži put duž mreže do desne strane. Primaju dva primača i libero; primač koji je primio odlazi na levo krilo i napada, srednji je mamac za brzu loptu, a desna strana (tehničar napred) je druga opcija. Kadar 1 bez greške u postavci",
+    "tr": "Çift pasörlü sistemde arka pasör 5 numarada (sol arka): ön orta oyuncunun hemen arkasına saklanır, sonra file boyunca en sağa kadar en uzun yolu koşar. İki smaçör ve libero karşılar; karşılayan smaçör sola açılıp vurur, orta oyuncu çabuk top yemidir, sağ taraf (ön pasör) diğer seçenektir. Kare 1 rotasyon hatası yok",
+    "ru": "Система с двумя связующими, связующий задней линии в зоне 5 (сзади слева): прячется сразу за центральным первой линии и бежит самым длинным путём вдоль сетки до правого края. Принимают два доигровщика и либеро; принимавший доигровщик отходит в зону 4 и атакует, центральный — отвлечение быстрой атакой, правый край (связующий первой линии) — второй вариант. Кадр 1 без нарушения расстановки"
+   },
+   "tags": {
+    "skill": "receive",
+    "level": "high",
+    "system": "6-2"
+   },
+   "author": "RallyBoard",
+   "addedAt": "2026-12-07",
+   "frames": 4,
+   "code": "RB1.eNrNl7tu2zAUhl_FYJcWcAHxKllbLg06tOiQseggx1IsRLEMSYmbGt48BGjfoJ2LDhmKTukzxXmHHonUhYxlBYEKZBN5ZH7_-UWeQy_RJXLxEGXIReI1GWzWP-5uvw3uft5svhZP-4OX99_Xmx9rCN3er38P-N2f68Hm76_765tXaIjGyF2iy9BfHGde5sMqwUUUwXwQhfO5P0Fu4EWpD4D4zJ-lyP24RCHMojklDrx2Fs6KUeRd-QmMM987h_EePKZTb54veBImJ5EPEydxFCcw8SLgI98aw0zkjf0IZjg8J3GUv_0u_2X4xS-y-oxcSq0hukKuoNZqWLNHvbFJzT422bZkM9ZkU6s3tlOzP7w14BirxC0NjnuD40bm7_cNulCZa65T0h-83XWbS7TNm2jaG9reYTohynSmwVk7fH8nnI4dEojteRvokSRjDWz3BiatYGxJMqUa2ukNTVvRpd0GetQbmrWiKduKFr2heScac-1w8d7QotPwJnoMemr02CvKf_WjiZ-GpzMIpIv8ENUbFVb4BO3DS_KmAE-TxFuEs9NGi5hQlm_37KrQ7SVJvIDhPA5nmXwrX0wedruQUwgk8gCSYvkqR2Ht8aP8oC_CSTYFOgC9dJo3qCy5gP6UZokXnk4zOa6SAw2kS4OjCo6oRIzK6kc0EUfiCL-xt4pQXbJdBe1SUZUewisZRLUfrss4OKTs8GkyWKeMEopLGeoTMYv0poJ3qcCWhHKnVCHUBOG9fRLRpaLsRKzaGBbf_kXaVWzdnfDbIPHO_cZhCSizCwFpmIVxftNayjuWu3xwDZIXIBVo3lHk7UQGtPuDvDnIQLO1y6buLs2-Kzuuu3zQE2U3lIFGx5K9SoGb_UR2En2hKlDlwIyAMAJFuZI1Ul9KBooKpmmC6VX1qcFa52nWErXnHmstVnqZbXiLy4rCHmtu6WKV-rOwty7Pjm7waJfBSrHApsHlobYMg9UWzQ-75i9RKzHOdX-rqgUVW_MXC-NTPXN_yzyIvoG5tcNfYmzH2l-1s5lj-Os4ikIMf9VKDDuGv9yqe6TmL7X0M9LprzoJ1DHsLc9OFfgP9qq86UiAu1CEvVl4fgB_dNUVJvMTuG3h1eofp6Ezug"
   },
   {
    "id": "cov-hitter",
