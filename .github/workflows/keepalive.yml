@@ -1,0 +1,23 @@
+# RallyBoard 갤러리 서버(Supabase 무료 프로젝트)는 7일 동안 요청이 없으면 일시 정지된다(2026-12 예고 메일).
+# 하루 한 번 공개 집계 함수(gallery_counts, 읽기 전용)를 1행만 불러 깨워 둔다. 키는 앱에 들어 있는 공개(anon) 키만 쓴다.
+name: keepalive
+on:
+  schedule:
+    - cron: '43 2 * * *' # 매일 11:43 KST
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: 공개 집계 1행 읽기
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+        run: |
+          code=$(curl -s -o body.txt -w '%{http_code}' --max-time 30 -X POST \
+            -H "apikey: $SUPABASE_ANON_KEY" -H "Authorization: Bearer $SUPABASE_ANON_KEY" \
+            -H "Content-Type: application/json" -d '{}' \
+            "$SUPABASE_URL/rest/v1/rpc/gallery_counts?select=gallery_id&limit=1")
+          echo "HTTP $code"
+          test "$code" = "200"
