@@ -1,11 +1,17 @@
 {
  "v": 1,
- "updatedAt": "2026-12-08",
+ "updatedAt": "2026-12-09",
  "community": {
   "enabled": false,
   "counts": false,
   "submit": false,
-  "minApp": "1.1.5"
+  "minApp": "1.1.5",
+  "apbtw": {
+   "enabled": false,
+   "counts": false,
+   "submit": false,
+   "minApp": "1.1.6"
+  }
  },
  "declined": [
   "Smw8rftau6y",
