@@ -1302,6 +1302,48 @@
    "saves": 2
   },
   {
+   "id": "drill-wall-set",
+   "title": {
+    "ko": "혼자 벽 패스 (토스·언더 번갈아)",
+    "en": "Solo wall passing (set and forearm pass in turn)",
+    "ja": "ひとり壁パス (トス・アンダー交互)",
+    "pt": "Passe sozinho na parede (toque e manchete alternados)",
+    "es": "Pase solo contra la pared (dedos y antebrazos alternos)",
+    "zh": "独自对墙传球 (上手传球·垫球交替)",
+    "it": "Palleggio da solo al muro (palleggio e bagher alternati)",
+    "pl": "Odbicia w pojedynkę o ścianę (palcami i dołem na zmianę)",
+    "fr": "Passes seul contre le mur (touche haute et manchette en alternance)",
+    "de": "Allein gegen die Wand (Pritschen und Baggern im Wechsel)",
+    "sr": "Sam uz zid (prsti i podlaktica naizmenično)",
+    "tr": "Tek başına duvar pası (parmak ve manşet sırayla)",
+    "ru": "Один у стены (передача сверху и приём снизу по очереди)"
+   },
+   "desc": {
+    "ko": "벽에서 2~3m 떨어져 혼자 하는 숙제 드릴. 공을 오버 토스로 벽에 보내고, 돌아온 공은 언더로 받아 다시 벽에 보낸다. 토스·언더를 번갈아 공을 떨어뜨리지 않고 몇 번 이어 가는지 센다(초등 목표 10번). 굵은 선이 벽, 한 반이 여섯 자리로 나눠 동시에 할 수 있다",
+    "en": "A homework drill done alone, 2–3 m from a wall. Set the ball to the wall overhead, then forearm-pass the rebound back to the wall. Alternate set and forearm pass and count how many in a row you keep without a drop (primary-school goal: 10). The thick line is the wall; a class can split into six spots and do it at once",
+    "ja": "壁から2〜3m離れてひとりで行う宿題ドリル。オーバートスで壁へ送り、跳ね返った球はアンダーで受けて再び壁へ。トスとアンダーを交互に、落とさず何回続くか数える(小学生の目標10回)。太い線が壁、1クラスを6か所に分けて同時にできる",
+    "pt": "Treino para casa feito sozinho, a 2–3 m de uma parede. Mande a bola de toque para a parede e devolva o rebote de manchete para a parede. Alterne toque e manchete e conte quantas seguidas sem deixar cair (meta no ensino fundamental: 10). A linha grossa é a parede; a turma pode se dividir em seis lugares ao mesmo tempo",
+    "es": "Ejercicio para casa en solitario, a 2–3 m de una pared. Manda el balón de dedos a la pared y devuelve el rebote de antebrazos a la pared. Alterna dedos y antebrazos y cuenta cuántos seguidos sin que caiga (meta en primaria: 10). La línea gruesa es la pared; la clase puede repartirse en seis puestos a la vez",
+    "zh": "离墙2~3米独自练习的家庭作业。用上手传球把球传到墙上，弹回的球用垫球再送回墙上。上手和垫球交替，数一数不让球落地能连续几次（小学目标10次）。粗线代表墙，全班可以分成六个位置同时练习",
+    "it": "Esercizio da fare a casa da soli, a 2-3 m da un muro. Palleggia la palla contro il muro, poi rimanda il rimbalzo al muro con il bagher. Alterna palleggio e bagher e conta quanti di fila senza far cadere la palla (obiettivo alla primaria: 10). La linea spessa è il muro; una classe può dividersi in sei postazioni insieme",
+    "pl": "Ćwiczenie domowe w pojedynkę, 2-3 m od ściany. Odbij piłkę palcami w ścianę, a odbitą piłkę odbij dołem z powrotem w ścianę. Zmieniaj palce i dół i licz, ile razy z rzędu bez upadku piłki (cel w szkole podstawowej: 10). Gruba linia to ściana; klasa może podzielić się na sześć miejsc naraz",
+    "fr": "Exercice à faire seul à la maison, à 2-3 m d'un mur. Envoie le ballon en touche haute contre le mur, puis renvoie le rebond en manchette contre le mur. Alterne touche et manchette et compte combien d'affilée sans faire tomber le ballon (objectif à l'école primaire : 10). La ligne épaisse est le mur ; une classe peut se répartir sur six postes en même temps",
+    "de": "Hausaufgaben-Übung allein, 2-3 m vor einer Wand. Den Ball pritschend an die Wand spielen, den zurückkommenden Ball baggernd wieder an die Wand. Pritschen und Baggern abwechseln und zählen, wie viele Kontakte ohne Bodenberührung gelingen (Ziel in der Grundschule: 10). Die dicke Linie ist die Wand; eine Klasse kann sich auf sechs Plätze verteilen und gleichzeitig üben",
+    "sr": "Domaći trening sam, 2-3 m od zida. Prstima pošalji loptu u zid, a odbijenu loptu podlakticom vrati u zid. Smenjuj prste i podlakticu i broji koliko puta zaredom bez pada lopte (cilj u osnovnoj školi: 10). Debela linija je zid; razred može da se podeli na šest mesta istovremeno",
+    "tr": "Duvardan 2-3 m uzakta tek başına yapılan ev ödevi alıştırması. Topu parmak pasıyla duvara gönder, geri gelen topu manşetle yine duvara gönder. Parmak ve manşeti sırayla yap, top düşmeden kaç kez sürdürdüğünü say (ilkokul hedefi: 10). Kalın çizgi duvardır; sınıf altı noktaya bölünüp aynı anda yapabilir",
+    "ru": "Домашнее упражнение в одиночку, в 2-3 м от стены. Передачей сверху отправь мяч в стену, отскок прими снизу и снова отправь в стену. Чередуй передачу сверху и приём снизу и считай, сколько раз подряд мяч не упал (цель в начальной школе: 10). Толстая линия — стена; класс может разойтись по шести местам и заниматься одновременно"
+   },
+   "tags": {
+    "skill": "drill",
+    "level": "elem",
+    "system": "-"
+   },
+   "author": "RallyBoard",
+   "addedAt": "2026-12-09",
+   "frames": 4,
+   "code": "RB1.eNrtVz1v00AY_ivVsYCUwb4vf2ylpX-AEXW4NOfmVNeObLehRNkQqhBIDICYKgYGRsQCAyz8HJr-B-7inO27prUbeanEksTPY7_Pc68fX17PwCkI3QEoQAiuPv1aXLzbuvz-e-vqzdfF6y9bD69efZbff34sPv68fPteUud_v50vPrx8BAZgCMIZOBV8-rRgBZfXRydxLPEoFpMJH4EwYnHOZen0iCc5CJ_NgJAomCDiytOORLI8itkZz-RxwdmxPN6WP_Mxm6iCByI7iLkEDtI4zSTwICIBd4YSidmQxxJRlbI0VmerC8ULvlzOc_npOgNwBkLiOfNBLQ17k4Y3SkO4Vhr1Jo1ulEZorTS-WfrxrdJo6MOINqRxqzREhjTpTZq0NtySpr1J09aYNaWHiHi19JAtH4vqohHPxWEiiXyq7mkzqtio4d-lRpU5s0ZwlxpVeIwa1NmkBqRGDXeTtVg14CY9VTX25WbFMrUFyV-jjE1FctjYkEaIqgeqOFumIRaJysIkFUlRniSrkbIYLp8qtcygRvYbydmje-4TdfOnYlSMQRhIQZaPG9thXmRMHI7lhltkJ7xanzSBu5lAyDahkL5MkNoEy7J0es1FQMuMQLJysQKwj00TO7sI79YmyB1M0DYTLsSV6MBACHG62lCqt7nw2lwgXGpCT_dCI8ilhgvqbJO97c2a4bfacGklOjAQaDXjFhttzQjaXEDHDoZGekyG57TaQHYyNNJfMjy3q4s6GRrpMRke7HpP6mRopL9keKhrPutkaKTPZOCuT2udDI30mAzSdeeqk6GRPpNBO-7idTCCfnIhr40ydswbf68R8rylfi4Kkao3gVn5DhDOrs3p5YReEsYUXc7PJWHMuOV0axLLWaycPc1SFUEt8ZJYzm2WK7wifNuVJgLb1YqQY5Pliq4I13alCWi7ksS8uq2yj_697SP24fo-VoTdR01c6yNy_fV9rAi7j4ow-hjcvz7q8ca384gsouojNom6j3o4gHYeHYvQKw9qvNlG3_kfx83jKHdKlojjnVhMVm8mBc_kq6k7n_8D2h7pWg"
+  },
+  {
    "id": "rcv-62-b",
    "title": {
     "ko": "6-2 서브 리시브 B (후위 세터 5번 침투)",
