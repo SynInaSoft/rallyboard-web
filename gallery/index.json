@@ -7,9 +7,9 @@
   "submit": false,
   "minApp": "1.1.5",
   "apbtw": {
-   "enabled": false,
-   "counts": false,
-   "submit": false,
+   "enabled": true,
+   "counts": true,
+   "submit": true,
    "minApp": "1.1.6"
   }
  },
