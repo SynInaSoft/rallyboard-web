@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-10",
  "community": {
   "enabled": false,
   "counts": false,
@@ -24,6 +24,51 @@
   "Smxfbletzff"
  ],
  "items": [
+  {
+   "id": "c-Smxfz9ngitm",
+   "subId": "Smxfz9ngitm",
+   "src": "coach",
+   "title": {
+    "ko": "Разигровка",
+    "en": "Разигровка",
+    "ja": "Разигровка",
+    "pt": "Разигровка",
+    "es": "Разигровка",
+    "zh": "Разигровка",
+    "it": "Разигровка",
+    "pl": "Разигровка",
+    "fr": "Разигровка",
+    "de": "Разигровка",
+    "sr": "Разигровка",
+    "tr": "Разигровка",
+    "ru": "Разигровка"
+   },
+   "desc": {
+    "ko": "4-2 블로킹·수비 움직임(5장면): 한 팀 6명이 장면마다 자리를 옮기고, 상대 쪽은 세터(S)와 1번만 표시",
+    "en": "4-2 block & defense movement (5 steps): one team of six shifts position each step, the other side shows only the setter (S) and #1",
+    "ja": "4-2のブロック・守備の動き(5場面):片方のチーム6人が場面ごとに位置を移し、相手側はセッター(S)と1番のみ表示",
+    "pt": "Movimento de bloqueio e defesa 4-2 (5 passos): uma equipe de seis muda de posição a cada passo, o outro lado mostra só o levantador (S) e o nº 1",
+    "es": "Movimiento de bloqueo y defensa 4-2 (5 pasos): un equipo de seis cambia de posición en cada paso, el otro lado muestra solo al colocador (S) y al n.º 1",
+    "zh": "4-2 拦网·防守移动(5个场面):一方6人每个场面换位,对方只显示二传(S)和1号",
+    "it": "Movimento di muro e difesa 4-2 (5 passi): una squadra di sei cambia posizione a ogni passo, l’altro lato mostra solo il palleggiatore (S) e il n. 1",
+    "pl": "Ruch bloku i obrony 4-2 (5 kroków): jedna szóstka zmienia ustawienie w każdym kroku, po drugiej stronie tylko rozgrywający (S) i nr 1",
+    "fr": "Déplacement bloc et défense 4-2 (5 étapes) : une équipe de six change de place à chaque étape, l’autre côté ne montre que le passeur (S) et le n° 1",
+    "de": "4-2, Block- und Abwehrbewegung (5 Schritte): eine Sechs wechselt in jedem Schritt die Position, auf der anderen Seite nur Zuspieler (S) und Nr. 1",
+    "sr": "Kretanje bloka i odbrane 4-2 (5 koraka): jedna ekipa od šest menja mesta u svakom koraku, druga strana prikazuje samo tehničara (S) i broj 1",
+    "tr": "4-2 blok ve savunma hareketi (5 adım): bir takımın altı oyuncusu her adımda yer değiştirir, karşı tarafta yalnızca pasör (S) ve 1 numara",
+    "ru": "4-2, перемещения блока и защиты (5 шагов): одна шестёрка меняет позиции на каждом шаге, на другой стороне только связующий (S) и №1"
+   },
+   "tags": {
+    "skill": "defense",
+    "level": "middle",
+    "system": "4-2"
+   },
+   "author": "",
+   "team": "",
+   "addedAt": "2026-12-10",
+   "frames": 5,
+   "code": "RB1.eNrtl02O0zAUx-9itpVlP8df2Q1IXGCWCKHMjDtNm7ZREmb6oUgchSOMYAFiwRnCjXiJ0zaZNlKFqkFI7Gz3H__s957_drfkgYR8RAoSkupz9VR9q75XX399qn5WX6of1RMZkRsSbslD7B6vi6hwqBt_TBIcHydxmro7Eo6jJHc4xXLmFjkJ321JjKNkxuWH-Wo8mYzTWCqFX8ziRf1DmkRrl2G_cNEc-6-xmU-itJ576rLcrXHgdpksMxx4pa-CK6glSXTjEhzh2F6R0ACFEVmTUChBrSlHe6zaY42-HBY8VhpqRMPlWlPQHa7ec0Gwi3GF54rAUsYbMChORRds9mCh4GLgwINBc2o9mBtFDe-A7SHSll8MLD2YW0mt8mAIMOoHMLDDjoPLgVUL1kCDtrYERl11wNyDVyKy2g6Drzrg2zi7TVwXzLV4q06UtMJdBg03ANarLVAHrlAX4163G2aMshbMNWWyA25qa53Mo7WU5gC-iRoPwI_xFAT-W6EVVXg28njjGlO5c3l8v0B1_jgn5Xu0kiirDQJbd1n0GC_u217hVkXbHGfR3HVdBBoXWc8mxUSLujTSZR4X8bK2mu2RyeBQvSHO_Io4K0dHjtDX8FbTP71eI8BrALymf9D6mt08_TPhNbDTsEbzrHz7GrBe0680rzGykUjtJf2iaJfD_DSBZGV5yKNolr6RmQyUPTOKxlLpgcJIqtRgKI89cSCeYDlV2k8JOKUYjOoJ1xmI7QmbGIgwRyTbbQiotINx5gyosj6OIqDanhXu0dFx2VUaLsu05xqtG3qJafa0UTqdKsXPS4zCgNj2KjBU_M_Ln-UFtKCitS7AUOluXgLm8zKZ3mv7t_Jy4tJ_ybxYvIR4a-0YKvlSeWF1UFouFqbt5aXhb_R4kVh2po89fyn-42k5fp4MpOX4PTGQlRMPgIHcPL_tMTV4aUeLeP4G_w7sr_MMHyO8LH8DVfx__A"
+  },
   {
    "id": "c-Smxfhw2djq2",
    "subId": "Smxfhw2djq2",
