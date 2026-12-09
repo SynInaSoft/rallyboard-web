@@ -25,6 +25,51 @@
  ],
  "items": [
   {
+   "id": "c-Smxfhw2djq2",
+   "subId": "Smxfhw2djq2",
+   "src": "coach",
+   "title": {
+    "ko": "Mouv (service)",
+    "en": "Mouv (service)",
+    "ja": "Mouv (service)",
+    "pt": "Mouv (service)",
+    "es": "Mouv (service)",
+    "zh": "Mouv (service)",
+    "it": "Mouv (service)",
+    "pl": "Mouv (service)",
+    "fr": "Mouv (service)",
+    "de": "Mouv (service)",
+    "sr": "Mouv (service)",
+    "tr": "Mouv (service)",
+    "ru": "Mouv (service)"
+   },
+   "desc": {
+    "ko": "5-1 서브 상황 정지 대형: 서브 넣는 팀은 세터(S)와 서버 2명, 받는 팀 6명이 리시브 자리에 선 한 장면",
+    "en": "5-1 serve situation, one still frame: the serving side shows the setter (S) and the server, the receiving team of six stands in reception spots",
+    "ja": "5-1のサーブ場面の静止配置:サーブ側はセッター(S)とサーバーの2人、レシーブ側6人がレシーブ位置に立つ1場面",
+    "pt": "Situação de saque 5-1, uma imagem parada: o lado que saca mostra o levantador (S) e o sacador, a equipe de seis que recebe está nas posições de recepção",
+    "es": "Situación de saque 5-1, una imagen fija: el lado que saca muestra al colocador (S) y al sacador, el equipo de seis que recibe está en posiciones de recepción",
+    "zh": "5-1 发球场面的静止站位:发球方显示二传(S)和发球员2人,接发球方6人站在接发球位置",
+    "it": "Situazione di servizio 5-1, un fotogramma fisso: la squadra al servizio mostra il palleggiatore (S) e il battitore, la squadra in ricezione di sei è ai posti di ricezione",
+    "pl": "Sytuacja zagrywki 5-1, jedna klatka: drużyna zagrywająca pokazuje rozgrywającego (S) i zagrywającego, sześciu przyjmujących stoi na pozycjach przyjęcia",
+    "fr": "Situation de service 5-1, une image fixe : l’équipe au service montre le passeur (S) et le serveur, l’équipe de six en réception est placée en réception",
+    "de": "5-1, Aufschlagsituation als Standbild: die aufschlagende Seite zeigt Zuspieler (S) und Aufschläger, die annehmende Sechs steht in Annahmeposition",
+    "sr": "Situacija servisa 5-1, jedan kadar: ekipa na servisu prikazuje tehničara (S) i servera, šestoro na prijemu stoji na mestima za prijem",
+    "tr": "5-1 servis durumu, tek kare: servis atan taraf pasör (S) ve servisçiyi, karşılayan altı kişilik takım karşılama yerlerini gösterir",
+    "ru": "5-1, ситуация подачи, один кадр: у подающей команды связующий (S) и подающий, принимающая шестёрка стоит на местах приёма"
+   },
+   "tags": {
+    "skill": "-",
+    "level": "-",
+    "system": "5-1"
+   },
+   "author": "",
+   "team": "",
+   "addedAt": "2026-12-09",
+   "frames": 0,
+   "code": "RB1.eNqt071ugzAQAOBXqa5LKzFgG0xgSyt165SxqiqHHMWN-ZEhhCji3XsUSkBqN7a7s83nA-4KDUTMgRoieC1Ozd1DhbbRMT6CA3uIrtBoPO9qVSPtSE7GUD0xuizxAFGiTIV0uDhiXkH0dgVNVTgy_yNrkzRNSu1LSSeOOu8XSqMuaCmvUWWUP1FYparsn_2FtsILFeLCFJYK98HW2_J-i1F7NFRhFLd0XeY6cIFIMLdzJlJO5CZYj-RLki3IYCK5cFcjxUAKPpCcz8nNRArJVyO9JbnsMry92JCtRvoDyX9Jd0Zy99altx4plyQP5yQbyFaoMAj_J7czMtY2NjgnWSBe5B9_7Mb_Ef1gLsqbKORq4m78lO7QpOe73TtNsrL9fFJ0sOqs888xq7GtxzCxKsMxVrnOnmnIp12WbsK67hsiRTR-"
+  },
+  {
    "id": "c-Smxb62njo7e",
    "subId": "Smxb62njo7e",
    "src": "coach",
