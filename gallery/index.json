@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-10",
+ "updatedAt": "2026-12-11",
  "community": {
   "enabled": false,
   "counts": false,
@@ -1392,6 +1392,48 @@
    "likes": 2,
    "imports": 20,
    "saves": 2
+  },
+  {
+   "id": "atk-pipe",
+   "title": {
+    "ko": "5-1 후위 파이프 공격 (세터 전위일 때 가운데 뒤에서)",
+    "en": "5-1 back-row pipe attack (setter in front row, hit from the middle back)",
+    "ja": "5-1 バックアタック・パイプ (セッター前衛時に中央後ろから)",
+    "pt": "5-1 ataque de fundo pipe (levantador na rede, ataque do meio do fundo)",
+    "es": "5-1 ataque zaguero pipe (colocador delantero, remate desde el centro atrás)",
+    "zh": "5-1 后排pipe进攻 (二传在前排时从中间后方)",
+    "it": "5-1 attacco pipe di seconda linea (palleggiatore in prima linea, dal centro dietro)",
+    "pl": "5-1 atak pipe z drugiej linii (rozgrywający w pierwszej linii, ze środka z tyłu)",
+    "fr": "5-1 attaque pipe de la ligne arrière (passeur à l'avant, depuis le centre arrière)",
+    "de": "5-1 Pipe-Angriff aus dem Hinterfeld (Zuspieler vorne, aus der Mitte hinten)",
+    "sr": "5-1 pipe napad iz zadnje linije (tehničar napred, iz sredine pozadi)",
+    "tr": "5-1 arka hat pipe hücumu (pasör ön hattayken ortadan, arkadan)",
+    "ru": "5-1 атака пайп из второй линии (связующий в первой линии, из центра сзади)"
+   },
+   "desc": {
+    "ko": "세터가 4번(전위) 자리라 전위 공격수가 센터·라이트 2명뿐일 때 쓰는 공격. 리베로가 받으면 센터가 세터 바로 앞에서 먼저 떠 상대 센터 블로커를 묶고, 후위 OH가 어택라인 뒤 가운데에서 떠 블록 사이로 때린다. 라이트 OH도 선택지로 남아 공격이 3갈래가 된다. 후위 공격은 어택라인을 밟지 않고 뒤에서 뛰어야 한다. 1장면은 겹침 없는 배치",
+    "en": "For when the setter is in zone 4 (front row) and only two front-row hitters remain, the middle and the right side. After the libero passes, the middle jumps first right in front of the setter to tie up the opposing middle blocker, and the back-row outside hitter takes off behind the attack line in the middle and hits through the seam. The right-side hitter stays an option, so there are three attack choices. A back-row attacker must jump from behind the attack line. Frame 1 is overlap-legal",
+    "ja": "セッターが4番(前衛)で前衛のアタッカーがセンター・ライトの2人だけの時の攻撃。リベロが受けたらセンターがセッターの目の前で先に跳んで相手センターブロッカーを引きつけ、後衛のOHがアタックライン後ろの中央から跳んでブロックの間を打つ。ライトも選択肢に残り、攻撃が3つになる。後衛はアタックラインを踏まずに後ろから跳ぶこと。コマ1は反則のない配置",
+    "pt": "Para quando o levantador está na posição 4 (rede) e só restam dois atacantes de rede, o central e a saída. Depois da recepção do líbero, o central salta primeiro bem à frente do levantador para prender o bloqueador central adversário, e o ponteiro do fundo salta atrás da linha de ataque, no meio, e ataca entre os bloqueadores. A saída continua como opção, então são três opções de ataque. O atacante de fundo precisa saltar atrás da linha de ataque. Quadro 1 sem inversão",
+    "es": "Para cuando el colocador está en zona 4 (delantero) y solo quedan dos atacantes delanteros, el central y el opuesto. Tras la recepción del líbero, el central salta primero justo delante del colocador para fijar al bloqueador central rival, y el atacante exterior zaguero salta detrás de la línea de ataque, en el centro, y remata entre los bloqueadores. El atacante derecho sigue como opción, así que hay tres opciones de ataque. El zaguero debe saltar detrás de la línea de ataque. Cuadro 1 sin falta de posición",
+    "zh": "二传在4号位(前排)、前排只剩副攻和右侧两名攻手时使用的进攻。自由人接一传后，副攻先在二传正前方起跳牵制对方副攻拦网，后排主攻在进攻线后的中间起跳，从拦网空隙扣球。右侧攻手仍是选项，形成三路进攻。后排队员必须在进攻线后起跳，不能踩线。第1帧为无站位错误的布阵",
+    "it": "Per quando il palleggiatore è in zona 4 (prima linea) e restano solo due attaccanti di prima linea, il centrale e il laterale destro. Dopo la ricezione del libero, il centrale salta per primo proprio davanti al palleggiatore per fissare il centrale avversario a muro, e lo schiacciatore di seconda linea stacca dietro la linea d'attacco, al centro, e colpisce tra i muratori. Il laterale destro resta un'opzione, quindi le scelte d'attacco sono tre. L'attaccante di seconda linea deve staccare dietro la linea d'attacco. Il fotogramma 1 è senza fallo di posizione",
+    "pl": "Gdy rozgrywający jest w strefie 4 (pierwsza linia) i zostaje tylko dwóch atakujących w pierwszej linii: środkowy i prawy. Po przyjęciu libero środkowy wyskakuje pierwszy tuż przed rozgrywającym, wiążąc środkowego blokującego rywala, a przyjmujący z drugiej linii wybija się za linią ataku na środku i atakuje między blokującymi. Prawy atakujący zostaje opcją, więc są trzy możliwości ataku. Zawodnik z drugiej linii musi wybić się zza linii ataku. Klatka 1 bez błędu ustawienia",
+    "fr": "Quand le passeur est en zone 4 (avant) et qu'il ne reste que deux attaquants avant, le central et l'attaquant de droite. Après la réception du libéro, le central saute en premier juste devant le passeur pour fixer le central adverse au contre, et le réceptionneur-attaquant arrière prend son appel derrière la ligne d'attaque, au centre, et frappe entre les contreurs. L'attaquant de droite reste une option : trois choix d'attaque. L'attaquant arrière doit sauter derrière la ligne d'attaque. Image 1 sans faute de position",
+    "de": "Für den Fall, dass der Zuspieler auf Position 4 (vorne) steht und vorne nur zwei Angreifer bleiben, Mitte und rechts. Nach der Annahme des Liberos springt die Mitte zuerst direkt vor dem Zuspieler und bindet den gegnerischen Mittelblocker, und der Außenangreifer aus dem Hinterfeld springt hinter der Angriffslinie in der Mitte ab und schlägt durch die Lücke im Block. Rechts bleibt eine Option, so gibt es drei Angriffswege. Der Hinterfeldangreifer muss hinter der Angriffslinie abspringen. Bild 1 ohne Aufstellungsfehler",
+    "sr": "Kada je tehničar u zoni 4 (prva linija) i napred ostaju samo dva napadača, srednji i desni. Posle prijema libera, srednji bloker prvi skače tik ispred tehničara i vezuje protivničkog srednjeg blokera, a primač iz zadnje linije odskače iza linije napada na sredini i udara između blokera. Desni napadač ostaje opcija, pa postoje tri izbora napada. Igrač zadnje linije mora da odskoči iza linije napada. Kadar 1 bez greške u postavci",
+    "tr": "Pasör 4 numarada (ön hat) olduğunda ve ön hatta sadece iki hücumcu, orta oyuncu ve sağ kalınca kullanılan hücum. Libero karşıladıktan sonra orta oyuncu pasörün hemen önünde önce sıçrayıp rakip orta blokçuyu bağlar, arka hattaki smaçör hücum çizgisinin arkasından ortada sıçrayıp blok arasından vurur. Sağ hücumcu da seçenek olarak kalır, böylece üç hücum yolu olur. Arka hat oyuncusu hücum çizgisinin arkasından sıçramalıdır. Kare 1 dizilim hatası yok",
+    "ru": "Для расстановки, когда связующий в зоне 4 (первая линия) и в первой линии остаются только два нападающих: центральный и правый. После приёма либеро центральный прыгает первым прямо перед связующим и связывает центрального блокирующего соперника, а доигровщик из второй линии отталкивается за линией атаки в центре и бьёт между блокирующими. Правый нападающий остаётся вариантом, так что вариантов атаки три. Игрок второй линии должен прыгать из-за линии атаки. Кадр 1 без нарушения расстановки"
+   },
+   "tags": {
+    "skill": "attack",
+    "level": "adult",
+    "system": "5-1"
+   },
+   "author": "RallyBoard",
+   "addedAt": "2026-12-11",
+   "frames": 4,
+   "code": "RB1.eNrNl0tv00AQx7-KtVxACpL35detDyoOICr1iDg4jdNYdZPIdhtKVIlDjkVCCIQErcSBC7cKisSBT9Q634G1d9f2bpO4okbi5p115jf73_HMZAqOgAc7IAUeoA-hMf88y85mxvz0NDu_nL-fGVc_fl59_2bcz2a_5rMLI_uS72fnv43rD6fG1cXr7NPl9ZsL4_rd1-zj22x29gB0QBd4U3AUBpOd1E8D5rl_GEXM3o_C8TjoAa_vR0nAoKP9YJgA7_kUhMwKxtix2Gv74bBYRf5xELN1GvgHbL3GHpOBP84d7obxbhQww-4oGsXMcK9P3cDsMkvkd4OIWTB7jkdR_vaz7e38t-GroDjrS-Bhh3bAMfBs0zzpVHTcGt2p0R_rcIvDqaXAUWtwiCr603WNjkyzoBNM63TYHr2C72hsmwq0cnDSGtpeoToU57agAqetwWkFf6JrjgUbKZrby9nrK9m466C-tVhzDe1yMqyDXbM1MFoKlnpjJc9c2BoaL0UjtBCNWkOTpWhMFqEdtzU0bURDqiS40xraahS8ju5it1ZOu37RAcof9YIk3BuyjWSSf0NVojIPL1gH8eO8L7CnXuxPwuFerUv0sJvrnx4XcftxPJqw5XgUDlP-Vu5Mlvc8nCJAh3-AZuG-PKNlrtGt_DufhL10wOgM6CeDvEel8SFrUUka--HeIOXr8nAsBtoYg6izhMogbGlRg9iytuAje2EQolEuj8JqigJhVC97ucXhFkK1MDY2Mdn8uzDsxjBMUfppqQat9LmlGk1X4jRFASEt06CjxJX34rbuxG0UQ0wfBDplfvI7oYi2dCfENBvDEF8theWdCH2ge8fUYD_ux_5BUPts-8SERQhJmIajfOyb8oHPm96YyPgsJjbq0xKfk7zpjUGGjzB8oz5l8PmC25UJgPd-4anennlj9qZa8-RtU3WEBdmVZKXx8JYjDkHUDdYQ1I2icvJyrbriG0UxVWJi5pPytpm2aJW2AmK5uraOcIZ0bUUiUHkb5QlhVcNUcUW8lqmLK0uvZNiaivLo_4e8VadwVIHxKoFlAlFdYFnyHV1gKoowcjSBZW3ASBVYpju1qSowFIXUIncXWLhizv-dwPKASMtgskJg5GhnxJryZaKWAhOBsfUMFq7KDaJFTImWwVBcooVvLbCuI9SiWi6w1PH2AqMbGSzLep7BrBL7w_Bgg_31FhNVGsRs-IMnJ38A7wpteQ"
   },
   {
    "id": "drill-wall-set",
