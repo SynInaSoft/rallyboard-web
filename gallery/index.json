@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-11",
+ "updatedAt": "2026-12-14",
  "community": {
   "enabled": false,
   "counts": false,
@@ -1392,6 +1392,48 @@
    "likes": 2,
    "imports": 20,
    "saves": 2
+  },
+  {
+   "id": "def-slide-cover",
+   "title": {
+    "ko": "상대 속공 막기 (센터 1인 블록 + 리베로 연타 커버)",
+    "en": "Stopping the quick (middle solo block + libero covers the tip)",
+    "ja": "相手の速攻を止める (センター1枚ブロック+リベロがフェイントカバー)",
+    "pt": "Parar a bola rápida (bloqueio individual do central + líbero cobre a largada)",
+    "es": "Frenar la rápida (bloqueo individual del central + líbero cubre la finta)",
+    "zh": "阻止对方快攻 (副攻单人拦网 + 自由人保护吊球)",
+    "it": "Fermare il primo tempo (muro singolo del centrale + libero copre il pallonetto)",
+    "pl": "Zatrzymać szybki atak (pojedynczy blok środkowego + libero asekuruje kiwkę)",
+    "fr": "Arrêter la balle rapide (contre individuel du central + libéro couvre la feinte)",
+    "de": "Den Schnellangriff stoppen (Einerblock der Mitte + Libero sichert den Lob)",
+    "sr": "Zaustaviti brzi napad (pojedinačni blok srednjeg + libero pokriva kratku loptu)",
+    "tr": "Rakip hızlı hücumu durdurmak (orta oyuncu tek blok + libero plase karşılar)",
+    "ru": "Остановить быструю атаку (одиночный блок центрального + либеро страхует скидку)"
+   },
+   "desc": {
+    "ko": "상대 센터가 세터 바로 앞에서 속공을 뛰면 우리 센터가 세터 쪽으로 옆걸음해 정면에서 1인 블록을 뜬다. 양쪽 사이드 블로커는 상대 레프트·라이트로 가는 세트를 보고 제자리에 남는다. 블록 바로 뒤 빈 곳은 리베로가 앞으로 나와 연타를 받고, 후위 세터가 침투해 2구를 올린다. 세트가 사이드로 가면 센터가 늦게 따라붙어 2인 블록",
+    "en": "When the opposing middle runs a quick right in front of their setter, our middle side-steps toward the setter and puts up a solo block face to face. Both pin blockers stay home, reading a set to the opposing outside or right side. The libero steps up into the gap right behind the block to cover the tip, and the back-row setter penetrates to take the second ball. If the set goes to a pin, the middle closes late for a double block",
+    "ja": "相手センターがセッターのすぐ前で速攻に入ったら、こちらのセンターはセッター側へサイドステップして正面で1枚ブロック。両サイドのブロッカーは相手レフト・ライトへのトスを見てその場に残る。ブロックのすぐ後ろの空きはリベロが前に出てフェイントを拾い、後衛セッターが侵入して2本目を上げる。トスがサイドに行ったらセンターが遅れて寄って2枚ブロック",
+    "pt": "Quando o central adversário ataca a bola rápida bem à frente do levantador, nosso central dá passos laterais em direção ao levantador e faz bloqueio individual de frente. Os dois bloqueadores das pontas ficam no lugar, lendo a bola para a entrada ou a saída adversária. O líbero avança até o espaço logo atrás do bloqueio para cobrir a largada, e o levantador do fundo infiltra para fazer o segundo toque. Se a bola for para a ponta, o central fecha atrasado para o bloqueio duplo",
+    "es": "Cuando el central rival ataca la rápida justo delante de su colocador, nuestro central se desplaza lateralmente hacia el colocador y hace un bloqueo individual de frente. Los dos bloqueadores de las puntas se quedan en su sitio, leyendo la colocación a la punta o al opuesto rival. El líbero avanza al hueco justo detrás del bloqueo para cubrir la finta, y el colocador zaguero penetra para hacer el segundo toque. Si la colocación va a una punta, el central cierra tarde para el bloqueo doble",
+    "zh": "对方副攻在二传正前方打快攻时，我方副攻向二传一侧横移，正面单人拦网。两侧拦网队员留在原位，观察传给对方主攻或接应的球。拦网正后方的空当由自由人上前保护吊球，后排二传插上传第二球。如果球传到两边，副攻稍晚跟上组成双人拦网",
+    "it": "Quando il centrale avversario attacca il primo tempo proprio davanti al palleggiatore, il nostro centrale si sposta lateralmente verso il palleggiatore e fa un muro singolo di fronte. I due muri laterali restano al loro posto, leggendo l'alzata verso lo schiacciatore o l'opposto avversario. Il libero avanza nello spazio subito dietro il muro per coprire il pallonetto, e il palleggiatore di seconda linea penetra per il secondo tocco. Se l'alzata va su una banda, il centrale chiude in ritardo per il muro a due",
+    "pl": "Gdy środkowy rywala atakuje szybką piłkę tuż przed rozgrywającym, nasz środkowy przesuwa się krokiem dostawnym w stronę rozgrywającego i stawia pojedynczy blok na wprost. Obaj skrzydłowi blokujący zostają na miejscu i czytają wystawę do przyjmującego lub atakującego rywala. Libero wychodzi do przodu w lukę tuż za blokiem, by asekurować kiwkę, a rozgrywający z drugiej linii wbiega na drugie odbicie. Jeśli wystawa idzie na skrzydło, środkowy dołącza później do podwójnego bloku",
+    "fr": "Quand le central adverse attaque la balle rapide juste devant son passeur, notre central se déplace en pas chassés vers le passeur et fait un contre individuel face à lui. Les deux contreurs d'aile restent en place et lisent la passe vers l'attaquant de poste 4 ou l'opposé adverse. Le libéro avance dans l'espace juste derrière le contre pour couvrir la feinte, et le passeur arrière pénètre pour faire la deuxième touche. Si la passe part sur une aile, le central ferme en retard pour un contre à deux",
+    "de": "Wenn die gegnerische Mitte direkt vor ihrem Zuspieler einen Schnellangriff läuft, macht unsere Mitte Seitschritte zum Zuspieler und stellt frontal einen Einerblock. Beide Außenblocker bleiben stehen und lesen den Pass zum gegnerischen Außen oder Diagonal. Der Libero rückt in die Lücke direkt hinter dem Block vor und sichert den Lob, und der Zuspieler aus dem Hinterfeld läuft ein und spielt den zweiten Ball. Geht der Pass nach außen, schließt die Mitte verspätet zum Zweierblock",
+    "sr": "Kada protivnički srednji bloker napada brzu loptu tik ispred svog tehničara, naš srednji bočnim korakom ide ka tehničaru i postavlja pojedinačni blok spreda. Oba bočna blokera ostaju na mestu i čitaju dizanje ka protivničkom primaču ili korektoru. Libero izlazi napred u prazan prostor odmah iza bloka da pokrije kratku loptu, a tehničar iz zadnje linije uleće po drugi dodir. Ako dizanje ode na krilo, srednji kasnije zatvara dvostruki blok",
+    "tr": "Rakip orta oyuncu pasörün hemen önünde hızlı hücuma girdiğinde, bizim orta oyuncu pasöre doğru yan adımla kayar ve karşıdan tek blok yapar. İki kenar blokçu yerinde kalır, rakip smaçöre veya pasör çaprazına gidecek pası okur. Bloğun hemen arkasındaki boşluğa libero öne çıkıp plaseyi karşılar, arka hattaki pasör içeri girip ikinci topu verir. Pas kenara giderse orta oyuncu geç de olsa yetişip çift blok yapar",
+    "ru": "Когда центральный соперника бьёт быструю прямо перед своим связующим, наш центральный приставными шагами смещается к связующему и ставит одиночный блок лицом к лицу. Оба крайних блокирующих остаются на месте и читают передачу на доигровщика или диагонального соперника. Либеро выходит вперёд в зону сразу за блоком, чтобы страховать скидку, а связующий из второй линии выходит на вторую передачу. Если передача уходит на край, центральный с опозданием смыкает двойной блок"
+   },
+   "tags": {
+    "skill": "block",
+    "level": "high",
+    "system": "-"
+   },
+   "author": "RallyBoard",
+   "addedAt": "2026-12-14",
+   "frames": 4,
+   "code": "RB1.eNrFV01r1FAU_SvhuVGcRd5Xvnb9sLhQFLoUF286SSc0nQxJ2rEOA0qLUNCd4MaCBdGNi1IRCvqLmul_8CYvySTpTDrVoJuS95J7z7ln7jv3dYz2kYU7KEIWmh6-jt--UqZv3l1-_6HEX48vL86Uu9OjX1dHZwqenlwo8cX7-PREua_EX77F55_i04_K9MPZ1SEE_fwcnx_dQx3URdYY7bv2aDMSkQ1pnT3Pg33Hc4dDu4csR3ihDYj-jj0IkfVsjFzYRUOmcvhsxx2kK08c2AGsI1vswnoFHsO-GCYJt9xgy7NhY8v3_AA27jjctNUu7Hiia3uwo8Nz4HvJ108eJqHuSzut8wX8VdUOOkAWo-qkMwPXWgPHeIb-eLWGTshcdL01dFoq_WkNnLK54EZr4MYSumusAm62pzuZoT9aILtmlsGx2h74DHtzgerVwtMuWYC92ohNuwZxtBI2a1CdMp6CU8rL4KQ1cLpEs1O1UjltDZw0NLupziuctYbNm1SnEhzzSuG8NXDt5lbHegVbaw27odUxvl53l-GSu3VFOg2KoJ4dutsDeBGOkuNU5m_wyXOYJyJIpgQ89QIxcgfbpZnRYzhxnOggpS6CwB_Bcui7g0h-VU5npn2QkKTZkcApQFGopq7wjeTYj9xe1EcWfNUTYT-ZWVGwByMrjALhbvcjuS4KBBbmsiyI9J-EhU6K_myHBVFvZIFl5YzNWGQ7RK2w2NA28AN9Lotsfi-mgZcVQzNyGiSbDVzjrdEgN9LIQXneGcQwpBp6TY21dcrWb0EDgp1A7NqlXnUYoSmF0I1cP7n5jOWdxxpfu5XI-4g1vnZhkFcF-aIyzOUYr6ZK540csdVU6RCU46-aKo-A2ZS_KE0POTeqqVJnl54uX5RdV_ptlqnsiNILq5lSu5JGlZVR9hLpIrUIMIhJ8YuDvuxP9AVfaE3f7Hhp9K_1xUamI2lLX6LW9c1tkNb0nfmjUdWXN-qby0hq-mY-B7XV9KW1iFxfI1OR1OUtTKIuL88j-LLy5ubL_4O8ObZOqvJqDfLqWems7g7ZIeFqvXvzCKLeUl29pi4xsx9QN27bvPTfq1tYuJaYA_iwGLi7a_C_Z3aJiOwArjx4MvkNKkseKg"
   },
   {
    "id": "atk-pipe",
