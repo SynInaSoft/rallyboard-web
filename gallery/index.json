@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-14",
+ "updatedAt": "2026-12-16",
  "community": {
   "enabled": false,
   "counts": false,
@@ -1392,6 +1392,48 @@
    "likes": 2,
    "imports": 20,
    "saves": 2
+  },
+  {
+   "id": "drill-serve-receive-3",
+   "title": {
+    "ko": "3인 서브 리시브 존 연습 (서버 2명 교대)",
+    "en": "Three-player serve-receive zones (two alternating servers)",
+    "ja": "3人サーブレシーブ ゾーン練習 (サーバー2人交互)",
+    "pt": "Recepção a três por zonas (dois sacadores alternados)",
+    "es": "Recepción de tres por zonas (dos sacadores alternos)",
+    "zh": "三人接发球分区练习（两名发球员轮流）",
+    "it": "Ricezione a tre per zone (due battitori alternati)",
+    "pl": "Przyjęcie zagrywki w trójkę strefami (dwóch zagrywających na zmianę)",
+    "fr": "Réception à trois par zones (deux serveurs en alternance)",
+    "de": "Annahme zu dritt nach Zonen (zwei Aufschläger im Wechsel)",
+    "sr": "Prijem servisa utroje po zonama (dva servera naizmenično)",
+    "tr": "Üç kişilik servis karşılama, bölgeli (iki servisçi sırayla)",
+    "ru": "Приём подачи втроём по зонам (двое подающих по очереди)"
+   },
+   "desc": {
+    "ko": "코트 뒤쪽을 세로 세 구역으로 나눠 한 명씩 맡고, 건너편 서버 2명이 번갈아 서브한다. 자기 구역 공은 \"마이\"를 외치고 받아 네트 앞 세터에게 보내고, 옆 사람은 몸을 돌려 뒤를 받친다. 경계로 오는 공은 누가 받을지 시작 전에 정한다. 세터가 공을 치우면 바로 다음 서브. 10개를 받으면 한 자리씩 돌고, 세터가 거의 움직이지 않고 잡은 공을 센다(중등 목표 10개 중 6개)",
+    "en": "Split the back of the court into three lanes, one passer in each, while two servers across the net take turns. Call \"mine\" for a ball in your lane and pass it to the setter at the net; the neighbors turn and back you up. Agree before you start who takes balls on the line between lanes. Once the setter clears the ball, the next serve comes. Rotate one spot after 10 serves and count the passes the setter catches almost without moving (middle-school goal: 6 of 10)",
+    "ja": "コート後方を縦に3つのゾーンに分けて1人ずつ担当し、反対側のサーバー2人が交互にサーブを打つ。自分のゾーンの球は「オーライ」と声を出して受け、ネット前のセッターへ返す。隣の人は体を向けて後ろをカバーする。境目に来る球は誰が取るか始める前に決めておく。セッターが球をどけたらすぐ次のサーブ。10本受けたら1つずつ場所を回り、セッターがほとんど動かずに取れた本数を数える(中学生の目標10本中6本)",
+    "pt": "Divida o fundo da quadra em três faixas, com um passador em cada uma, enquanto dois sacadores do outro lado se alternam. Na bola da sua faixa, grite \"minha\" e passe para o levantador na rede; os vizinhos se viram e fazem a cobertura. Combinem antes quem pega a bola que cai entre duas faixas. Quando o levantador tira a bola, vem o próximo saque. A cada 10 saques, todos giram uma posição. Conte os passes que o levantador pega quase sem se mover (meta para 11 a 14 anos: 6 de 10)",
+    "es": "Divide el fondo de la pista en tres franjas, con un receptor en cada una, mientras dos sacadores al otro lado se alternan. Si el balón va a tu franja, grita \"mía\" y pásalo al colocador en la red; los compañeros de al lado se giran y cubren por detrás. Acordad antes de empezar quién toma los balones entre dos franjas. Cuando el colocador aparta el balón, llega el siguiente saque. Cada 10 saques se rota un puesto. Cuenta los pases que el colocador atrapa casi sin moverse (meta de 12 a 14 años: 6 de 10)",
+    "zh": "把后场纵向分成三个区，每人负责一区，对面两名发球员轮流发球。球到自己的区就喊“我的”，接起后传给网前的二传；旁边的人转身在后面保护。落在分界线上的球由谁接，开始前先说好。二传把球拿开后马上发下一球。接满10个球轮换一个位置，数一数二传几乎不用移动就能接住的球（初中目标：10个中6个）",
+    "it": "Dividi il fondo campo in tre corsie, un ricevitore per ciascuna, mentre due battitori dall’altra parte si alternano. Sulla palla nella tua corsia chiama \"mia\" e passala al palleggiatore a rete; i vicini si girano e coprono dietro. Decidete prima di iniziare chi prende le palle tra due corsie. Appena il palleggiatore toglie la palla, parte la battuta successiva. Ogni 10 battute si ruota di un posto. Conta le ricezioni che il palleggiatore prende quasi senza muoversi (obiettivo scuola media: 6 su 10)",
+    "pl": "Podziel tył boiska na trzy pasy, w każdym jeden przyjmujący, a dwóch zagrywających po drugiej stronie serwuje na zmianę. Przy piłce w swoim pasie wołaj „moja” i dograj ją do rozgrywającego przy siatce; sąsiedzi odwracają się i asekurują z tyłu. Przed startem ustalcie, kto bierze piłki między pasami. Gdy rozgrywający odłoży piłkę, od razu leci następna zagrywka. Po 10 zagrywkach zmiana o jedno miejsce. Liczcie przyjęcia, które rozgrywający łapie prawie bez ruchu (cel dla wieku 12–14 lat: 6 z 10)",
+    "fr": "Partagez le fond du terrain en trois couloirs, un réceptionneur dans chacun, pendant que deux serveurs en face alternent. Sur un ballon dans votre couloir, annoncez « j’ai » et passez-le au passeur au filet ; les voisins se tournent et couvrent derrière. Décidez avant de commencer qui prend les ballons entre deux couloirs. Dès que le passeur a écarté le ballon, le service suivant part. Tous les 10 services, on tourne d’une place. Comptez les réceptions que le passeur attrape presque sans bouger (objectif collège : 6 sur 10)",
+    "de": "Teilt das Hinterfeld in drei Längsbahnen mit je einer Annahmeperson, während zwei Aufschläger gegenüber abwechselnd servieren. Bei einem Ball in deiner Bahn rufst du „Ich“ und spielst ihn zum Zuspieler am Netz; die Nachbarn drehen sich mit und sichern dahinter ab. Klärt vor dem Start, wer Bälle zwischen zwei Bahnen nimmt. Sobald der Zuspieler den Ball weggelegt hat, kommt der nächste Aufschlag. Nach 10 Aufschlägen rückt jeder einen Platz weiter. Zählt die Annahmen, die der Zuspieler fast ohne Bewegung fängt (Ziel für 12- bis 14-Jährige: 6 von 10)",
+    "sr": "Podelite zadnji deo terena na tri uzdužne trake, u svakoj po jedan primač, dok dva servera sa druge strane serviraju naizmenično. Za loptu u svojoj traci vikni „moja“ i dodaj je tehničaru na mreži; susedi se okreću i pokrivaju iza. Pre početka se dogovorite ko uzima lopte između dve trake. Čim tehničar skloni loptu, ide sledeći servis. Posle 10 servisa svi se pomeraju za jedno mesto. Brojte prijeme koje tehničar uhvati skoro bez kretanja (cilj za uzrast 12–14 godina: 6 od 10)",
+    "tr": "Arka sahayı boyuna üç bölgeye ayırın, her bölgede bir karşılayıcı dursun; karşıdaki iki servisçi sırayla servis atsın. Kendi bölgene gelen topta \"benim\" diye seslen ve topu filedeki pasöre gönder; yandakiler dönüp arkayı kapatır. İki bölgenin arasına gelen topu kimin alacağını başlamadan kararlaştırın. Pasör topu kenara koyunca hemen sonraki servis gelir. 10 serviste bir herkes bir yer kayar. Pasörün neredeyse hiç kıpırdamadan tuttuğu topları sayın (ortaokul hedefi: 10 topta 6)",
+    "ru": "Разделите заднюю часть площадки на три продольные зоны, в каждой по одному принимающему, а двое подающих напротив подают по очереди. Если мяч летит в твою зону, крикни «мой» и доведи его до связующего у сетки; соседи разворачиваются и страхуют сзади. До начала договоритесь, кто берёт мячи между зонами. Как только связующий убрал мяч, идёт следующая подача. После 10 подач все сдвигаются на одно место. Считайте приёмы, которые связующий ловит почти не двигаясь (цель для 12–14 лет: 6 из 10)"
+   },
+   "tags": {
+    "skill": "drill",
+    "level": "middle",
+    "system": "-"
+   },
+   "author": "RallyBoard",
+   "addedAt": "2026-12-16",
+   "frames": 4,
+   "code": "RB1.eNrVVr1y00AQfhXP0cCMC-n-9NOZhLxASobibJ_smyiSR1JijMczFKGBFHQ0UNCkYCgYhszkmbAfgj3dWZacOA4gChrP3e7dft-3p931HJ2j0O2iAoWIrD7ddFYXH5c3l53l1dfVu3K1-vyjs_rwbfX2uvNYO79fdPDyy5vOz-v3y8vXT1AX9VE4R-dKTo8LUUgIFJ3FMdijWE0mcojCSMS5BIz0RCY5Cp_PkQIrmlDswbETlZS7WMxkBvtCilPY92CZj8VEBxyobBBLMAzSOM3A8ChigXT6YIlFX8ZgcWGdpbE-rS-qV7LU9RJ-HaeLZijkrrPobqD91qDxTmiMLTRhdeigNWiyE5rQu1QTpzVouoE-3sa2GacN2cTdjf30XmzS93HEa9hs92PbjLsNZNwaMt_91sEt5D4lZIPcF2VVVHeGMlejBBz5VOe1Rp7hegj6OyHWLCDEC6hMkel6g9UwE1OVjGrVN4TX0WmYldJjlWjhk1QlhTmk-XAbjJTfUM3iMUfHr_J0xI_cZ7qYp2pYjOEGIIp8rIu_yM6g9vMiE2o0Lsy-kgck-B4S2N8msba0SMLbkBBZlk5vp8L1S0x_TSIwe-Y1OXCnx456f8TB38cB-16TAybYkAhYWySC_YmwmD5bs_CYqXbGm89xcEjo4Z0s7EDYSYM6e3NBDSh3qmQEhhj18N_RgMtRJk5lrVYiSt2SQq4KleoZNjfTK5zfmjBmthhHo_-bzm8cje5s-rJ11FunaZoWo9bYTEuzELW2YxpO87zuJaaLNM-DfVFlHPThe_TZKxxvyXNtIXLP2ZJX6f5X8gJmv3znYfLIf_Z8VSD-wPej9wkkli5nWwLXDoq3BLqscaN9gRTXA9UFElbldqGLUSTq9AD-StpJVsgM5ra7WPwCECAD0w"
   },
   {
    "id": "def-slide-cover",
