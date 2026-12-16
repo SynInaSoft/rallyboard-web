@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-16",
+ "updatedAt": "2026-12-17",
  "community": {
   "enabled": false,
   "counts": false,
@@ -24,6 +24,51 @@
   "Smxfbletzff"
  ],
  "items": [
+  {
+   "id": "c-Smxq3r4xpl0",
+   "subId": "Smxq3r4xpl0",
+   "src": "coach",
+   "title": {
+    "ko": "2반 4강",
+    "en": "2반 4강",
+    "ja": "2반 4강",
+    "pt": "2반 4강",
+    "es": "2반 4강",
+    "zh": "2반 4강",
+    "it": "2반 4강",
+    "pl": "2반 4강",
+    "fr": "2반 4강",
+    "de": "2반 4강",
+    "sr": "2반 4강",
+    "tr": "2반 4강",
+    "ru": "2반 4강"
+   },
+   "desc": {
+    "ko": "한 팀 10명이 네트 앞 3명, 가운데 3명, 뒤 4명으로 선 정지 대형(장면 없음)",
+    "en": "Ten players on one side, one still frame: three at the net, three in the middle, four at the back",
+    "ja": "片方のチーム10人の静止配置:ネット前3人、中央3人、後方4人",
+    "pt": "Dez jogadores de um lado, uma imagem parada: três na rede, três no meio e quatro no fundo",
+    "es": "Diez jugadores en un lado, una imagen fija: tres en la red, tres en el medio y cuatro al fondo",
+    "zh": "一方10人的静止站位:网前3人,中间3人,后排4人",
+    "it": "Dieci giocatori su un lato, un fotogramma fisso: tre a rete, tre al centro e quattro in fondo",
+    "pl": "Dziesięciu graczy po jednej stronie, jedna klatka: trzech przy siatce, trzech w środku, czterech z tyłu",
+    "fr": "Dix joueurs d’un côté, une image fixe : trois au filet, trois au milieu et quatre au fond",
+    "de": "Zehn Spieler auf einer Seite als Standbild: drei am Netz, drei in der Mitte, vier hinten",
+    "sr": "Deset igrača na jednoj strani, jedan kadar: tri na mreži, tri u sredini, četiri pozadi",
+    "tr": "Bir tarafta on oyuncu, tek kare: file önünde üç, ortada üç, arkada dört kişi",
+    "ru": "Десять игроков на одной стороне, один кадр: трое у сетки, трое в середине, четверо сзади"
+   },
+   "tags": {
+    "skill": "-",
+    "level": "middle",
+    "system": "-"
+   },
+   "author": "",
+   "team": "",
+   "addedAt": "2026-12-17",
+   "frames": 0,
+   "code": "RB1.eNq91M1O4zAQAOBXQcM1sjJ2HNu57a7EC3BcrVamuODWaVI32x-qPgYSj8FzwUswSUO6hxwDt_E4znwa_xxhCwUm0EAB_P315Sp7e32GBO6gOMLWu91tYxtHk_N_IVB-Hnxdu3so5jZsHK2rlm61geL3ETxlYan533K_FotDXCghaMXSr9qJOtiDizRunC1p_IPCzaOt23_PfJwFR4lZFapIiWtU4ib_SZlg71ygDIV7KLRmSiZwgCJPMyZ1ArEK7R_glAwAMQBQpFMDFMu6-pmUjONo_ezSAMUnrs-RAKYTSC2ZUKMCeRFInLoDnBnRARSmTIpRQD4ApJy8BUqzXPcCwXQ-KlCDwJgv2IO28f0pMNkoQHeAkFd7bfIpBZ-1aJ1_ct3lJZTgGcPehCyV_0nMWaL8Abn4DoliWvSX1DBlLhSTdpRyt1aI6ddTUHGG5_uqUtopdaEgnjeo3rgHifwb2iINM6Y_tvR25Kc_9Mra2L6dFN1Hu_Orh37UuH3Th_NoS9fHduXLX_QAD19FEuLp9AHem6Fr"
+  },
   {
    "id": "c-Smxfz9ngitm",
    "subId": "Smxfz9ngitm",
