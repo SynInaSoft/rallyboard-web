@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-17",
+ "updatedAt": "2026-12-18",
  "community": {
   "enabled": false,
   "counts": false,
@@ -24,6 +24,51 @@
   "Smxfbletzff"
  ],
  "items": [
+  {
+   "id": "c-Smxre7bvgr1",
+   "subId": "Smxre7bvgr1",
+   "src": "coach",
+   "title": {
+    "ko": "plan1",
+    "en": "plan1",
+    "ja": "plan1",
+    "pt": "plan1",
+    "es": "plan1",
+    "zh": "plan1",
+    "it": "plan1",
+    "pl": "plan1",
+    "fr": "plan1",
+    "de": "plan1",
+    "sr": "plan1",
+    "tr": "plan1",
+    "ru": "plan1"
+   },
+   "desc": {
+    "ko": "공격 전개 2장면: 양 팀 코트 안 4명씩, 아래 팀은 뒤쪽 3명이 앞으로 나와 4명이 네트 쪽에 선다",
+    "en": "Attack build-up in 2 steps: four players per side on court, the bottom team's three back players move up so all four stand near the net",
+    "ja": "攻撃展開(2場面):両チームともコート内に4人、下のチームは後ろの3人が前に出て4人がネット側に並ぶ",
+    "pt": "Construção de ataque em 2 passos: quatro jogadores por lado em quadra, os três de trás da equipe de baixo avançam e os quatro ficam perto da rede",
+    "es": "Construcción de ataque en 2 pasos: cuatro jugadores por lado en la pista, los tres de atrás del equipo de abajo avanzan y los cuatro quedan cerca de la red",
+    "zh": "进攻组织(2个场面):双方场内各4人,下方一队后排3人上前,4人都站到网前",
+    "it": "Costruzione d'attacco in 2 passi: quattro giocatori per lato in campo, i tre dietro della squadra in basso avanzano e tutti e quattro stanno vicino alla rete",
+    "pl": "Budowanie ataku w 2 krokach: po czterech graczy na boisku z każdej strony, trzech z tyłu dolnej drużyny wychodzi do przodu i cała czwórka staje przy siatce",
+    "fr": "Construction d'attaque en 2 étapes : quatre joueurs par équipe sur le terrain, les trois joueurs arrière de l'équipe du bas montent et les quatre se placent près du filet",
+    "de": "Angriffsaufbau in 2 Schritten: je vier Spieler pro Seite im Feld, die drei hinteren der unteren Mannschaft rücken vor, sodass alle vier am Netz stehen",
+    "sr": "Organizacija napada u 2 koraka: po četiri igrača na terenu sa svake strane, tri zadnja igrača donje ekipe izlaze napred i sva četvorica stoje kod mreže",
+    "tr": "2 adımda hücum kurulumu: her tarafta sahada dört oyuncu, alttaki takımın arkadaki üç oyuncusu öne çıkar ve dördü de fileye yakın durur",
+    "ru": "Построение атаки в 2 шага: по четыре игрока на площадке с каждой стороны, трое задних нижней команды выходят вперёд, и все четверо стоят у сетки"
+   },
+   "tags": {
+    "skill": "attack",
+    "level": "elem",
+    "system": "-"
+   },
+   "author": "",
+   "team": "",
+   "addedAt": "2026-12-18",
+   "frames": 2,
+   "code": "RB1.eNrtV9ty2jAQ_Rf1lWp0X4m3pDP9gT52Oh0HROPEMYwhCQnDv3dtycZgnKapmqe8yWKls5ezZ8WOPJApn5ANmZJVkZWcTMgVme7IQ-4fv22yjccfFvdFgfuLIl-t_JxMF1mx9nhmeevLNZl-35Ecd8mtkT_vttV8e1-uFFg8cZuX83Dxk6_we-OzO_y-wOX6OlvVd8_yalZ43Jgti2WFG584yK_mEneK7MoXuCNwvSVTqRg1bkKeyFSBoWpCqmVRX0H2k84D1XnAjUntgQBNefBAs8aDdf7sm_ydcUV3rmgpkrkigyufMRkgQzK0pUL2gE0HDIonA1YBmDtFbUyBoPp86HAInbtkHvDoAWMNbuSBNmddsJ0LLJkDJuZeGupi7rEM2vVgXQcruB4HvuwB3_hq7Z_6wHChLsSZyOui85B8yZCKvaID64Cl4cmAI_HBURtwOXdHZAN-wHXpcGVbatc2nJQSY-8Biw7YgkkGHFkuuaXMxIgZVb0SQ0_kLCQD1lFisKmYjMDQQ1W9PLtkqC2jlaZWN6gCLDVq_wPHQFbV4o6reZU95uWv-LXx201cLqrszvcngG1Ez-ubXNRXr5brfJMv6yGxG4wH3Dqj6vvJQMWjoQBqgo-ggbJgeSyywfKMNg5UMVha1VbZ4NKYxvBYvIKhwJaPZTFOtFf2NSZCD6VhIAoHJ096edDFwXLYfIO2C4ZnumXQJzGXQ3oPiB0DP-HjgIltNKcE2h-4a5vUezMzN4KlpsXpTE7AitMRN8qKwST6YMUfWYGqkZX53Rd8Sx4JR3Pe8_V1yW2tbyUqS61veVbWQ2igNBDS95yLXHH7SlIZR6V6jdZgolTIrkF-qSSsavUDgNoXlIYbygOngFkK6h05hVVvqz9KJymCjRBsnEji-J6zFGptGHujqoQInperB948tVISQHDePCxrQ1QDYVIMGywYxCuxJcdlRTLVdhduUsk_KDBCgQbZswfIJLjkFBAUbKwXTn9IQQHA3MfJwqh14xRAcBnBbWf5ThRAxWNhYBhO1fhkkVpTF1IpNfrxwmTBaSXiZDECD41zAsFtsLSxOm_ghQzDRPLMSPMfeMFUJw0h6n_nRWz4WhqseEEaoPVS1yrxrryQmkIQMIeBwTgvJCqmjLXBpRrnhcI5G67kkqE8jvNCCcpFAMeXOv-7N8e--dtS4R8kzMV-_xv5NVSD"
+  },
   {
    "id": "c-Smxq3r4xpl0",
    "subId": "Smxq3r4xpl0",
