@@ -1484,6 +1484,48 @@
    "saves": 2
   },
   {
+   "id": "atk-62-right",
+   "title": {
+    "ko": "6-2 라이트 공격 (전위 공격수 3명, 백토스)",
+    "en": "6-2 right-side attack (three front-row hitters, back set)",
+    "ja": "6-2 ライト攻撃 (前衛アタッカー3人、バックトス)",
+    "pt": "6-2 ataque pela saída (três atacantes na rede, levantamento de costas)",
+    "es": "6-2 ataque por la derecha (tres atacantes delanteros, colocación de espaldas)",
+    "zh": "6-2 右侧进攻 (前排三名攻手，背传)",
+    "it": "6-2 attacco da destra (tre attaccanti di prima linea, alzata dietro)",
+    "pl": "6-2 atak z prawego skrzydła (trzech atakujących z przodu, wystawa za głowę)",
+    "fr": "6-2 attaque à l’aile droite (trois attaquants avant, passe arrière)",
+    "de": "6-2 Angriff über rechts (drei Angreifer vorne, Zuspiel über Kopf)",
+    "sr": "6-2 napad sa desne strane (tri napadača napred, dizanje iza glave)",
+    "tr": "6-2 sağdan hücum (önde üç hücumcu, geriye pas)",
+    "ru": "6-2 атака справа (три нападающих на первой линии, передача назад)"
+   },
+   "desc": {
+    "ko": "6-2는 후위 세터가 토스해서 전위 3명이 모두 공격수가 된다. 세터가 6번(가운데 뒤) 자리일 때, 리베로가 받으면 세터는 네트로 붙고 센터는 세터 앞에서 먼저 떠 상대 센터 블로커를 묶는다. 레프트도 함께 들어가면 라이트 앞에는 블로커가 한 명만 남고, 세터는 등 뒤로 토스한다. 전위 세터(S2)가 라이트 공격수를 맡는다. 토스한 후위 세터는 블로킹에 들어가지 않는다. 1장면은 겹침 없는 배치",
+    "en": "In a 6-2 the back-row setter sets, so all three front-row players can attack. Here the setter starts in zone 6 (middle back). When the libero passes, the setter moves up to the net and the middle jumps first in front of the setter to hold the opposing middle blocker. With the left side approaching too, only one blocker is left on the right, and the setter sets it backward. The front-row setter (S2) plays as the right-side hitter. The back-row setter must not join the block. Frame 1 is overlap-legal",
+    "ja": "6-2では後衛のセッターがトスを上げるので、前衛3人全員が攻撃できる。セッターが6番(中央後ろ)の時、リベロが受けたらセッターはネット際へ上がり、センターがセッターの前で先に跳んで相手センターブロッカーを引きつける。レフトも助走に入ればライト側のブロッカーは1人だけになり、セッターは背中側へトスを上げる。前衛セッター(S2)がライトのアタッカーを務める。後衛のセッターはブロックに参加しない。コマ1は反則のない配置",
+    "pt": "No 6-2 quem levanta é o levantador do fundo, então os três jogadores da rede podem atacar. Aqui ele começa na posição 6 (meio do fundo). Quando o líbero passa, o levantador sobe para a rede e o central salta primeiro à sua frente para prender o bloqueador central adversário. Com a entrada também na corrida, sobra só um bloqueador na saída, e o levantador levanta de costas. O levantador da rede (S2) joga como atacante de saída. O levantador do fundo não pode participar do bloqueio. Quadro 1 sem inversão",
+    "es": "En el 6-2 coloca el colocador zaguero, así que los tres delanteros pueden atacar. Aquí empieza en zona 6 (centro atrás). Cuando el líbero recibe, el colocador sube a la red y el central salta primero delante de él para fijar al bloqueador central rival. Si la punta también entra a la carrera, a la derecha queda un solo bloqueador y el colocador coloca de espaldas. El colocador delantero (S2) hace de atacante derecho. El colocador zaguero no puede participar en el bloqueo. Cuadro 1 sin falta de posición",
+    "zh": "6-2由后排二传传球，所以前排三人都能进攻。这里二传从6号位（后排中间）出发。自由人接起一传后，二传上到网前，副攻在二传身前先起跳，牵制对方副攻拦网。左侧攻手也同时助跑，右侧就只剩一名拦网队员，二传向身后背传。前排二传（S2）担任右侧攻手。后排二传不能参加拦网。第1帧站位无越位",
+    "it": "Nel 6-2 alza il palleggiatore di seconda linea, quindi i tre giocatori di prima linea possono attaccare. Qui parte dalla zona 6 (centro dietro). Quando il libero riceve, il palleggiatore sale a rete e il centrale salta per primo davanti a lui per bloccare il centrale avversario a muro. Con anche la banda in rincorsa, a destra resta un solo muro e il palleggiatore alza dietro. Il palleggiatore di prima linea (S2) fa l’attaccante di destra. Il palleggiatore di seconda linea non può partecipare al muro. Fotogramma 1 senza fallo di posizione",
+    "pl": "W systemie 6-2 wystawia rozgrywający z tylnej linii, więc atakować może cała trójka z przodu. Tutaj zaczyna w strefie 6 (środek z tyłu). Gdy libero przyjmie, rozgrywający podchodzi do siatki, a środkowy wyskakuje pierwszy tuż przed nim i wiąże środkowego rywali w bloku. Gdy nabiega też lewe skrzydło, po prawej zostaje jeden blokujący, a rozgrywający wystawia za głowę. Rozgrywający z przodu (S2) gra jako atakujący z prawej. Rozgrywający z tylnej linii nie może brać udziału w bloku. Klatka 1 bez błędu ustawienia",
+    "fr": "En 6-2, c’est le passeur arrière qui passe, donc les trois joueurs avant peuvent attaquer. Ici, il part de la zone 6 (arrière centre). Quand le libéro réceptionne, le passeur monte au filet et le central saute en premier devant lui pour fixer le contreur central adverse. Avec l’aile gauche aussi en course d’élan, il ne reste qu’un contreur à droite et le passeur fait une passe arrière. Le passeur avant (S2) joue attaquant à l’aile droite. Le passeur arrière ne peut pas participer au contre. Image 1 sans faute de position",
+    "de": "Im 6-2 spielt der hintere Zuspieler zu, deshalb können alle drei Vorderspieler angreifen. Hier startet er auf Position 6 (hinten Mitte). Nimmt der Libero an, läuft der Zuspieler ans Netz, und die Mitte springt direkt vor ihm zuerst ab und bindet den gegnerischen Mittelblocker. Läuft auch links an, bleibt rechts nur ein Blocker, und der Zuspieler spielt über Kopf nach hinten. Der vordere Zuspieler (S2) übernimmt den Angriff rechts. Der hintere Zuspieler darf sich nicht am Block beteiligen. Bild 1 ohne Aufstellungsfehler",
+    "sr": "U sistemu 6-2 diže tehničar iz zadnje linije, pa sva tri igrača napred mogu da napadaju. Ovde kreće iz zone 6 (sredina pozadi). Kad libero primi, tehničar izlazi na mrežu, a srednji skače prvi ispred njega i vezuje protivničkog srednjeg blokera. Kad i levo krilo krene u zalet, desno ostaje samo jedan bloker, a tehničar diže iza glave. Tehničar napred (S2) igra kao napadač sa desne strane. Tehničar iz zadnje linije ne sme da učestvuje u bloku. Kadar 1 bez greške u postavci",
+    "tr": "6-2'de pası arka pasör verir, bu yüzden öndeki üç oyuncu da hücum edebilir. Burada pasör 6 numaradan (orta arka) başlar. Libero karşılayınca pasör fileye çıkar, orta oyuncu pasörün önünde ilk sıçrayıp rakip orta bloğu üstüne çeker. Sol taraf da koşuya girince sağda tek blokçu kalır ve pasör geriye pas atar. Ön pasör (S2) sağdan hücum eder. Arka pasör bloğa katılamaz. Kare 1 rotasyon hatası yok",
+    "ru": "В схеме 6-2 передачу отдаёт связующий задней линии, поэтому атаковать могут все трое игроков первой линии. Здесь он начинает в зоне 6 (сзади в центре). Когда либеро принял, связующий выходит к сетке, а центральный первым прыгает перед ним и связывает центрального блокирующего соперника. Если разбегается и левый край, справа остаётся один блокирующий, и связующий отдаёт передачу назад за голову. Связующий первой линии (S2) играет нападающим справа. Связующему задней линии нельзя участвовать в блоке. Кадр 1 без нарушения расстановки"
+   },
+   "tags": {
+    "skill": "attack",
+    "level": "high",
+    "system": "6-2"
+   },
+   "author": "RallyBoard",
+   "addedAt": "2026-12-18",
+   "frames": 4,
+   "code": "RB1.eNrNV0tv00AQ_ivRcgEpSN6nH7c-iDiAOPSIenASp7HqJpHtNpQot4JQfwEHKvXABU48JQ78ojb9D4yza2e9ebi0RuKWnfHu9823szOTCTpBHm6iFHlIPCaN64vfs4sfN-e_Glfff159-9R4OLs8m304U8vZu_cNev35TbNx_eXrzdvL2fnHR6iJ2siboJMwGO-lfhrAUb3jKAJ7LwpHo6CLvJ4fJQGgDA-DQYK8lxMUghWNGOPw2WE4mK8i_zSIYZ0G_hGst-Bn0vdH2YGdMO5EARg6w2gYg-FBj7uB1QZL5LeDCCw2_I6HUfb1i6fZ1vB1MI_tFfIo4010ijxB-LS5ABe1gWO8QH--baILic6JpaPbtaGTBfiegU0UNqNEx3Zqw3Y2yO5YUnWrFLdbGzZfYD8z47YUNtexuVXfjW_QnCrNnRI2Xo-9vRGbth3SE6uxDWhXRo31NOesNmCyFhgrvSktQfPaoOlaaEJWQovaoNlaaMpWQtPaoHklNC4nOKkNWlQKrkO3GdfqWduf1_9iUzdIwoMBOJJx9oYWiQon7EP_8OOsK8CvbuyPw8GB1iO6jGclJj2d8_bjeDiG5WgYDlL5VXaYfG_2nE6WjK5TlPt9LUZhbfFW9s7HYTftAzoA-kk_61BpfAwNKkljPzzop3JdBAcc3CoOxCISU6ZCZrElCyaDLFi0dnYp213JQvXJtTSEVUlD1VzGcjGorSxuWYyWaOEn9t1o4CoalKv7JYUaKl-ZuDWNijsRpIqFo_quk5PQGnFdUtDKG1GpzrCT34hQFovUlhis8kaEzE_qFjei5MH4nvkJm3uxfxRor7YH1zynkIRpOMxmvomc9rzJ0jwmJzHl0EclOSRJR2mOkROMdOgzhpwu1AZ9AJCtXzn07iz7snRovVN2TWkudTbZ09RBxHAUQTDDQQ0HzjkR4yjpmNfSEicwT4vbBm3FnbRVgXBFq9A238Fsq6ytylMubq2tXn10bXMRi8j_C3WLOIhT1te-jb55xokisVTw3NTXVkltmfrmdm7oi3NeS_qWX8F99FXPgDr_UN-cLjb0dTbpm7cOtqQvWRTSkr5CSAcxaoOaC9hS_ubCO4a-1MpfAv9bfdXbWeirwljWVxiOu-ubB05dAfpCGfYH4dEO_OlW01QaxDD44en0D7TiYo4"
+  },
+  {
    "id": "drill-serve-receive-3",
    "title": {
     "ko": "3인 서브 리시브 존 연습 (서버 2명 교대)",
