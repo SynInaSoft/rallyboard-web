@@ -1574,6 +1574,48 @@
    "saves": 2
   },
   {
+   "id": "def-rotation",
+   "title": {
+    "ko": "로테이션 수비 (라인 수비수가 앞으로, 연타 대비)",
+    "en": "Rotation defense (line defender moves up for the tip)",
+    "ja": "ローテーション守備 (ストレート側の後衛が前へ、フェイント対策)",
+    "pt": "Defesa em rotação (defensor da paralela avança para a largada)",
+    "es": "Defensa en rotación (el defensor de línea avanza para la finta)",
+    "zh": "轮转防守 (直线防守队员上前，防吊球)",
+    "it": "Difesa a rotazione (il difensore in parallela avanza sul pallonetto)",
+    "pl": "Obrona rotacyjna (obrońca linii wychodzi do przodu na kiwkę)",
+    "fr": "Défense en rotation (le défenseur de ligne avance sur la feinte)",
+    "de": "Rotationsabwehr (Linienverteidiger rückt für den Lob vor)",
+    "sr": "Rotaciona odbrana (odbrambeni igrač na paraleli izlazi napred na kratku loptu)",
+    "tr": "Rotasyon savunması (çizgi savunmacısı plase için öne çıkar)",
+    "ru": "Защита с ротацией (защитник на линии выходит вперёд под скидку)"
+   },
+   "desc": {
+    "ko": "상대 레프트가 블록 뒤로 연타를 자주 넣을 때 쓰는 수비. 세트가 레프트로 뜨면 라인 수비수(S1)가 어택라인까지 올라와 블록 바로 뒤를 맡는다. 비는 라인 뒤쪽은 리베로가, 깊은 대각은 왼쪽 후위(OH8)가 한 칸씩 돌아 채우고, 블록에 안 들어간 OH7은 네트에서 빠져 짧은 대각을 본다. 라인 수비수가 앞으로 나오므로 라인 강타는 OP가 블록으로 막아야 한다. 세터가 연타를 받으면 2구는 OP가 올린다. 약한 곳은 후위 가운데로 오는 깊은 공",
+    "en": "Use this when the opposing outside hitter keeps tipping over the block. Once the set goes outside, the line defender (S1) moves up to the attack line and covers the space right behind the block. The libero rotates to the deep line, the left back (OH8) rotates to the deep cross, and OH7, who is not blocking, drops off the net for the sharp cross. With the line defender up, the OP has to take away the hard line shot with the block. If the setter digs the tip, the OP sets the second ball. The weak spot is a deep ball to the middle of the back row",
+    "ja": "相手レフトがブロックの後ろへフェイントをよく落とす時の守備。トスがレフトに上がったら、ストレート側の後衛(S1)がアタックラインまで上がり、ブロックのすぐ後ろを守る。空いたストレートの奥はリベロ、クロスの奥は左の後衛(OH8)が1つずつ回って埋め、ブロックに入らないOH7はネットから離れて鋭いクロスを見る。ストレート側の後衛が前に出るので、ストレートの強打はOPがブロックで止める。セッターがフェイントを拾ったら2本目はOPが上げる。弱点は後衛中央への深いボール",
+    "pt": "Use quando o ponteiro adversário larga muitas bolas atrás do bloqueio. Quando o levantamento vai para a entrada, o defensor da paralela (S1) avança até a linha de ataque e cobre o espaço logo atrás do bloqueio. O líbero gira para o fundo da paralela, o defensor da esquerda (OH8) gira para o fundo da diagonal, e o OH7, que não bloqueia, sai da rede para a diagonal curta. Com o defensor da paralela à frente, o oposto precisa fechar o ataque forte na paralela com o bloqueio. Se o levantador defende a largada, o oposto faz o segundo toque. O ponto fraco é a bola funda no meio da quadra",
+    "es": "Úsala cuando la punta rival tira muchas fintas por detrás del bloqueo. Cuando la colocación va a la punta, el defensor de línea (S1) avanza hasta la línea de ataque y cubre el espacio justo detrás del bloqueo. El líbero rota al fondo de la línea, el zaguero izquierdo (OH8) rota al fondo de la diagonal, y OH7, que no bloquea, se separa de la red para la diagonal corta. Con el defensor de línea adelantado, el opuesto tiene que cerrar con el bloqueo el remate fuerte por la línea. Si el colocador defiende la finta, el opuesto coloca el segundo balón. El punto débil es el balón profundo al centro del fondo",
+    "zh": "对方主攻经常往拦网身后吊球时使用。球传到4号位后，直线防守队员(S1)上到进攻线，负责拦网正后方。空出的直线后场由自由人补上，斜线深处由左后排(OH8)补上，各转一个位置。不拦网的OH7离开网前，防小斜线。直线防守队员上前后，直线重扣要靠接应(OP)拦网封住。二传防起吊球时，第二球由接应传。弱点是打到后场中间的深球",
+    "it": "Da usare quando la banda avversaria piazza spesso il pallonetto dietro il muro. Quando l'alzata va in banda, il difensore in parallela (S1) sale fino alla linea d'attacco e copre lo spazio subito dietro il muro. Il libero ruota in fondo alla parallela, il difensore di sinistra (OH8) ruota in fondo alla diagonale e OH7, che non mura, si stacca da rete per la diagonale stretta. Con il difensore in parallela avanzato, l'opposto deve chiudere a muro l'attacco forte in parallela. Se il palleggiatore difende il pallonetto, il secondo tocco è dell'opposto. Il punto debole è la palla profonda al centro della seconda linea",
+    "pl": "Na sytuacje, gdy lewe skrzydło rywali często kiwa za blok. Gdy wystawa idzie na skrzydło, obrońca linii (S1) wychodzi do linii ataku i pilnuje miejsca tuż za blokiem. Libero przesuwa się w głąb linii, lewy obrońca (OH8) w głąb skosu, a OH7, który nie blokuje, odchodzi od siatki na krótki skos. Obrońca linii stoi z przodu, więc mocny atak po linii musi zamknąć blokiem atakujący (OP). Gdy kiwkę broni rozgrywający, drugą piłkę wystawia atakujący. Słaby punkt to głęboka piłka w środek tylnej strefy",
+    "fr": "À utiliser quand l'aile gauche adverse feinte souvent derrière le contre. Dès que la passe part à l'aile, le défenseur de ligne (S1) monte jusqu'à la ligne d'attaque et couvre l'espace juste derrière le contre. Le libéro tourne vers le fond de la ligne, l'arrière gauche (OH8) vers le fond de la diagonale, et OH7, qui ne contre pas, décroche du filet pour la petite diagonale. Comme le défenseur de ligne est avancé, l'opposé doit fermer au contre l'attaque puissante sur la ligne. Si le passeur défend la feinte, l'opposé fait la deuxième touche. Le point faible est le ballon profond au centre de la zone arrière",
+    "de": "Für Gegner, deren Außenangreifer oft hinter den Block lobt. Geht der Pass nach außen, rückt der Linienverteidiger (S1) bis zur Angriffslinie vor und deckt den Raum direkt hinter dem Block. Der Libero rotiert tief auf die Linie, der linke Hinterspieler (OH8) tief in die Diagonale, und OH7, der nicht blockt, löst sich vom Netz für die kurze Diagonale. Weil der Linienverteidiger vorne steht, muss der Diagonalangreifer den harten Linienschlag mit dem Block abdecken. Wehrt der Zuspieler den Lob ab, spielt der Diagonalangreifer den zweiten Ball. Schwachstelle ist der tiefe Ball in die Mitte des Hinterfelds",
+    "sr": "Za situacije kad levo krilo protivnika često spušta kratke lopte iza bloka. Kad dizanje ode na krilo, odbrambeni igrač na paraleli (S1) izlazi do linije napada i pokriva prostor odmah iza bloka. Libero se pomera u dubinu paralele, levi igrač zadnje linije (OH8) u dubinu dijagonale, a OH7, koji ne blokira, odvaja se od mreže za kratku dijagonalu. Pošto je igrač na paraleli napred, korektor mora blokom da zatvori jak udarac po paraleli. Ako tehničar odbrani kratku loptu, drugi dodir ima korektor. Slaba tačka je duboka lopta u sredinu zadnje linije",
+    "tr": "Rakip smaçör bloğun arkasına sık sık plase bıraktığında kullanılır. Pas kenara gidince çizgi savunmacısı (S1) hücum çizgisine kadar çıkar ve bloğun hemen arkasını tutar. Libero çizginin derinine, sol arka oyuncu (OH8) çaprazın derinine kayar, bloğa girmeyen OH7 fileden ayrılıp kısa çaprazı bekler. Çizgi savunmacısı öne çıktığı için çizgiye gelen sert smacı pasör çaprazı blokla kapatmalıdır. Plaseyi pasör çıkarırsa ikinci topu pasör çaprazı verir. Zayıf nokta arka alanın ortasına gelen derin toptur",
+    "ru": "Для игры против соперника, чей нападающий из зоны 4 часто скидывает за блок. Когда передача уходит на край, защитник на линии (S1) поднимается к линии атаки и закрывает место сразу за блоком. Либеро смещается вглубь линии, левый защитник (OH8) вглубь диагонали, а OH7, который не блокирует, отходит от сетки под короткую диагональ. Защитник на линии стоит впереди, поэтому сильный удар по линии должен закрыть блоком диагональный. Если скидку поднял связующий, вторую передачу делает диагональный. Слабое место: глубокий мяч в центр задней зоны"
+   },
+   "tags": {
+    "skill": "defense",
+    "level": "adult",
+    "system": "-"
+   },
+   "author": "RallyBoard",
+   "addedAt": "2026-12-22",
+   "frames": 4,
+   "code": "RB1.eNrNVstu00AU_ZVo2ICUxbz92PVBxQIEUpeIhdPYjVU3iWy3oUSRKkElFmwRXbRI_EEXLEDqF5H0H7j2jF17mjhFtUQ3lmfGvufMmTv33Ck6Ri7pohS5aP7j4ubsy-Ly5-LsvLP4fD7__anzdH55vbj8pYfw_HN12ll8_b64uIbPu53Ft6ubj6ed-ZdTWH6GuqiH3Ck6Dv3JbuqlPkQNjqII5oMoHI_9PnIDL0p8ABwd-MMEuW-nKIRZNObSgc8OwmE-irwTP4Zx6nuHMN6A12TgjbOAe2G8F_kwsTeKRjFMPAmE4-MezERez49gxoL3eBRlX79-kf0afvDzbb6HJ8ZddIJczvCsW4JbuDVwQm7RX20a6JQuRSetobPK1t8Y4IwvBaetgdv30F3WwVl7utNb9JcrZJdODZy3B36LvbtCdWPjYjX2ZiM269k0kBVs3qA6kwqcWjVw2Ro4a0p2InJwxkQV3GoNnDYku6OxcW3jdmvYokl1nW5E1MCd1sBlQ6rre0Zq6Wbj1rAbUp3qbGMV7B63K9Wt5-VuUP7U95NwfwgLySS7TtUYhM7egZ94ceYS8NaPvUk43K94Rp_bWQakJzl1L45HExiOR-EwVV9l4ewinJ1Ryu8jVTMcZwDlRiXeEDvZtZ-E_XSAXMifvpcMMs9K4yOwrCSNvXB_kKpxuUFgwdaxYFxno0VLFlY-I7BoiwVfqwUTuv6XWmBbzYA6VRY7coc8t5ay0P69moZYL4YuiASXYihiwjiSh9CQ69WwtSdQg4aFaWs0rHU0CFagkheHQjQNabd3KPY6Go5OhJKFbesjEa2RcO57WbkQBQs9QQ0WW9uMb_8DC_g5iL1Dv1I9Au7gnEESpuEo60Wnqgt1p3f6RNUhqoVaC6eaN3d6p71SjVU9lCwWmBEqb0tUQ1IPVf4hioWqnysn16GqXqtcVi1UfVA5oI5U9SjlTjpS1UCUdeiFanVXdd1YgJI9Kw8c9CUN-tr6yktDXkYsXZKoIa80Fkp5RaGiqMvLRHGfhSmvLr6FWKW8XGU9o-Kh8jJ9UPze8upcp44hb2kecBVr8tL_LG9RpyReIS-lK-QV-PHJmzlxTV7WIK_U_6wqDgIbxYHqneSlrSav3okUZnGwjIVSXn0gS7LXUPExyEsdqp0Fg7xQh71heLgVhWPd1qV-DE0omc3-AlCCmGg"
+  },
+  {
    "id": "atk-62-right",
    "title": {
     "ko": "6-2 라이트 공격 (전위 공격수 3명, 백토스)",
