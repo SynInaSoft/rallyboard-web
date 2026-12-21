@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-18",
+ "updatedAt": "2026-12-22",
  "community": {
   "enabled": false,
   "counts": false,
@@ -24,6 +24,96 @@
   "Smxfbletzff"
  ],
  "items": [
+  {
+   "id": "c-Smxu0o0ngln",
+   "subId": "Smxu0o0ngln",
+   "src": "coach",
+   "title": {
+    "ko": "Basic attack",
+    "en": "Basic attack",
+    "ja": "Basic attack",
+    "pt": "Basic attack",
+    "es": "Basic attack",
+    "zh": "Basic attack",
+    "it": "Basic attack",
+    "pl": "Basic attack",
+    "fr": "Basic attack",
+    "de": "Basic attack",
+    "sr": "Basic attack",
+    "tr": "Basic attack",
+    "ru": "Basic attack"
+   },
+   "desc": {
+    "ko": "6장면: 상대 서브를 뒤 가운데 5번이 받아 네트 앞 세터에게 보내고, 세터가 오른쪽으로 올린 공을 2번이 대각선으로 깊게 때린다",
+    "en": "6 steps: player 5 receives the serve in the middle of the back court and passes to the setter at the net, who sets to the right for player 2 to hit deep crosscourt",
+    "ja": "6場面:相手サーブをコート後方中央の5番が受けてネット前のセッターへ返し、右に上がったトスを2番がクロスの深い位置へ打つ",
+    "pt": "6 passos: o 5 recebe o saque no centro do fundo e passa para o levantador na rede, que levanta na direita para o 2 atacar na diagonal longa",
+    "es": "6 pasos: el 5 recibe el saque en el centro del fondo y pasa al colocador en la red, que coloca a la derecha para que el 2 remate en diagonal larga",
+    "zh": "6个场面:后场中间的5号接对方发球,传给网前二传,二传把球传到右侧,2号打大斜线深区",
+    "it": "6 passi: il 5 riceve la battuta al centro della seconda linea e passa al palleggiatore a rete, che alza a destra per la diagonale lunga del 2",
+    "pl": "6 kroków: numer 5 przyjmuje zagrywkę na środku tylnej strefy i podaje do rozgrywającego przy siatce, ten wystawia na prawo, a numer 2 atakuje głęboko po przekątnej",
+    "fr": "6 étapes : le 5 reçoit le service au centre du fond et passe au passeur au filet, qui lève à droite pour que le 2 attaque en diagonale longue",
+    "de": "6 Schritte: Die 5 nimmt den Aufschlag hinten in der Mitte an und spielt zum Zuspieler am Netz, der stellt nach rechts, und die 2 schlägt lang diagonal",
+    "sr": "6 koraka: igrač 5 prima servis u sredini zadnjeg dela terena i dodaje dizaču na mreži, on diže udesno, a igrač 2 smečira duboko po dijagonali",
+    "tr": "6 adım: 5 numara servisi arka ortada karşılayıp filedeki pasöre verir, pasör sağa kaldırır, 2 numara uzun çaprazdan vurur",
+    "ru": "6 шагов: пятый номер принимает подачу в центре задней зоны и отдаёт связующему у сетки, тот пасует направо, а второй номер бьёт по диагонали вглубь площадки"
+   },
+   "tags": {
+    "skill": "attack",
+    "level": "-",
+    "system": "-"
+   },
+   "author": "",
+   "team": "",
+   "addedAt": "2026-12-22",
+   "frames": 6,
+   "code": "RB1.eNrtlstu2zAQRX-lYLfGQHyT2jUF-gNZFkXByHTMWLYMSXka_veORFaR7cgIELfoojuJHM0dHt4htSMPJKcz0pKcXLkmFJ9c27piRWbkhuQ78hD843XrWo_zi_uyxPFFGbZbPyf5wpWNx0-rld80JP--IwFHyYrRn-un-0zfzRkTGr9YhU03sS3ds6_xvfVuje9f8LFZum2Xuwh1UXocKKqyqnHgM9X8m7rCkdLd-BJHGD4_kZxLBWZGnkkuhAVL97NBlw26VvOL6fKoyzIFSkZhpkGykTAfhCUVFxMWUdgwyJIuz0Cqka4YdKm8mKxM66W4SN3rKm1AjHXloGvM5YSvk7BgIGkCbYGNQaso3AonuLqYcJeprsouuvswvPi-JzqzcQFKxFqMATVyG8_6WsyirLSir7XcuL5L8GOtwUSANKNg6Cj13DfhdoPRzeOa7H9gs7m6ayF8mtfuMWxu01vrn9r0uKjd2o_7jEe_W18U1Hbdsa2a0Iaqa8bdSRviUL8gDiq1DzNgcVdPGidGMq6A82EbMtZHHjo9RhoJMqaUWoA2feCBNVNGpEBjRiWzvoNOvJSqlBpUlNYM6-0DD_c-BYoMeNwfRSWIPvJoZ2Ik5qGxi6gBKvb7152UMX6pgtXCvpMjE5gldaXB9U9zxHODJYwKqJrESCkD8XstBrSe5HjamVMchcQTMtkXN16cAcl6h3Y50SLMToPkoG0fyLp6D0BGUsvlnf8DHLEsE00h0R6MT4K0BkyyWdaX-GGObxxJH-bIqAUTjaGU6IwxJhkJLKvFPRfmnSglXoc6AbKg1FlLHl1l_yJK2k3HnNjmUkyjxKNKvaY89GRcVmDli6DvJnn8i_FhkKeX-F8EeXqJTYDE4zQllKDYAcZYa5DeKsX_YzyL8fjiR5B4f7tNWH_Ff-fhZq_xVwXnfgGx0R2j"
+  },
+  {
+   "id": "c-Smxvu8k45of",
+   "subId": "Smxvu8k45of",
+   "src": "coach",
+   "title": {
+    "ko": "Lord",
+    "en": "Lord",
+    "ja": "Lord",
+    "pt": "Lord",
+    "es": "Lord",
+    "zh": "Lord",
+    "it": "Lord",
+    "pl": "Lord",
+    "fr": "Lord",
+    "de": "Lord",
+    "sr": "Lord",
+    "tr": "Lord",
+    "ru": "Lord"
+   },
+   "desc": {
+    "ko": "3장면: 세터(1번)가 뒤 오른쪽 구석에서 네트 쪽 가운데로 들어가고, 미들 블로커(3번)는 가운데로 물러나며 6번은 뒤 오른쪽으로 옮긴다. 상대 6명은 제자리",
+    "en": "3 steps: the setter (1) runs from the back right corner to the front middle while the middle blocker (3) drops back to midcourt and player 6 shifts to the back right. The six opponents stay in place",
+    "ja": "3場面:セッター(1番)が後方右の隅から前方中央へ入り、ミドルブロッカー(3番)はコート中央へ下がり、6番は後方右へ移る。相手6人は動かない",
+    "pt": "3 passos: o levantador (1) sai do canto direito do fundo e entra no centro da frente, o central (3) recua para o meio da quadra e o 6 vai para o fundo direito. Os seis adversários ficam parados",
+    "es": "3 pasos: el colocador (1) sale de la esquina derecha del fondo y entra al centro de la zona delantera, el central (3) retrocede al medio de la pista y el 6 pasa al fondo derecho. Los seis rivales no se mueven",
+    "zh": "3个场面:二传(1号)从后场右角插到前场中间,副攻(3号)退到场地中部,6号移到后场右侧。对方6人站位不变",
+    "it": "3 passi: il palleggiatore (1) parte dall'angolo destro in fondo ed entra al centro della prima linea, il centrale (3) arretra a metà campo e il 6 si sposta in fondo a destra. I sei avversari restano fermi",
+    "pl": "3 kroki: rozgrywający (1) wbiega z prawego tylnego rogu na środek przy siatce, środkowy (3) cofa się na środek boiska, a numer 6 przechodzi na prawą stronę z tyłu. Sześciu rywali stoi w miejscu",
+    "fr": "3 étapes : le passeur (1) part du coin arrière droit et entre au centre à l'avant, le central (3) recule au milieu du terrain et le 6 se décale au fond à droite. Les six adversaires ne bougent pas",
+    "de": "3 Schritte: Der Zuspieler (1) läuft aus der rechten hinteren Ecke nach vorn in die Mitte, der Mittelblocker (3) geht in die Feldmitte zurück und die 6 rückt nach hinten rechts. Die sechs Gegner bleiben stehen",
+    "sr": "3 koraka: dizač (1) ulazi iz zadnjeg desnog ugla napred u sredinu, srednji bloker (3) povlači se na sredinu terena, a igrač 6 prelazi nazad desno. Šest protivnika stoji u mestu",
+    "tr": "3 adım: pasör (1) arka sağ köşeden ön ortaya girer, orta oyuncu (3) sahanın ortasına çekilir, 6 numara arka sağa kayar. Altı rakip yerinde kalır",
+    "ru": "3 шага: связующий (1) выходит из правого заднего угла вперёд в центр, центральный блокирующий (3) отходит в середину площадки, а шестой номер смещается назад вправо. Шестеро соперников стоят на месте"
+   },
+   "tags": {
+    "skill": "-",
+    "level": "-",
+    "system": "-"
+   },
+   "author": "",
+   "team": "",
+   "addedAt": "2026-12-22",
+   "frames": 3,
+   "code": "RB1.eNrtV8tu2zAQ_Bf2ahDim_TNbRL00KIFeiyKQo7lWIksuZIcxzH8710-JDNSkhaFLwVyk9ZLznB3NEsf0D2akglq0RR9quoFmqA5mh7QfZ7tvrVpm0F8uS0KiC-LfLPJFmi6TIsmgyXVXVY2aPr9gHKIojuhfq4f7pvrVbvShMOKu7y0P2yKdJ_V8N5m6Rre38Njs0o3du_brG6yPQSuq6KqIfBOzfiM2pQinWcFRAg8P6CpJpjoCdqjqVRYAeUmf4QdCKb0OOkp6J6CkuZsFKinAMCGOApUCcxkhGt6XM7o2XCZx6WJxop7YChDwk_AMolqrs4GzD0wExxrEYAl1iYCJj2w1OcDFh0wwcafGCqtSIRLT7jsfCKTHpcYg4VXGbHdjqSluQVu7-rHWohXWjyLgBd5uq7KRYz8QZNLcjmQd10VNv0bOqla-DpQghnzqucEKx3xEY5PmehCG_V3fMaFkBfsaqYHnQ90vnyM-EjHB5phHBsuDHyOERvp2WxzYbg8Gxv6AptQHSEw9XSUwixSiWGOzubmZq545APz1FmZ7TSFFcotZoZjovrNJ2iRNflNCenNbo6iTX3Ff7XVmjPxd2e8zutroB-d8UJyqWYDyXdn_Po1OqT2vpfgIAAKp1URHV_yWi-NJuejI1-iY7wXCdVZguQKcxYRcv7fbsvHQnL-r4TIFXycFwMTDIQ-v4_4KM-HcKx8gQS0lLLjDxhhaW0HEzwt6nSXlzfxmDLOq9t9mt2axH597d5RSeu62sHrpsrL1i-wGtMCExGciGHhGuDiFFMT4gnmpouDbQjPRzGBE9nFOcNG-ngCA4x2cSDNvYilSUKDbRzOFXClgs9Pd_Gk160UGnMR4tTYTUNfYB_dxxlm3kklY6f9rZ9TGYRFsWR9HIQX8gkcpeNPlX0JcfgAXZ37pl3JK3JpTWiXL9oVtAIqnzar_rZgk9vsoQ1dWdbpOot7QhIn5i3b7DgozHWhydu8sheMw-hqMT08cyM4Tkbz3-eNx_ZoYPvEZ-bsaML6zGcG42gkdpnDSTaaYT7xmdEzGjphS2gFCRLjoH4HPhgHPnNk1yOj7kgOjXRkoYHk0DVd5lNfDM0Z2tbIsELNadLVXMKwI8xlPnWSkEkSLD021xrT4_FkPSRxK7Z8sfqlVPKmn9f0Q6GJxjeHS4OZ-J_1w4jBJvihIZjzl_UD8hK-ksJQ6-RPBOQ6vxVmWXHzJqA_CMh0M4srign5vwWkTwKyXvSqgHi4ahg3Ao92rqVlvv4A_43DbGuzeu2uqMfjb-OQQuQ"
+  },
   {
    "id": "c-Smxre7bvgr1",
    "subId": "Smxre7bvgr1",
