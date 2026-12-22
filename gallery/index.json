@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-22",
+ "updatedAt": "2026-12-23",
  "community": {
   "enabled": false,
   "counts": false,
@@ -24,6 +24,51 @@
   "Smxfbletzff"
  ],
  "items": [
+  {
+   "id": "c-Smxyxnl4cha",
+   "subId": "Smxyxnl4cha",
+   "src": "coach",
+   "title": {
+    "ko": "Tática 1",
+    "en": "Tática 1",
+    "ja": "Tática 1",
+    "pt": "Tática 1",
+    "es": "Tática 1",
+    "zh": "Tática 1",
+    "it": "Tática 1",
+    "pl": "Tática 1",
+    "fr": "Tática 1",
+    "de": "Tática 1",
+    "sr": "Tática 1",
+    "tr": "Tática 1",
+    "ru": "Tática 1"
+   },
+   "desc": {
+    "ko": "5장면: 네트 앞 가운데 선수는 제자리에 있고, 나머지 5명이 시계 방향으로 한 자리씩 옮긴다. 다섯 번 옮기면 처음 자리로 돌아온다",
+    "en": "5 steps: the player at the net in the middle stays put while the other five move one spot clockwise each time. After five moves everyone is back where they started",
+    "ja": "5場面:ネット前中央の選手は動かず、残りの5人が時計回りに1つずつ移る。5回移ると最初の位置に戻る",
+    "pt": "5 passos: o jogador no centro da rede fica parado e os outros cinco avançam uma posição por vez no sentido horário. Depois de cinco trocas, todos voltam ao lugar inicial",
+    "es": "5 pasos: el jugador del centro de la red no se mueve y los otros cinco avanzan un puesto cada vez en sentido horario. Tras cinco cambios, todos vuelven a su sitio inicial",
+    "zh": "5个场面:网前中间的球员不动,其余5人每次按顺时针移动一个位置,移动5次后回到最初的位置",
+    "it": "5 passi: il giocatore al centro sotto rete resta fermo e gli altri cinque avanzano ogni volta di un posto in senso orario. Dopo cinque spostamenti tutti tornano al punto di partenza",
+    "pl": "5 kroków: zawodnik na środku przy siatce stoi w miejscu, a pozostałych pięciu za każdym razem przesuwa się o jedno miejsce zgodnie z ruchem wskazówek zegara. Po pięciu zmianach wszyscy wracają na start",
+    "fr": "5 étapes : le joueur au centre du filet ne bouge pas et les cinq autres avancent chaque fois d'une place dans le sens horaire. Après cinq déplacements, chacun retrouve sa place de départ",
+    "de": "5 Schritte: Der Spieler vorn in der Mitte am Netz bleibt stehen, die anderen fünf rücken jedes Mal im Uhrzeigersinn einen Platz weiter. Nach fünf Wechseln stehen alle wieder am Anfangsplatz",
+    "sr": "5 koraka: igrač na sredini uz mrežu stoji u mestu, a ostala petorica se svaki put pomeraju za jedno mesto u smeru kazaljke na satu. Posle pet pomeranja svi su opet na početnom mestu",
+    "tr": "5 adım: file önünde ortadaki oyuncu yerinde kalır, diğer beş oyuncu her seferinde saat yönünde bir yer kayar. Beş geçişten sonra herkes başladığı yere döner",
+    "ru": "5 шагов: игрок в центре у сетки стоит на месте, остальные пятеро каждый раз переходят на одно место по часовой стрелке. После пяти переходов все возвращаются на исходные места"
+   },
+   "tags": {
+    "skill": "-",
+    "level": "-",
+    "system": "-"
+   },
+   "author": "",
+   "team": "",
+   "addedAt": "2026-12-23",
+   "frames": 5,
+   "code": "RB1.eNqtls-O2jAQxl-lcq9olBn_59at1FNv7a2qqiyYJSUQFKIFhHiYPktfrBNjwi5LEF1xc-yJ8_k333iyE89iiAPRiKH4_vdPU4zyDygG4lEMd-K5COtvTd4EXpzm5eShappqzquTslguw1gMJ3m5Cvx2NQuLlRj-2ImCZ8UM9a_5ZrvOptugjOc3ZsWiXViW-TbU_NyEfM7Pn3i4mubL9gujoh6VgSdGVVnVPPERrfxiHnimzB9DyTM83LBcNGDkQGzF0BCCNQNRV2W7hdgPOgWmU2AyvLeCDAFNVKAMgcGLCmynQEp7ZwVSGdAuKVBg7UUF7pQFfXcFEuPBYxYUEF1U4E9ZcHRnBUQOnDoosBlcTAJlnQDr720DQgfoD0kgD1p3Cr6K_U8uorxui4JH4zpfF4un9NSETZOGkzqfh5eVE4FtxsWsQSP5M8tqVTRF1VbX7k1d8RTL8ATykAhlFaDdD97Y_xAolQZ1NI0H0jHytU1TpGZXm5RcA-hi5Gs7HSKJbaBTpEZwJka-TnuSacCmqpUGZNzyLD1py3Os-_0LR8U3NsGHiZL-NkBSWUCVCGlw8gohOha2YXd530uIpASy6dwefC8gzDwkk8oMZC8ezDRkMonkDfU7-VDk87QsnXbmVj4Z6INEjPv14SGyYNNhTEuqFw9mHOnTnhbcNT4ElOxrWgS9hKRU4G1ndG_fSUhGQtPf67GzdBsholPLMY4Z9CJCpNiRUnNyeAUR8XI6ODtD9yKSXC9Ha3DdKn0VkaIule-tsYhgUzypBdkbL6E3Tbmf0Hnz7L-FzpvcFUJnzaiX0HnT-C9CfGHni2L-mX9_uqu85vaB7V26_wcBr5vo"
+  },
   {
    "id": "c-Smxu0o0ngln",
    "subId": "Smxu0o0ngln",
