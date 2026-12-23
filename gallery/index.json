@@ -1619,6 +1619,48 @@
    "saves": 2
   },
   {
+   "id": "drill-dig-set-hit",
+   "title": {
+    "ko": "3인 디그-토스-공격 이어 가기",
+    "en": "Three-player dig-set-hit rally",
+    "ja": "3人レシーブ-トス-アタックのラリー",
+    "pt": "Defesa-levantamento-ataque em trio, sem parar",
+    "es": "Defensa-colocación-remate en trío, sin parar",
+    "zh": "三人防守-传球-扣球连续练习",
+    "it": "Difesa-alzata-attacco in tre, senza fermarsi",
+    "pl": "Obrona-wystawa-atak w trójkach, bez przerwy",
+    "fr": "Défense-passe-attaque à trois, en continu",
+    "de": "Abwehr-Zuspiel-Angriff zu dritt, ohne Pause",
+    "sr": "Odbrana-dizanje-napad utroje, bez prekida",
+    "tr": "Üç kişilik savunma-pas-smaç, kesintisiz",
+    "ru": "Защита-передача-удар втроём без остановки"
+   },
+   "desc": {
+    "ko": "2인 페퍼가 익숙해진 팀의 다음 단계. 1번과 2번이 6m쯤 떨어져 서고 3번(세터)은 네트 앞에 선다. 1번이 2번에게 가볍게 때리면 2번이 세터에게 디그하고, 세터가 올려 준 공을 2번이 앞으로 나오며 1번에게 때린다. 이번에는 1번이 디그할 차례. 디그-토스-공격을 1회로 세고 5회 연속이 목표다. 2분마다 세터를 바꾼다. 때리는 공은 상대 팔 앞에 떨어질 만큼만 세게. 자꾸 끊기면 세터가 공을 잡았다가 올려 준다",
+    "en": "The next step once a team is comfortable with two-player pepper. Players 1 and 2 stand about 6 m apart and player 3 (the setter) stands at the net. Player 1 hits softly at player 2, who digs to the setter, then steps in and hits the set back at player 1. Now it is player 1's turn to dig. One dig-set-hit counts as one; aim for 5 in a row. Change the setter every 2 minutes. Hit only hard enough to reach your partner's arms. If the rally keeps breaking down, let the setter catch the ball before setting",
+    "ja": "2人ペッパーに慣れたチームの次の段階。1番と2番が6mほど離れて立ち、3番(セッター)はネット前に立つ。1番が2番へ軽く打ち、2番はセッターへレシーブし、上がったトスを前に出ながら1番へ打つ。次は1番がレシーブする番。レシーブ-トス-アタックで1回と数え、5回連続が目標。2分ごとにセッターを交代する。打つ強さは相手の腕の前に届くくらい。何度も途切れる時は、セッターがボールを一度キャッチしてから上げる",
+    "pt": "O próximo passo para quem já domina o pepper em dupla. Os jogadores 1 e 2 ficam a cerca de 6 m um do outro e o 3 (levantador) fica na rede. O 1 ataca de leve no 2, que defende para o levantador, avança e ataca a bola levantada de volta no 1. Agora é a vez do 1 defender. Cada defesa-levantamento-ataque vale uma; a meta é 5 seguidas. Troquem o levantador a cada 2 minutos. Ataque só com força para a bola chegar aos braços do colega. Se a sequência parar toda hora, o levantador segura a bola antes de levantar",
+    "es": "El siguiente paso cuando el equipo ya domina el pepper en pareja. Los jugadores 1 y 2 se colocan a unos 6 m y el 3 (colocador) se queda en la red. El 1 remata suave hacia el 2, que defiende hacia el colocador, avanza y remata la colocación de vuelta al 1. Ahora le toca defender al 1. Cada defensa-colocación-remate cuenta como una; la meta es 5 seguidas. Cambiad de colocador cada 2 minutos. Remata solo con la fuerza justa para llegar a los brazos del compañero. Si se corta a menudo, el colocador atrapa el balón antes de colocar",
+    "zh": "适合已经熟悉双人 Pepper 的球队。1号和2号相距约6米，3号（二传）站在网前。1号轻扣给2号，2号把球防给二传，再上步把二传传起的球扣回给1号。接下来轮到1号防守。防守-传球-扣球算1次，目标是连续5次。每2分钟换一次二传。扣球力量以能到同伴手臂前为准。如果总是中断，让二传先接住球再传",
+    "it": "Il passo successivo per chi ha già preso confidenza con il pepper a coppie. I giocatori 1 e 2 stanno a circa 6 m, il 3 (palleggiatore) sta a rete. L'1 attacca piano sul 2, che difende verso il palleggiatore, avanza e attacca l'alzata di nuovo sull'1. Ora tocca all'1 difendere. Ogni difesa-alzata-attacco vale uno; l'obiettivo è 5 di fila. Cambiate palleggiatore ogni 2 minuti. Attacca solo con la forza che serve per arrivare alle braccia del compagno. Se il gioco si interrompe spesso, il palleggiatore blocca la palla prima di alzarla",
+    "pl": "Kolejny krok dla drużyny, która dobrze radzi sobie z pepperem w parach. Zawodnicy 1 i 2 stoją około 6 m od siebie, a 3 (rozgrywający) przy siatce. Zawodnik 1 lekko atakuje w stronę 2, ten broni do rozgrywającego, podchodzi i atakuje wystawioną piłkę z powrotem do 1. Teraz broni zawodnik 1. Jedna obrona-wystawa-atak to jedno powtórzenie, cel to 5 z rzędu. Co 2 minuty zmieniajcie rozgrywającego. Uderzaj tylko tak mocno, by piłka doleciała do rąk partnera. Jeśli akcja często się urywa, rozgrywający łapie piłkę przed wystawą",
+    "fr": "L'étape suivante quand l'équipe maîtrise le pepper à deux. Les joueurs 1 et 2 sont à environ 6 m l'un de l'autre et le 3 (passeur) est au filet. Le 1 attaque doucement sur le 2, qui défend vers le passeur, avance et attaque la passe vers le 1. C'est alors au 1 de défendre. Une défense-passe-attaque compte pour un ; l'objectif est 5 d'affilée. Changez de passeur toutes les 2 minutes. Frappe juste assez fort pour atteindre les bras du partenaire. Si l'échange s'arrête souvent, le passeur bloque le ballon avant de faire la passe",
+    "de": "Der nächste Schritt, wenn Pepper zu zweit gut klappt. Spieler 1 und 2 stehen etwa 6 m auseinander, Spieler 3 (Zuspieler) steht am Netz. Spieler 1 schlägt locker auf Spieler 2, der zum Zuspieler abwehrt, nach vorn geht und das Zuspiel zurück auf Spieler 1 schlägt. Jetzt ist Spieler 1 mit der Abwehr dran. Einmal Abwehr-Zuspiel-Angriff zählt als eins, Ziel sind 5 in Folge. Alle 2 Minuten den Zuspieler wechseln. Nur so fest schlagen, dass der Ball die Arme des Partners erreicht. Bricht die Folge oft ab, fängt der Zuspieler den Ball vor dem Zuspiel",
+    "sr": "Sledeći korak za ekipu kojoj peper u paru već ide dobro. Igrači 1 i 2 stoje na oko 6 m, a igrač 3 (tehničar) je na mreži. Igrač 1 lagano napada ka igraču 2, koji brani ka tehničaru, kreće napred i dignutu loptu napada nazad ka igraču 1. Sada je red na igrača 1 da brani. Jedna odbrana-dizanje-napad se broji kao jedan, a cilj je 5 zaredom. Menjajte tehničara na svaka 2 minuta. Udaraj samo toliko jako da lopta stigne do ruku saigrača. Ako se niz često prekida, tehničar prvo uhvati loptu pa je digne",
+    "tr": "İki kişilik pepper'a alışan takım için sonraki adım. 1 ve 2 numara yaklaşık 6 m arayla durur, 3 numara (pasör) filede bekler. 1 numara 2 numaraya hafif vurur, 2 numara topu pasöre çıkarır, öne gelir ve verilen pası 1 numaraya vurur. Şimdi savunma sırası 1 numarada. Bir savunma-pas-smaç bir tekrar sayılır, hedef üst üste 5 tekrar. Pasörü 2 dakikada bir değiştirin. Topa yalnızca arkadaşının kollarına ulaşacak kadar sert vur. Oyun sık sık kesiliyorsa pasör topu önce tutsun, sonra pas versin",
+    "ru": "Следующий шаг для команды, которая уже освоила пеппер в парах. Игроки 1 и 2 стоят примерно в 6 м друг от друга, игрок 3 (связующий) у сетки. Игрок 1 несильно бьёт в игрока 2, тот принимает на связующего, выходит вперёд и бьёт с передачи обратно в игрока 1. Теперь в защите игрок 1. Одна связка защита-передача-удар считается за один раз, цель: 5 подряд. Меняйте связующего каждые 2 минуты. Бейте лишь настолько сильно, чтобы мяч долетел до рук партнёра. Если розыгрыш часто прерывается, связующий сначала ловит мяч, а потом делает передачу"
+   },
+   "tags": {
+    "skill": "drill",
+    "level": "youth",
+    "system": "-"
+   },
+   "author": "RallyBoard",
+   "addedAt": "2026-12-23",
+   "frames": 4,
+   "code": "RB1.eNrVVrtu2zAU_ZWAXR2AD5F6bGlS_0DGogNtUzYRxTIkJW5qGOjUoXPQLUCHLt2CNkH9Ta77D70SKdlSm0hNvHQTr8R7zrlPLdAlCkgPZShAbHOzOvh5fb3-sTr89eHz5uOXw_X3-_W3rwebm7vNp7uD9e379eoW9dAABQt0qdX8NJOZgqvhRRSBPYz0bKZGKAhllCrwGp-paYqC1wukwYpmju_AZ2d6WpwieaUSOGdKnsP5CB7TiZzlDoc6GUYKDMM4ihMwvAi5r_AALJEcqAgsBJ6TOMq_zi_qd6pQ8hYFPu-hKxQIBy97W2S-N2T6IDJzLLSoQYu9QbMt9GkDm1JcYDuc72K7D2O_fBSbDTwaik4BL2WTumxvb9C0Ldeknmt_b8gdAg7qK-wBx3iLPZBFW1SXRirV4ym8SOd5UsEHsT4Ewbs-yL_4YNYH8fHyDTSnTPKWg6dRIud6Ot5pwBHHeSizq0K-TJJ4DsdZrKeZ-aqgZGvY1FEOQKixuAVAFaz-8QlzTsDBXI-yCQrg3kimk3wAZMkF9H-aJVKPJ5k5VwKBBWtjwUoWjFoWlDmmvj2vzkL0ySv3ryzsGHqYhtNGg3LbVKKkwZhXWLhLuwajlQZvjQY20eC-Z2kQamgIKvaVE9HKgpTNxhssCKtXhsBHvH_0JBZua32WLEQZC4qFaURC91YZXisN33Y_q1KCTZtQ6nUNRisNv5UGM9GgmDa6lbjOs3ICd8NEnqud8RFyggsGqc50nG_2hdnpwaK5d83GNfbaVjT70LyorSyzrOo3SHnDq0OQEsJveCpmsZnCweKPAWtGq4XYmZrLKuSgkPxnCreTktcVbhuF1xXSpyi0g9CgPE8hrmh1U0jtlHFoQyG1pc7chkL2mEIrhDcVsnLGds6hjQnhDYXEjmtKOifRKuGimUSrnbJcIvSknOrzY_jPtjs-Uwn81ZDl8jeajlGo"
+  },
+  {
    "id": "def-rotation",
    "title": {
     "ko": "로테이션 수비 (라인 수비수가 앞으로, 연타 대비)",
