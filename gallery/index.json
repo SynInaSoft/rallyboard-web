@@ -70,6 +70,51 @@
    "code": "RB1.eNqtls-O2jAQxl-lcq9olBn_59at1FNv7a2qqiyYJSUQFKIFhHiYPktfrBNjwi5LEF1xc-yJ8_k333iyE89iiAPRiKH4_vdPU4zyDygG4lEMd-K5COtvTd4EXpzm5eShappqzquTslguw1gMJ3m5Cvx2NQuLlRj-2ImCZ8UM9a_5ZrvOptugjOc3ZsWiXViW-TbU_NyEfM7Pn3i4mubL9gujoh6VgSdGVVnVPPERrfxiHnimzB9DyTM83LBcNGDkQGzF0BCCNQNRV2W7hdgPOgWmU2AyvLeCDAFNVKAMgcGLCmynQEp7ZwVSGdAuKVBg7UUF7pQFfXcFEuPBYxYUEF1U4E9ZcHRnBUQOnDoosBlcTAJlnQDr720DQgfoD0kgD1p3Cr6K_U8uorxui4JH4zpfF4un9NSETZOGkzqfh5eVE4FtxsWsQSP5M8tqVTRF1VbX7k1d8RTL8ATykAhlFaDdD97Y_xAolQZ1NI0H0jHytU1TpGZXm5RcA-hi5Gs7HSKJbaBTpEZwJka-TnuSacCmqpUGZNzyLD1py3Os-_0LR8U3NsGHiZL-NkBSWUCVCGlw8gohOha2YXd530uIpASy6dwefC8gzDwkk8oMZC8ezDRkMonkDfU7-VDk87QsnXbmVj4Z6INEjPv14SGyYNNhTEuqFw9mHOnTnhbcNT4ElOxrWgS9hKRU4G1ndG_fSUhGQtPf67GzdBsholPLMY4Z9CJCpNiRUnNyeAUR8XI6ODtD9yKSXC9Ha3DdKn0VkaIule-tsYhgUzypBdkbL6E3Tbmf0Hnz7L-FzpvcFUJnzaiX0HnT-C9CfGHni2L-mX9_uqu85vaB7V26_wcBr5vo"
   },
   {
+   "id": "c-Smy070aqcc9",
+   "subId": "Smy070aqcc9",
+   "src": "coach",
+   "title": {
+    "ko": "Сетт в свободную зону для атаки",
+    "en": "Сетт в свободную зону для атаки",
+    "ja": "Сетт в свободную зону для атаки",
+    "pt": "Сетт в свободную зону для атаки",
+    "es": "Сетт в свободную зону для атаки",
+    "zh": "Сетт в свободную зону для атаки",
+    "it": "Сетт в свободную зону для атаки",
+    "pl": "Сетт в свободную зону для атаки",
+    "fr": "Сетт в свободную зону для атаки",
+    "de": "Сетт в свободную зону для атаки",
+    "sr": "Сетт в свободную зону для атаки",
+    "tr": "Сетт в свободную зону для атаки",
+    "ru": "Сетт в свободную зону для атаки"
+   },
+   "desc": {
+    "ko": "네트 앞 6번이 공을 올리는 공격 두 가지. 왼쪽 끝 3번에게 길게 보내면 3번이 사이드라인을 따라 곧게 때린다. 가까이 띄우면 뒤에서 달려 들어온 4번이 왼쪽 대각선이나 상대 코트 가운데 빈 곳으로 때린다",
+    "en": "Two attack options with player 6 setting at the net. A long set to player 3 on the left is hit straight down the sideline. A short set goes to player 4 running in from behind, who hits diagonally left or into the open middle of the opposing court",
+    "ja": "ネット前の6番がトスを上げる2通りの攻撃。左端の3番へ長く送ると、3番がサイドライン沿いにまっすぐ打つ。近くに上げると、後ろから走り込んだ4番が左斜めか相手コート中央の空いた所へ打つ",
+    "pt": "Duas opções de ataque com o jogador 6 levantando junto à rede. Na bola longa para o 3, à esquerda, ele ataca reto pela linha lateral. Na bola curta, o 4 vem correndo de trás e ataca na diagonal esquerda ou no espaço livre no meio da quadra adversária",
+    "es": "Dos opciones de ataque con el jugador 6 colocando junto a la red. Si la colocación va larga al 3, a la izquierda, este ataca recto por la línea lateral. Si va corta, el 4 llega corriendo desde atrás y ataca en diagonal a la izquierda o al hueco en el centro del campo rival",
+    "zh": "网前6号传球的两种进攻。长传给左侧的3号，由3号沿边线打直线。近传给从后面跑上来的4号，由4号打左侧斜线或对方场地中间的空当",
+    "it": "Due soluzioni d'attacco con il giocatore 6 che alza a rete. Sull'alzata lunga al 3, a sinistra, il 3 attacca dritto lungo la linea laterale. Sull'alzata corta il 4 arriva in corsa da dietro e attacca in diagonale a sinistra o nello spazio libero al centro del campo avversario",
+    "pl": "Dwa warianty ataku, piłkę przy siatce wystawia zawodnik 6. Po długiej wystawie do 3 na lewej stronie atak idzie prosto wzdłuż linii bocznej. Po krótkiej wystawie 4 nabiega z tyłu i atakuje po skosie w lewo albo w wolne miejsce na środku boiska rywala",
+    "fr": "Deux options d'attaque avec le joueur 6 à la passe près du filet. Sur la passe longue vers le 3, à gauche, il attaque droit le long de la ligne. Sur la passe courte, le 4 arrive en courant de l'arrière et attaque en diagonale à gauche ou dans l'espace libre au milieu du terrain adverse",
+    "de": "Zwei Angriffsvarianten, Spieler 6 stellt am Netz zu. Nach dem langen Pass auf die 3 links schlägt diese gerade die Seitenlinie entlang. Beim kurzen Pass läuft die 4 von hinten an und schlägt diagonal nach links oder in die freie Mitte des gegnerischen Feldes",
+    "sr": "Dve opcije napada, a igrač 6 diže loptu uz mrežu. Posle dugog dizanja za trojku na levoj strani, ona napada pravo duž bočne linije. Kod kratkog dizanja četvorka utrčava otpozadi i napada dijagonalno ulevo ili u prazan prostor na sredini protivničkog terena",
+    "tr": "6 numaranın file önünde pas verdiği iki hücum seçeneği. Soldaki 3 numaraya uzun pas giderse 3 numara kenar çizgisi boyunca düz vurur. Kısa pasta 4 numara arkadan koşarak gelir, sol çapraza ya da rakip sahanın ortasındaki boşluğa vurur",
+    "ru": "Два варианта атаки, передачу у сетки отдаёт игрок 6. При длинной передаче на 3-го слева тот бьёт прямо вдоль боковой линии. При короткой 4-й забегает сзади и бьёт по диагонали влево или в свободное место в середине площадки соперника"
+   },
+   "tags": {
+    "skill": "attack",
+    "level": "-",
+    "system": "-"
+   },
+   "author": "",
+   "team": "",
+   "addedAt": "2026-12-23",
+   "frames": 2,
+   "code": "RB1.eNrtV01u20YUvorAbo0B539GOydFLtBlERS0RVmsfkPSkVTBQOuuigDpGXoDJalRN0F8htGN8oYzHNGiUFQGl14IIB-f5nv_75tN9Dbq47OojPqR-cvc7W53tz3zsbf7zXw0D-YD_P42X3e_7973zD_wAo89kHzZ_dkz292t2ZrP5j46iy6i_iZ6m6XLH8qkTOGw4fVkAvLhJFss0kHUHyaTIgWc-TidFVH_x02UgTQaM8Z-mq5jMV6UglIFfxlnM_tlMUnWaQ7vZZpM4f0cHotRsrCHX2b55SQFweV8Ms9B8B2W9JV4AZJJcpFOQILheRX1qRCIsbNoHfWZIEiom7M9Mg_IQuPOkIlHxgJxXiFzwRHTTWQRkOPOcKnDVRIx4RzmGinahJX7UEveGTBzwJgoRFyoOSAz3ERWARnj7lzmDplg8LkCFhwfAOtGjrsDFh5YMBSTUF2aNZB5vHeZ_EewXzSQf07zIl03keU5OydH6hoLiWQFTClFrJlljgOwUp3h-qomjCPqyouAx7IZa04CMCOiM2Rf11RSpJzH0E5SNoHpHph1B-zrmhKOCHbIkh8keT-8GJedIfu6plwh7oMN3pNHPu-Hl6a6M-RQ2ARxV9hUxdDWDWThor1YjQYNjy-Sat7b_0qNpG8KcEBD6Irsl7RaM4O0yK5moF4sp9HNa9gbSW63ATwN8mSZza4e7QbhnHwzkGNObeWX68qRJM_nS-tYmSfZ1QiWV5lfw3ZZzLNZ6U6oalUj7JqESYxUNftt78QY6sd3rURYW0Pavb7MBuUIZhmYlhSjsMOakXBj_M1wWCpCTzVPWWhvBUWceeugxCT11RYjih8b9woy9v3_M84N-7zkV1LLU43DVCDstxeD6VqHTikknZhRBbPvqaGTbjoWYjiSsWpbd5BJKZHCvqQIiutM2q4Q3pyGlUTGXkZsdr0Qpgb1Z1CJeC3mMD69GBaYrMVwHK7FkJFwCiXQh06ONaJBTlhV6ZUctn2wECukPP_ABKhIkNMQSAw7S9TyWIT1jWM_bGzgtUZCh3N4EFOka3WBhDySJxJ7FlDJOaq9EihmT06f2zHFxTpX8cm1BcYR6jMhkA6xorVxFFvzn1r50u2h4rK41uL0yoeQ1oyRxUgQb51WdalRV4InWffaDuRV6WfdME-maXPSYV1NOp6Nl0slWNUARVZmc8uVN_AdPq9IPFVDoiizIrBIaKQ9BxAwZ6EUQVEERQwT0ylCvKnziAA_smsEFOVekdWKFMak9mMfWos7TRU0JVO1JtUodjmEXGFiFUkcFIUIR0KhK1ehlEDc9M1NM1Vul1zPec6PuH14OfBHtjl9m83X6C0Sfki_-5vjrLnNl53mEZrbJrj9zXFe2makXrNNJNsU0uO3mF-L8_kz21StTdLqvB9yqzar8pptMtSmQV61zV7avKV2v0U3DomGVzzkFlBN0E_JLJu-hJvmI_IgnVGr5WAiY7udZ9B04ZprL7nm8-5XuMH-a76aO_PJPPTMvfli7u1NdwtX33uQbXfvd3_sv36CPzzAlXfbs2r1BXh75Mb8ztzVN-Z30XPHP3f8c8d31_FuneZwv4HXb-REYHE"
+  },
+  {
    "id": "c-Smxu0o0ngln",
    "subId": "Smxu0o0ngln",
    "src": "coach",
