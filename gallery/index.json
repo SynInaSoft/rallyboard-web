@@ -25,6 +25,51 @@
  ],
  "items": [
   {
+   "id": "c-Smy2vcj81ji",
+   "subId": "Smy2vcj81ji",
+   "src": "coach",
+   "title": {
+    "ko": "پاسور از ۳",
+    "en": "پاسور از ۳",
+    "ja": "پاسور از ۳",
+    "pt": "پاسور از ۳",
+    "es": "پاسور از ۳",
+    "zh": "پاسور از ۳",
+    "it": "پاسور از ۳",
+    "pl": "پاسور از ۳",
+    "fr": "پاسور از ۳",
+    "de": "پاسور از ۳",
+    "sr": "پاسور از ۳",
+    "tr": "پاسور از ۳",
+    "ru": "پاسور از ۳"
+   },
+   "desc": {
+    "ko": "9장면: 앞줄 가운데(3번 자리)에 있던 세터(3번)가 네트 앞 오른쪽으로 옮기고, 2번도 오른쪽 네트 앞으로 나간다. 이어 뒷줄 10번과 18번이 앞으로 나오고, 8번과 리베로(11번)가 왼쪽에서 자리를 조정한다. 상대 6명은 제자리",
+    "en": "9 steps: the setter (3) starts at front middle, position 3, and moves to the net on the right while player 2 also steps up to the net on that side. Then 10 and 18 come forward from the back row, and 8 and the libero (11) adjust their spots on the left. The six opponents stay in place",
+    "ja": "9場面:前衛中央(ポジション3)のセッター(3番)がネット際の右寄りへ移り、2番も右のネット際へ上がる。続いて後衛の10番と18番が前に出て、左側では8番とリベロ(11番)が位置を調整する。相手6人は動かない",
+    "pt": "9 passos: o levantador (3) começa no centro da frente, na posição 3, e vai para a rede do lado direito, enquanto o 2 também sobe à rede por esse lado. Depois o 10 e o 18 avançam do fundo, e o 8 e o líbero (11) ajustam a posição à esquerda. Os seis adversários ficam parados",
+    "es": "9 pasos: el colocador (3) empieza en el centro de la zona delantera, en la posición 3, y va a la red por la derecha, mientras el 2 también sube a la red por ese lado. Después el 10 y el 18 avanzan desde el fondo, y el 8 y el líbero (11) ajustan su posición a la izquierda. Los seis rivales no se mueven",
+    "zh": "9个场面:二传(3号)从前排中间的3号位移到网前右侧,2号也上到右侧网前。随后后排的10号和18号向前移动,左侧的8号和自由人(11号)调整站位。对方6人站位不变",
+    "it": "9 passi: il palleggiatore (3) parte dal centro della prima linea, in posto 3, e va a rete verso destra, mentre anche il 2 sale a rete da quel lato. Poi il 10 e il 18 avanzano dalla seconda linea, e l'8 e il libero (11) aggiustano la posizione a sinistra. I sei avversari restano fermi",
+    "pl": "9 kroków: rozgrywający (3) zaczyna na środku pierwszej linii, w strefie 3, i przechodzi pod siatkę po prawej, a numer 2 też podchodzi do siatki z tej strony. Potem 10 i 18 wychodzą do przodu z drugiej linii, a 8 i libero (11) poprawiają ustawienie po lewej. Sześciu rywali stoi w miejscu",
+    "fr": "9 étapes : le passeur (3) part du centre à l'avant, au poste 3, et va au filet côté droit, tandis que le 2 monte aussi au filet de ce côté. Ensuite, le 10 et le 18 avancent depuis la ligne arrière, et le 8 et le libéro (11) ajustent leur place à gauche. Les six adversaires ne bougent pas",
+    "de": "9 Schritte: Der Zuspieler (3) startet vorn in der Mitte auf Position 3 und geht rechts ans Netz, auch die 2 rückt auf dieser Seite ans Netz vor. Danach kommen die 10 und die 18 aus dem Hinterfeld nach vorn, links passen die 8 und der Libero (11) ihre Plätze an. Die sechs Gegner bleiben stehen",
+    "sr": "9 koraka: dizač (3) kreće sa sredine prednje linije, iz zone 3, i prelazi uz mrežu na desnu stranu, a igrač 2 takođe izlazi na mrežu s te strane. Zatim 10 i 18 izlaze napred iz zadnje linije, a 8 i libero (11) popravljaju položaj na levoj strani. Šest protivnika stoji u mestu",
+    "tr": "9 adım: pasör (3) ön ortadan, 3 numaralı bölgeden başlayıp sağda file önüne geçer, 2 numara da aynı tarafta fileye çıkar. Ardından 10 ve 18 numara arka hattan öne gelir, solda 8 numara ile libero (11) yerlerini ayarlar. Altı rakip yerinde kalır",
+    "ru": "9 шагов: связующий (3) начинает в центре передней линии, в зоне 3, и переходит к сетке справа, а второй номер тоже выходит к сетке с этой стороны. Затем 10-й и 18-й выдвигаются вперёд с задней линии, а 8-й и либеро (11) поправляют свои места слева. Шестеро соперников стоят на месте"
+   },
+   "tags": {
+    "skill": "-",
+    "level": "-",
+    "system": "-"
+   },
+   "author": "",
+   "team": "",
+   "addedAt": "2026-12-25",
+   "frames": 9,
+   "code": "RB1.eNrtWEtu2zAUvErBbg1CfPxrlwQpumjRRZZFUCiOnCqWP5AVWY6hfW_SdZt9z5Gglykt0rJoI0VRCGgKeUcRozdDct6I0BoVKCQDlKMQPf14_Pr48PTl8dsrM_j-6ucDGqArFK5RkcTLizzKY4Ma3aWpmR-lyXweX6NwFKWL2BSYjePpAoUf1ygxs2isP01WcDee3kWEcfPCOJlu5udptIoz85zH0cQ8n5jh4nM035QeJtkwjc3EcJbOMjPxmkj6RpyamTS6ilMzA2ZcopAyhZWRvUIhA4mJGWazdFPjw1tUDbYaSNCIAA2diSBqq0JgzWsVXBoVrFHx_rStguy2QtDOVDgRJNBYgd0KTTCFZ0TAbitA_K2IM0XOyXl7K4hTQQBTWqsQ1KiQjYp3bRG0EaGZ6GwnqNUAmmG3EQBYqkbCRVsCayRw0Z0vSeA0UIm1tpYQAhPeiGhr4I0GFvzGlqctDbdxtohXbQ3yhJ2Ap2F7FEHNT0nQohQNJVW6M0rwKYlHKRtKpXlnlO6wKVhKgDal2nUa726VzKf0V7nLOSpUZ5Tc2WlLGbQoYZdqjHW3SuFTgg6qS5P_UbZJdTO6zqJlMr1xT3lc5m44yqJJ3I5-av1dFMuhkJvGmM8WSZ7MNt-H9f6XwczUUcqxcIGuFQZRDQ7i2yEpx8wGDaOYWKCfsBZ4EIw10o9Bh9wPrxrpZ5VFAqFYCFtTGpm0RvqRskWqOgXrmgZZA_2-35K32vWgUX0McRi_s9y-tBvioBV8zLaO710nvG25A7P5mI1HqsYL62rnUWb3pEyKQgSkrxZgWOnGArxvFrBLLdNJKtgfOmDvVvdCHbB3zzga4BkD2GWUsywHQrp2wP7d-4VaYP8-2DcPWIllli8lU__MA-bcA5sXHBgm6nkLMMDaIbU5Wd2FBRjmxJVUWJK-WcDSl8sppQD_gQVM63P3cYEAA3RhAcDc3hm44liyvlnAlr6_uSWas6MFemgBXr9WMHY_VZQcLdBHC9QHUnAtC6bo8T7Yo_vg5QBF02Rylibz5v9RNjHFMPCq-gXyudwy"
+  },
+  {
    "id": "c-Smxyxnl4cha",
    "subId": "Smxyxnl4cha",
    "src": "coach",
