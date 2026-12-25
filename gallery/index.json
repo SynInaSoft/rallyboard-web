@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updatedAt": "2026-12-23",
+ "updatedAt": "2026-12-25",
  "community": {
   "enabled": false,
   "counts": false,
@@ -1662,6 +1662,48 @@
    "likes": 2,
    "imports": 20,
    "saves": 2
+  },
+  {
+   "id": "blk-double-mid",
+   "title": {
+    "ko": "사이드 2인 블록 발맞추기 (센터 크로스 스텝)",
+    "en": "Closing the double block (middle crossover step)",
+    "ja": "サイドの2枚ブロックをそろえる (センターのクロスステップ)",
+    "pt": "Fechar o bloqueio duplo na ponta (passada cruzada do central)",
+    "es": "Cerrar el bloqueo doble en la punta (paso cruzado del central)",
+    "zh": "边路双人拦网配合 (副攻交叉步)",
+    "it": "Chiudere il muro a due in banda (passo incrociato del centrale)",
+    "pl": "Zamykanie podwójnego bloku na skrzydle (krok skrzyżny środkowego)",
+    "fr": "Fermer le contre à deux sur l'aile (pas croisé du central)",
+    "de": "Doppelblock außen schließen (Kreuzschritt des Mittelblockers)",
+    "sr": "Zatvaranje dvojnog bloka na krilu (ukršteni korak srednjeg)",
+    "tr": "Kenarda ikili bloğu kapatmak (orta oyuncunun çapraz adımı)",
+    "ru": "Двойной блок на краю (скрестный шаг центрального)"
+   },
+   "desc": {
+    "ko": "상대 레프트 공격을 전위 세터(S1)와 센터(MB11)가 같이 막는 순서. 센터는 상대 속공을 먼저 본다. 세트가 레프트로 뜨면 오른발, 왼발 크로스, 오른발 세 걸음으로 네트를 따라간다. 세터는 공격수 앞에 먼저 자리를 잡고 기다리고, 센터가 그 옆에 붙는다. 둘 사이는 공이 빠지지 않을 만큼 좁힌다. 높은 세트라면 공격수가 뛴 바로 다음에 같이 뛴다. 블록에 안 들어간 OH7은 어택라인 쪽으로 빠져 연타를 받는다. 센터가 늦었으면 세터에게 부딪치지 말고 그 자리에서 곧게 뛴다. 처음에는 공 없이 발만 맞춰 본다",
+    "en": "How the front-row setter (S1) and the middle (MB11) block the opposing outside hitter together. The middle watches the quick first. When the set goes outside, MB11 follows the net in three steps: right foot, left foot across, right foot. The setter gets in front of the hitter early and waits, and the middle closes up next to them. Leave a gap too small for the ball. On a high set, jump together just after the hitter jumps. OH7, who is not blocking, drops toward the attack line for the tip. If the middle is late, jump straight up from there and don't crash into the setter. Walk through the steps without a ball first",
+    "ja": "相手レフトの攻撃を、前衛のセッター(S1)とセンター(MB11)が一緒に止める手順。センターはまず相手の速攻を見る。トスがレフトに上がったら、右足、左足クロス、右足の3歩でネット沿いに動く。セッターは先にアタッカーの前に立って待ち、センターがその横につく。2人の間はボールが抜けない幅まで詰める。高いトスなら、アタッカーが跳んだ直後に一緒に跳ぶ。ブロックに入らないOH7はアタックラインの方へ下がり、フェイントを拾う。センターが遅れたらセッターにぶつからず、その場で真上に跳ぶ。最初はボールなしで足だけ合わせてみる",
+    "pt": "Como o levantador da rede (S1) e o central (MB11) bloqueiam juntos o ponteiro adversário. O central olha primeiro a bola rápida. Quando o levantamento vai para a entrada, ele segue a rede em três passos: pé direito, pé esquerdo cruzando, pé direito. O levantador chega antes na frente do atacante e espera, e o central encosta ao lado dele. O espaço entre os dois deve ser menor que a bola. Em bola alta, saltem juntos logo depois do salto do atacante. O OH7, que não bloqueia, recua para a linha de ataque e pega a largada. Se o central chegar atrasado, salta reto de onde está, sem bater no levantador. Comecem só com os passos, sem bola",
+    "es": "Cómo el colocador delantero (S1) y el central (MB11) bloquean juntos a la punta rival. El central mira primero la rápida. Cuando la colocación va a la punta, sigue la red en tres pasos: pie derecho, pie izquierdo cruzado, pie derecho. El colocador llega antes delante del atacante y espera, y el central se pega a su lado. El hueco entre los dos debe ser menor que el balón. Con un balón alto, saltad juntos justo después del salto del atacante. OH7, que no bloquea, baja hacia la línea de ataque para la finta. Si el central llega tarde, salta recto desde donde está, sin chocar con el colocador. Empezad solo con los pasos, sin balón",
+    "zh": "前排二传(S1)和副攻(MB11)一起拦对方主攻的步骤。副攻先看对方快攻。球传向主攻时，沿球网走三步：右脚，左脚交叉，右脚。二传先到扣球手面前站好等待，副攻靠到二传旁边。两人之间的空隙要小到球穿不过去。对方传高球时，等扣球手起跳后马上一起跳。不参加拦网的OH7退向进攻线防吊球。副攻如果来晚了，就在原地垂直起跳，不要撞到二传。开始时先不用球，只练脚步",
+    "it": "Come il palleggiatore in prima linea (S1) e il centrale (MB11) murano insieme la banda avversaria. Il centrale guarda prima la veloce. Quando l'alzata va in banda, segue la rete in tre passi: piede destro, sinistro incrociato, destro. Il palleggiatore arriva prima davanti all'attaccante e aspetta, e il centrale si chiude accanto a lui. Lo spazio tra i due deve essere più stretto del pallone. Su palla alta, saltate insieme subito dopo il salto dell'attaccante. OH7, che non mura, arretra verso la linea d'attacco per il pallonetto. Se il centrale è in ritardo, salta dritto da dove si trova, senza urtare il palleggiatore. All'inizio provate solo i passi, senza palla",
+    "pl": "Jak rozgrywający w pierwszej linii (S1) i środkowy (MB11) razem blokują lewe skrzydło rywala. Środkowy najpierw patrzy na krótką. Gdy wystawa idzie na skrzydło, rusza wzdłuż siatki trzema krokami: prawa noga, lewa skrzyżnie, prawa. Rozgrywający wcześniej staje przed atakującym i czeka, a środkowy dostawia się obok niego. Odstęp między nimi ma być mniejszy niż piłka. Przy wysokiej wystawie skaczcie razem tuż po wyskoku atakującego. OH7, który nie blokuje, cofa się w stronę linii ataku po kiwkę. Spóźniony środkowy skacze pionowo z miejsca, w którym jest, i nie wpada na rozgrywającego. Na początek przećwiczcie same kroki, bez piłki",
+    "fr": "Comment le passeur avant (S1) et le central (MB11) contrent ensemble l'attaquant de l'aile gauche adverse. Le central regarde d'abord la balle rapide. Quand la passe part à l'aile, il suit le filet en trois pas : pied droit, pied gauche croisé, pied droit. Le passeur se place tôt devant l'attaquant et attend, puis le central vient se coller à côté de lui. L'espace entre les deux doit être plus petit que le ballon. Sur une passe haute, sautez ensemble juste après le saut de l'attaquant. OH7, qui ne contre pas, recule vers la ligne d'attaque pour la feinte. Si le central est en retard, il saute droit là où il est, sans percuter le passeur. Commencez par les pas seuls, sans ballon",
+    "de": "So blocken der Zuspieler am Netz (S1) und der Mittelblocker (MB11) gemeinsam den gegnerischen Außenangreifer. Die Mitte achtet zuerst auf den Schnellangriff. Geht das Zuspiel nach außen, läuft sie in drei Schritten am Netz entlang: rechter Fuß, linker Fuß über Kreuz, rechter Fuß. Der Zuspieler steht früh vor dem Angreifer und wartet, die Mitte schließt neben ihm auf. Die Lücke muss kleiner sein als der Ball. Bei hohem Zuspiel springen beide zusammen, kurz nachdem der Angreifer abspringt. OH7 blockt nicht und geht Richtung Angriffslinie, um den Lob zu holen. Kommt die Mitte zu spät, springt sie dort gerade hoch, wo sie steht, und rempelt den Zuspieler nicht an. Übt zuerst nur die Schritte ohne Ball",
+    "sr": "Kako tehničar iz prve linije (S1) i srednji (MB11) zajedno blokiraju protivničko levo krilo. Srednji prvo gleda brzi napad. Kad dizanje ode na krilo, ide duž mreže u tri koraka: desna noga, leva ukršteno, desna. Tehničar ranije stane ispred napadača i čeka, a srednji se priključi odmah pored njega. Razmak između njih mora biti manji od lopte. Kod visoke lopte skočite zajedno odmah posle skoka napadača. OH7, koji ne blokira, povlači se ka liniji napada zbog kuvanja. Ako srednji zakasni, skače pravo uvis tamo gde je, bez naletanja na tehničara. Prvo prođite samo korake, bez lopte",
+    "tr": "Ön hattaki pasör (S1) ile orta oyuncunun (MB11) rakip sol smaçöre birlikte blok yapma sırası. Orta oyuncu önce hızlı hücuma bakar. Pas sol kanada gidince file boyunca üç adım atar: sağ ayak, çapraz sol ayak, sağ ayak. Pasör smaçörün önüne erken gelip bekler, orta oyuncu da onun yanına yanaşır. Aradaki boşluk topun geçemeyeceği kadar dar olmalı. Yüksek pasta, smaçör sıçradıktan hemen sonra birlikte sıçrayın. Bloğa girmeyen OH7 plase için hücum çizgisine doğru çekilir. Orta oyuncu geç kalırsa pasöre çarpmadan bulunduğu yerde dik sıçrar. Önce topsuz, yalnızca adımları çalışın",
+    "ru": "Как связующий на передней линии (S1) и центральный (MB11) вместе блокируют нападающего соперника из зоны 4. Центральный сначала следит за быстрой атакой. Когда передача уходит на край, он идёт вдоль сетки в три шага: правая нога, левая скрестно, правая. Связующий заранее встаёт перед нападающим и ждёт, а центральный пристраивается рядом. Просвет между ними должен быть меньше мяча. При высокой передаче прыгайте вместе сразу после прыжка нападающего. OH7 не блокирует и отходит к линии атаки под скидку. Если центральный опоздал, он прыгает вертикально там, где стоит, и не врезается в связующего. Сначала пройдите шаги без мяча"
+   },
+   "tags": {
+    "skill": "block",
+    "level": "middle",
+    "system": "-"
+   },
+   "author": "RallyBoard",
+   "addedAt": "2026-12-25",
+   "frames": 4,
+   "code": "RB1.eNrNV79v00AU_leiYwEpg--XffHWIioGEEgdEYPTOM2pbhzZbkOJMoDKwkrHplIlJJYOHRDqwF9E0v-B59zZ8V1TZ8AFhla-d773vfed7_suE3SMfNxGGfLR4uPVYvZ9_uW8RRazm9b85mx-OWvNr8_n3y4WP85-3Vy3Hi9Of96eXrduP1zNL88Xn7-24O_20-wJaqMu8ifoWIbj3SzIQsjXP4oiiPcjORqFPeT3gygNASo-CIcp8t9MkIQoGnHM4LUDOVyOouAkTGCchcEhjLfgMR0Eozzhnkz2ohACe3EUJxB41Oed0OlCJAq6YQQRD56TOMrffvU8Xyrfh8sG38F_h7fRCfIZdabtFThvDBzjFfrLbQudYLIO3W0OfQW-a2FT6qzD9hrDFrW0K3DXBBfNNU5W6C9s1okGFwZ4pzFwWun8tU07W9c5ce4H364Fp11B-m4FnNXQTj31vRFugOPGwGndx87UUSOeAU4aAyc1tAvFOnUMbNoYNq9jXZ80bG45awzcrfnW9UHDxMDmjWHXKAz21IZTykvsLicVdesGSzcoF_XCVO4PYSId5-cpz1FsHCbTt-AnQZK7BDz1kmAsh_sVz-hxkotXdrIsPUiSeAzDUSyHmXqrQkeerr2MUKKLJG4OUDbqOlt8Jz_3Y9nLBsiHt3pBOsg9K0uOwLLSLAnk_iBT47JBqEJsrAJr0-GiqKIwAuYYVey4O_iZt7YK7Zz3l9HZVAZ2NKhSgzzCVAT0qKkyqLOpDKp1wWUlGx5TEbXpjZSBN5XR0VWUZGitdMkfFgGL-0lwGFY-1T6nZFlAKjMZ5xefibry-JM7lxJ1HfEnd-4L6qagJgwzVzZepKrYjbJYnapqgsr-dCpmrgBr0hNV81C2oVNVhV1Jupqoiq6SW7NaXEAUjRtqpXRKt1GVEiUieqKiD9Nyv4FfWsdvQaNr86t7Z0RY_HKhJ9jD8esqDCK4xa9ORbn46_wSl2h-hckvq-NX43OHW_wKi8aSX1edeIaFyW9xCIu4sDrxsE1vucKmV28h1an-C3pX7mPRy-vo1eeN2_JAsadZJPfRSx6O3oJFYtOreaf_gF6m-qZwCKe5EAdDefgUfnvqS0QWJnDlwdPpb0J-HH0"
   },
   {
    "id": "drill-dig-set-hit",
